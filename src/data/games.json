@@ -1,0 +1,331 @@
+[
+  {
+    "id": 1,
+    "version": "Red",
+    "generation": 1,
+    "console": "Game Boy",
+    "region": "Kanto",
+    "pair_id": "RB"
+  },
+  {
+    "id": 2,
+    "version": "Blue",
+    "generation": 1,
+    "console": "Game Boy",
+    "region": "Kanto",
+    "pair_id": "RB"
+  },
+  {
+    "id": 3,
+    "version": "Yellow",
+    "generation": 1,
+    "console": "Game Boy",
+    "region": "Kanto",
+    "pair_id": "Ye"
+  },
+  {
+    "id": 4,
+    "version": "Gold",
+    "generation": 2,
+    "console": "Game Boy Color",
+    "region": "Johto",
+    "pair_id": "GS"
+  },
+  {
+    "id": 5,
+    "version": "Silver",
+    "generation": 2,
+    "console": "Game Boy Color",
+    "region": "Johto",
+    "pair_id": "GS"
+  },
+  {
+    "id": 6,
+    "version": "Crystal",
+    "generation": 2,
+    "console": "Game Boy Color",
+    "region": "Johto",
+    "pair_id": "Cr"
+  },
+  {
+    "id": 7,
+    "version": "Ruby",
+    "generation": 3,
+    "console": "Game Boy Advance",
+    "region": "Hoenn",
+    "pair_id": "RS"
+  },
+  {
+    "id": 8,
+    "version": "Sapphire",
+    "generation": 3,
+    "console": "Game Boy Advance",
+    "region": "Hoenn",
+    "pair_id": "RS"
+  },
+  {
+    "id": 9,
+    "version": "Emerald",
+    "generation": 3,
+    "console": "Game Boy Advance",
+    "region": "Hoenn",
+    "pair_id": "Em"
+  },
+  {
+    "id": 10,
+    "version": "Fire Red",
+    "generation": 3,
+    "console": "Game Boy Advance",
+    "region": "Kanto",
+    "pair_id": "FRLG"
+  },
+  {
+    "id": 11,
+    "version": "Leaf Green",
+    "generation": 3,
+    "console": "Game Boy Advance",
+    "region": "Kanto",
+    "pair_id": "FRLG"
+  },
+  {
+    "id": 12,
+    "version": "Colosseum",
+    "generation": 3,
+    "console": "GameCube",
+    "region": "Orre",
+    "pair_id": "Co"
+  },
+  {
+    "id": 13,
+    "version": "XD: Gale of Darkness",
+    "generation": 3,
+    "console": "GameCube",
+    "region": "Orre",
+    "pair_id": "XD"
+  },
+  {
+    "id": 14,
+    "version": "Diamond",
+    "generation": 4,
+    "console": "DS",
+    "region": "Sinnoh",
+    "pair_id": "DP"
+  },
+  {
+    "id": 15,
+    "version": "Pearl",
+    "generation": 4,
+    "console": "DS",
+    "region": "Sinnoh",
+    "pair_id": "DP"
+  },
+  {
+    "id": 16,
+    "version": "Platinum",
+    "generation": 4,
+    "console": "DS",
+    "region": "Sinnoh",
+    "pair_id": "Pl"
+  },
+  {
+    "id": 17,
+    "version": "HeartGold",
+    "generation": 4,
+    "console": "DS",
+    "region": "Johto",
+    "pair_id": "HGSS"
+  },
+  {
+    "id": 18,
+    "version": "SoulSilver",
+    "generation": 4,
+    "console": "DS",
+    "region": "Johto",
+    "pair_id": "HGSS"
+  },
+  {
+    "id": 19,
+    "version": "Black",
+    "generation": 5,
+    "console": "DS",
+    "region": "Unova",
+    "pair_id": "BW"
+  },
+  {
+    "id": 20,
+    "version": "White",
+    "generation": 5,
+    "console": "DS",
+    "region": "Unova",
+    "pair_id": "BW"
+  },
+  {
+    "id": 21,
+    "version": "Black 2",
+    "generation": 5,
+    "console": "DS",
+    "region": "Unova",
+    "pair_id": "B2W2"
+  },
+  {
+    "id": 22,
+    "version": "White 2",
+    "generation": 5,
+    "console": "DS",
+    "region": "Unova",
+    "pair_id": "B2W2"
+  },
+  {
+    "id": 23,
+    "version": "X",
+    "generation": 6,
+    "console": "3DS",
+    "region": "Kalos",
+    "pair_id": "XY"
+  },
+  {
+    "id": 24,
+    "version": "Y",
+    "generation": 6,
+    "console": "3DS",
+    "region": "Kalos",
+    "pair_id": "XY"
+  },
+  {
+    "id": 25,
+    "version": "Omega Ruby",
+    "generation": 6,
+    "console": "3DS",
+    "region": "Hoenn",
+    "pair_id": "ORAS"
+  },
+  {
+    "id": 26,
+    "version": "Alpha Sapphire",
+    "generation": 6,
+    "console": "3DS",
+    "region": "Hoenn",
+    "pair_id": "ORAS"
+  },
+  {
+    "id": 27,
+    "version": "Sun",
+    "generation": 7,
+    "console": "3DS",
+    "region": "Alola",
+    "pair_id": "SM"
+  },
+  {
+    "id": 28,
+    "version": "Moon",
+    "generation": 7,
+    "console": "3DS",
+    "region": "Alola",
+    "pair_id": "SM"
+  },
+  {
+    "id": 29,
+    "version": "Ultra Sun",
+    "generation": 7,
+    "console": "3DS",
+    "region": "Alola",
+    "pair_id": "USUM"
+  },
+  {
+    "id": 30,
+    "version": "Ultra Moon",
+    "generation": 7,
+    "console": "3DS",
+    "region": "Alola",
+    "pair_id": "USUM"
+  },
+  {
+    "id": 31,
+    "version": "Lets GO: Pikachu",
+    "generation": 7,
+    "console": "Switch",
+    "region": "Kanto",
+    "pair_id": "LGPE"
+  },
+  {
+    "id": 32,
+    "version": "Lets GO: Eevee",
+    "generation": 7,
+    "console": "Switch",
+    "region": "Kanto",
+    "pair_id": "LGPE"
+  },
+  {
+    "id": 33,
+    "version": "Sword",
+    "generation": 8,
+    "console": "Switch",
+    "region": "Galar",
+    "pair_id": "SwSh"
+  },
+  {
+    "id": 34,
+    "version": "Shield",
+    "generation": 8,
+    "console": "Switch",
+    "region": "Galar",
+    "pair_id": "SwSh"
+  },
+  {
+    "id": 35,
+    "version": "Brilliant Diamond",
+    "generation": 8,
+    "console": "Switch",
+    "region": "Sinnoh",
+    "pair_id": "BDSP"
+  },
+  {
+    "id": 36,
+    "version": "Shining Pearl",
+    "generation": 8,
+    "console": "Switch",
+    "region": "Sinnoh",
+    "pair_id": "BDSP"
+  },
+  {
+    "id": 37,
+    "version": "Legends: Arceus",
+    "generation": 8,
+    "console": "Switch",
+    "region": "Hisui",
+    "pair_id": "LA"
+  },
+  {
+    "id": 38,
+    "version": "Scarlet",
+    "generation": 9,
+    "console": "Switch",
+    "region": "Paldea",
+    "pair_id": "ScVi"
+  },
+  {
+    "id": 39,
+    "version": "Violet",
+    "generation": 9,
+    "console": "Switch",
+    "region": "Paldea",
+    "pair_id": "ScVi"
+  },
+  {
+    "id": 40,
+    "version": "Legends: Z-A",
+    "generation": 9,
+    "console": "Switch & Switch 2",
+    "region": "Kalos",
+    "pair_id": "LZ-A"
+  },
+
+  {
+    "id": 0,
+    "version": "GO",
+    "generation": 10,
+    "console": "Mobile",
+    "region": "Earth",
+    "pair_id": "GO"
+  }
+]

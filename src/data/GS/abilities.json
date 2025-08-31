@@ -1,0 +1,9 @@
+[
+  {
+    "id": 0,
+    "name": "Juicing",
+    "effect": "No in battle effect.",
+    "out_of_battle_effect": "When given a Berry to hold, it can automatically transform into Berry Juice after battle.",
+    "description": "No description available."
+  }
+]

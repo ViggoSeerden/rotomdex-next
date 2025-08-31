@@ -1,0 +1,1154 @@
+[
+  {
+    "pokemon_ids": [1, 2, 3],
+    "family": [
+      {
+        "id": 1,
+        "name": "Bulbasaur",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 2,
+        "name": "Ivysaur",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 3,
+        "name": "Venusaur",
+        "method": "Level 32",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [4, 5, 6],
+    "family": [
+      {
+        "id": 4,
+        "name": "Charmander",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 5,
+        "name": "Charmeleon",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 6,
+        "name": "Charizard",
+        "method": "Level 36",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [7, 8, 9],
+    "family": [
+      {
+        "id": 7,
+        "name": "Squirtle",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 8,
+        "name": "Wartortle",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 9,
+        "name": "Blastoise",
+        "method": "Level 36",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [10, 11, 12],
+    "family": [
+      {
+        "id": 10,
+        "name": "Caterpie",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 11,
+        "name": "Metapod",
+        "method": "Level 7",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 12,
+        "name": "Butterfree",
+        "method": "Level 10",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [13, 14, 15],
+    "family": [
+      {
+        "id": 13,
+        "name": "Weedle",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 14,
+        "name": "Kakuna",
+        "method": "Level 7",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 15,
+        "name": "Beedrill",
+        "method": "Level 10",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [16, 17, 18],
+    "family": [
+      {
+        "id": 16,
+        "name": "Pidgey",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 17,
+        "name": "Pidgeotto",
+        "method": "Level 18",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 18,
+        "name": "Pidgeot",
+        "method": "Level 36",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [19, 20],
+    "family": [
+      {
+        "id": 19,
+        "name": "Rattata",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 20,
+        "name": "Raticate",
+        "method": "Level 20",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [21, 22],
+    "family": [
+      {
+        "id": 21,
+        "name": "Spearow",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 22,
+        "name": "Fearow",
+        "method": "Level 20",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [23, 24],
+    "family": [
+      {
+        "id": 23,
+        "name": "Ekans",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 24,
+        "name": "Arbok",
+        "method": "Level 22",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [25, 26],
+    "family": [
+      {
+        "id": 25,
+        "name": "Pikachu",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 26,
+        "name": "Raichu",
+        "method": "Thunder Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [27, 28],
+    "family": [
+      {
+        "id": 27,
+        "name": "Sandshrew",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 28,
+        "name": "Sandslash",
+        "method": "Level 22",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [29, 30, 31],
+    "family": [
+      {
+        "id": 29,
+        "name": "Nidoran♀",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 30,
+        "name": "Nidorina",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 31,
+        "name": "Nidoqueen",
+        "method": "Moon Stone",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [32, 33, 34],
+    "family": [
+      {
+        "id": 32,
+        "name": "Nidoran♂",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 33,
+        "name": "Nidorino",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 34,
+        "name": "Nidoking",
+        "method": "Moon Stone",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [35, 36],
+    "family": [
+      {
+        "id": 35,
+        "name": "Clefairy",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 36,
+        "name": "Clefable",
+        "method": "Moon Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [37, 38],
+    "family": [
+      {
+        "id": 37,
+        "name": "Vulpix",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 38,
+        "name": "Ninetales",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [39, 40],
+    "family": [
+      {
+        "id": 39,
+        "name": "Jigglypuff",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 40,
+        "name": "Wigglytuff",
+        "method": "Moon Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [41, 42],
+    "family": [
+      {
+        "id": 41,
+        "name": "Zubat",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 42,
+        "name": "Golbat",
+        "method": "Level 22",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [43, 44, 45],
+    "family": [
+      {
+        "id": 43,
+        "name": "Oddish",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 44,
+        "name": "Gloom",
+        "method": "Level 21",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 45,
+        "name": "Vileplume",
+        "method": "Leaf Stone",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [46, 47],
+    "family": [
+      {
+        "id": 46,
+        "name": "Paras",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 47,
+        "name": "Parasect",
+        "method": "Level 24",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [48, 49],
+    "family": [
+      {
+        "id": 48,
+        "name": "Venonat",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 49,
+        "name": "Venomoth",
+        "method": "Level 31",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [50, 51],
+    "family": [
+      {
+        "id": 50,
+        "name": "Diglett",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 51,
+        "name": "Dugtrio",
+        "method": "Level 26",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [52, 53],
+    "family": [
+      {
+        "id": 52,
+        "name": "Meowth",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 53,
+        "name": "Persian",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [54, 55],
+    "family": [
+      {
+        "id": 54,
+        "name": "Psyduck",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 55,
+        "name": "Golduck",
+        "method": "Level 33",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [56, 57],
+    "family": [
+      {
+        "id": 56,
+        "name": "Mankey",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 57,
+        "name": "Primeape",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [58, 59],
+    "family": [
+      {
+        "id": 58,
+        "name": "Growlithe",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 59,
+        "name": "Arcanine",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [60, 61, 62],
+    "family": [
+      {
+        "id": 60,
+        "name": "Poliwag",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 61,
+        "name": "Poliwhirl",
+        "method": "Level 25",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 62,
+        "name": "Poliwrath",
+        "method": "Water Stone",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [63, 64, 65],
+    "family": [
+      {
+        "id": 63,
+        "name": "Arba",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 64,
+        "name": "Kadabra",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 65,
+        "name": "Alakazam",
+        "method": "Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [66, 67, 68],
+    "family": [
+      {
+        "id": 66,
+        "name": "Machop",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "method": "Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [69, 70, 71],
+    "family": [
+      {
+        "id": 69,
+        "name": "Bellsprout",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 70,
+        "name": "Weepinbell",
+        "method": "Level 21",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 71,
+        "name": "Victreebel",
+        "method": "Leaf Stone",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [72, 73],
+    "family": [
+      {
+        "id": 72,
+        "name": "Tentacool",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 73,
+        "name": "Tentacruel",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [74, 75, 76],
+    "family": [
+      {
+        "id": 74,
+        "name": "Geodude",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 75,
+        "name": "Graveler",
+        "method": "Level 25",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 76,
+        "name": "Golem",
+        "method": "Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [77, 78],
+    "family": [
+      {
+        "id": 77,
+        "name": "Ponyta",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 78,
+        "name": "Rapidash",
+        "method": "Level 40",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [79, 80],
+    "family": [
+      {
+        "id": 79,
+        "name": "Slowpoke",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 80,
+        "name": "Slowbro",
+        "method": "Level 37",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [81, 82],
+    "family": [
+      {
+        "id": 81,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 82,
+        "name": "",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [84, 85],
+    "family": [
+      {
+        "id": 84,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 85,
+        "name": "",
+        "method": "Level 31",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [86, 87],
+    "family": [
+      {
+        "id": 86,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 87,
+        "name": "",
+        "method": "Level 34",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [88, 89],
+    "family": [
+      {
+        "id": 88,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 89,
+        "name": "",
+        "method": "Level 38",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [90, 91],
+    "family": [
+      {
+        "id": 90,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 91,
+        "name": "",
+        "method": "Water Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [92, 93, 94],
+    "family": [
+      {
+        "id": 92,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 93,
+        "name": "",
+        "method": "Level 25",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 94,
+        "name": "",
+        "method": "Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [96, 97],
+    "family": [
+      {
+        "id": 96,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 97,
+        "name": "",
+        "method": "Level 26",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [98, 99],
+    "family": [
+      {
+        "id": 98,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 99,
+        "name": "",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [100, 101],
+    "family": [
+      {
+        "id": 100,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 101,
+        "name": "",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [102, 103],
+    "family": [
+      {
+        "id": 102,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 103,
+        "name": "",
+        "method": "Leaf Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [104, 105],
+    "family": [
+      {
+        "id": 104,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 105,
+        "name": "",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [109, 110],
+    "family": [
+      {
+        "id": 109,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 110,
+        "name": "",
+        "method": "Level 35",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [111, 112],
+    "family": [
+      {
+        "id": 111,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 112,
+        "name": "",
+        "method": "Level 42",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [116, 117],
+    "family": [
+      {
+        "id": 116,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 117,
+        "name": "",
+        "method": "Level 32",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [118, 119],
+    "family": [
+      {
+        "id": 118,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 119,
+        "name": "",
+        "method": "Level 33",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [120, 121],
+    "family": [
+      {
+        "id": 120,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 121,
+        "name": "",
+        "method": "Water Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [129, 130],
+    "family": [
+      {
+        "id": 129,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 130,
+        "name": "",
+        "method": "Level 20",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [133, 134, 135, 136],
+    "family": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "method": "Water Stone",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "method": "Thunder Stone",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [138, 139],
+    "family": [
+      {
+        "id": 138,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 139,
+        "name": "",
+        "method": "Level 40",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [140, 141],
+    "family": [
+      {
+        "id": 140,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 141,
+        "name": "",
+        "method": "Level 40",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [147, 148, 149],
+    "family": [
+      {
+        "id": 147,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 148,
+        "name": "",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 149,
+        "name": "",
+        "method": "Level 55",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  }
+]

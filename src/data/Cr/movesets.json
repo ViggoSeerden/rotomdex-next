@@ -1,0 +1,10502 @@
+[
+  {
+    "pokemon_id": 1,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 4
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 10
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 20
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 25
+      },
+      {
+        "move_name": "Growth",
+        "level": 32
+      },
+      {
+        "move_name": "Synthesis",
+        "level": 39
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": [
+      "Light Screen",
+      "Petal Dance",
+      "Razor Wind",
+      "Safeguard",
+      "Skull Bash"
+    ]
+  },
+  {
+    "pokemon_id": 2,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 4
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 10
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 22
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 29
+      },
+      {
+        "move_name": "Growth",
+        "level": 38
+      },
+      {
+        "move_name": "Synthesis",
+        "level": 47
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 56
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 3,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 4
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 10
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 22
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 29
+      },
+      {
+        "move_name": "Growth",
+        "level": 41
+      },
+      {
+        "move_name": "Synthesis",
+        "level": 53
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 4,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 7
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 13
+      },
+      {
+        "move_name": "Rage",
+        "level": 19
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 25
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 31
+      },
+      {
+        "move_name": "Slash",
+        "level": 37
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 43
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": [
+      "Ancient Power",
+      "Beat Up",
+      "Belly Drum",
+      "Bite",
+      "Outrage",
+      "Rock Slide"
+    ]
+  },
+  {
+    "pokemon_id": 5,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 7
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 13
+      },
+      {
+        "move_name": "Rage",
+        "level": 20
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 27
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 34
+      },
+      {
+        "move_name": "Slash",
+        "level": 41
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 48
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 6,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 7
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 13
+      },
+      {
+        "move_name": "Rage",
+        "level": 20
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 27
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 34
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 36
+      },
+      {
+        "move_name": "Slash",
+        "level": 44
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 54
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 64
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Fly",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 7,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 4
+      },
+      {
+        "move_name": "Bubble",
+        "level": 7
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 10
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 13
+      },
+      {
+        "move_name": "Bite",
+        "level": 18
+      },
+      {
+        "move_name": "Rapid Spin",
+        "level": 23
+      },
+      {
+        "move_name": "Protect",
+        "level": 28
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 33
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 40
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": ["Confusion", "Flail", "Foresight", "Haze", "Mirror Coat", "Mist"]
+  },
+  {
+    "pokemon_id": 8,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 4
+      },
+      {
+        "move_name": "Bubble",
+        "level": 7
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 10
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 13
+      },
+      {
+        "move_name": "Bite",
+        "level": 19
+      },
+      {
+        "move_name": "Rapid Spin",
+        "level": 25
+      },
+      {
+        "move_name": "Protect",
+        "level": 31
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 37
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 45
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 9,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 4
+      },
+      {
+        "move_name": "Bubble",
+        "level": 7
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 10
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 13
+      },
+      {
+        "move_name": "Bite",
+        "level": 19
+      },
+      {
+        "move_name": "Rapid Spin",
+        "level": 25
+      },
+      {
+        "move_name": "Protect",
+        "level": 31
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 42
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 55
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 68
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 10,
+    "level_up": [
+      {
+        "move_name": "String Shot",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 11,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Harden",
+        "level": 7
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 12,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 10
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 13
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 14
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 18
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 23
+      },
+      {
+        "move_name": "Gust",
+        "level": 28
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 34
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Nightmare",
+      "Protect",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 13,
+    "level_up": [
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "String Shot",
+        "level": 1
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 14,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Harden",
+        "level": 7
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 15,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 10
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 15
+      },
+      {
+        "move_name": "Twineedle",
+        "level": 20
+      },
+      {
+        "move_name": "Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 30
+      },
+      {
+        "move_name": "Pin Missile",
+        "level": 35
+      },
+      {
+        "move_name": "Agility",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 16,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Gust",
+        "level": 9
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 21
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 37
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Feint Attack", "Foresight", "Pursuit"]
+  },
+  {
+    "pokemon_id": 17,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Gust",
+        "level": 9
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 23
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 33
+      },
+      {
+        "move_name": "Agility",
+        "level": 43
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 18,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Gust",
+        "level": 9
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 23
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 33
+      },
+      {
+        "move_name": "Agility",
+        "level": 46
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 19,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Hyper Fang",
+        "level": 13
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 20
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 27
+      },
+      {
+        "move_name": "Super Fang",
+        "level": 34
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": [
+      "Bite",
+      "Counter",
+      "Flame Wheel",
+      "Fury Swipes",
+      "Reversal",
+      "Screech"
+    ]
+  },
+  {
+    "pokemon_id": 20,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Hyper Fang",
+        "level": 13
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 20
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 30
+      },
+      {
+        "move_name": "Super Fang",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 21,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 7
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 13
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 25
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 31
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 37
+      },
+      {
+        "move_name": "Agility",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": [
+      "False Swipe",
+      "Feint Attack",
+      "Quick Attack",
+      "Scary Face",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 22,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 7
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 13
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 26
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 32
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 40
+      },
+      {
+        "move_name": "Agility",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 23,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 9
+      },
+      {
+        "move_name": "Bite",
+        "level": 15
+      },
+      {
+        "move_name": "Glare",
+        "level": 23
+      },
+      {
+        "move_name": "Screech",
+        "level": 29
+      },
+      {
+        "move_name": "Acid",
+        "level": 37
+      },
+      {
+        "move_name": "Haze",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Beat Up", "Crunch", "Pursuit", "Slam", "Spite"]
+  },
+  {
+    "pokemon_id": 24,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 9
+      },
+      {
+        "move_name": "Bite",
+        "level": 15
+      },
+      {
+        "move_name": "Glare",
+        "level": 25
+      },
+      {
+        "move_name": "Screech",
+        "level": 33
+      },
+      {
+        "move_name": "Acid",
+        "level": 43
+      },
+      {
+        "move_name": "Haze",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 25,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 6
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 8
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 11
+      },
+      {
+        "move_name": "Double Team",
+        "level": 15
+      },
+      {
+        "move_name": "Slam",
+        "level": 20
+      },
+      {
+        "move_name": "Thunderbolt",
+        "level": 26
+      },
+      {
+        "move_name": "Agility",
+        "level": 33
+      },
+      {
+        "move_name": "Thunder",
+        "level": 41
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 26,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunderbolt",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 27,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 6
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 11
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 17
+      },
+      {
+        "move_name": "Slash",
+        "level": 23
+      },
+      {
+        "move_name": "Swift",
+        "level": 30
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 37
+      },
+      {
+        "move_name": "Sandstorm",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Counter", "Flail", "Metal Claw", "Rapid Spin", "Safeguard"]
+  },
+  {
+    "pokemon_id": 28,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 6
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 11
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 17
+      },
+      {
+        "move_name": "Slash",
+        "level": 24
+      },
+      {
+        "move_name": "Swift",
+        "level": 33
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 42
+      },
+      {
+        "move_name": "Sandstorm",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 29,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 8
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 12
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 17
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 23
+      },
+      {
+        "move_name": "Bite",
+        "level": 30
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": [
+      "Beat Up",
+      "Charm",
+      "Counter",
+      "Disable",
+      "Focus Energy",
+      "Supersonic",
+      "Take Down"
+    ]
+  },
+  {
+    "pokemon_id": 30,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 8
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 12
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 19
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 27
+      },
+      {
+        "move_name": "Bite",
+        "level": 36
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 31,
+    "level_up": [
+      {
+        "move_name": "Double Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 23
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 32,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 12
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 17
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 23
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 30
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": [
+      "Amnesia",
+      "Beat Up",
+      "Confusion",
+      "Counter",
+      "Disable",
+      "Supersonic",
+      "Take Down"
+    ]
+  },
+  {
+    "pokemon_id": 33,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 12
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 19
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 36
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 34,
+    "level_up": [
+      {
+        "move_name": "Double Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thrash",
+        "level": 23
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 35,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Encore",
+        "level": 4
+      },
+      {
+        "move_name": "Sing",
+        "level": 8
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 13
+      },
+      {
+        "move_name": "Minimize",
+        "level": 19
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 26
+      },
+      {
+        "move_name": "Metronome",
+        "level": 34
+      },
+      {
+        "move_name": "Moonlight",
+        "level": 43
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 36,
+    "level_up": [
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Metronome",
+        "level": 1
+      },
+      {
+        "move_name": "Moonlight",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 37,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Roar",
+        "level": 13
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 19
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 25
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 31
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 37
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": ["Disable", "Feint Attack", "Flail", "Hypnosis", "Spite"]
+  },
+  {
+    "pokemon_id": 38,
+    "level_up": [
+      {
+        "move_name": "Confuse Ray",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 1
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 39,
+    "level_up": [
+      {
+        "move_name": "Sing",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 4
+      },
+      {
+        "move_name": "Pound",
+        "level": 9
+      },
+      {
+        "move_name": "Disable",
+        "level": 14
+      },
+      {
+        "move_name": "Rollout",
+        "level": 19
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 24
+      },
+      {
+        "move_name": "Rest",
+        "level": 29
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 40,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 41,
+    "level_up": [
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 6
+      },
+      {
+        "move_name": "Bite",
+        "level": 12
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 19
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 27
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 36
+      },
+      {
+        "move_name": "Haze",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Feint Attack", "Gust", "Pursuit", "Quick Attack", "Whirlwind"]
+  },
+  {
+    "pokemon_id": 42,
+    "level_up": [
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 6
+      },
+      {
+        "move_name": "Bite",
+        "level": 12
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 19
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 30
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 42
+      },
+      {
+        "move_name": "Haze",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 43,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 7
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 14
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 16
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 18
+      },
+      {
+        "move_name": "Acid",
+        "level": 23
+      },
+      {
+        "move_name": "Moonlight",
+        "level": 32
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": ["Flail", "Razor Leaf", "Swords Dance", "Synthesis"]
+  },
+  {
+    "pokemon_id": 44,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 1
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 7
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 14
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 16
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 18
+      },
+      {
+        "move_name": "Acid",
+        "level": 24
+      },
+      {
+        "move_name": "Moonlight",
+        "level": 35
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 45,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 46,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 7
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 13
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 19
+      },
+      {
+        "move_name": "Spore",
+        "level": 25
+      },
+      {
+        "move_name": "Slash",
+        "level": 31
+      },
+      {
+        "move_name": "Growth",
+        "level": 37
+      },
+      {
+        "move_name": "Giga Drain",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": [
+      "Counter",
+      "False Swipe",
+      "Flail",
+      "Light Screen",
+      "Psybeam",
+      "Pursuit",
+      "Screech"
+    ]
+  },
+  {
+    "pokemon_id": 47,
+    "level_up": [
+      {
+        "move_name": "Poison Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 7
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 13
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 19
+      },
+      {
+        "move_name": "Spore",
+        "level": 28
+      },
+      {
+        "move_name": "Slash",
+        "level": 37
+      },
+      {
+        "move_name": "Growth",
+        "level": 46
+      },
+      {
+        "move_name": "Giga Drain",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Dig",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 48,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Foresight",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 9
+      },
+      {
+        "move_name": "Confusion",
+        "level": 17
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 20
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 25
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 28
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 33
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 36
+      },
+      {
+        "move_name": "Psychic",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Baton Pass", "Giga Drain", "Screech"]
+  },
+  {
+    "pokemon_id": 49,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Foresight",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 9
+      },
+      {
+        "move_name": "Confusion",
+        "level": 17
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 20
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 25
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 28
+      },
+      {
+        "move_name": "Gust",
+        "level": 31
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 36
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 42
+      },
+      {
+        "move_name": "Psychic",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 50,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 5
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 9
+      },
+      {
+        "move_name": "Dig",
+        "level": 17
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 25
+      },
+      {
+        "move_name": "Slash",
+        "level": 33
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 41
+      },
+      {
+        "move_name": "Fissure",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Ancient Power", "Beat Up", "Feint Attack", "Pursuit", "Screech"]
+  },
+  {
+    "pokemon_id": 51,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 5
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 9
+      },
+      {
+        "move_name": "Dig",
+        "level": 17
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 25
+      },
+      {
+        "move_name": "Slash",
+        "level": 37
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 49
+      },
+      {
+        "move_name": "Fissure",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 52,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 11
+      },
+      {
+        "move_name": "Pay Day",
+        "level": 20
+      },
+      {
+        "move_name": "Feint Attack",
+        "level": 28
+      },
+      {
+        "move_name": "Screech",
+        "level": 35
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 41
+      },
+      {
+        "move_name": "Slash",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Amnesia", "Charm", "Hypnosis", "Spite"]
+  },
+  {
+    "pokemon_id": 53,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 11
+      },
+      {
+        "move_name": "Pay Day",
+        "level": 20
+      },
+      {
+        "move_name": "Feint Attack",
+        "level": 29
+      },
+      {
+        "move_name": "Screech",
+        "level": 38
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 46
+      },
+      {
+        "move_name": "Slash",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Roar",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 54,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 5
+      },
+      {
+        "move_name": "Disable",
+        "level": 10
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Screech",
+        "level": 23
+      },
+      {
+        "move_name": "Psych Up",
+        "level": 31
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 40
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": [
+      "Cross Chop",
+      "Foresight",
+      "Future Sight",
+      "Hypnosis",
+      "Ice Beam",
+      "Light Screen",
+      "Psybeam",
+      "Psychic"
+    ]
+  },
+  {
+    "pokemon_id": 55,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 5
+      },
+      {
+        "move_name": "Disable",
+        "level": 10
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Screech",
+        "level": 23
+      },
+      {
+        "move_name": "Psych Up",
+        "level": 31
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 44
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 58
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 56,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 9
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 21
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 33
+      },
+      {
+        "move_name": "Cross Chop",
+        "level": 39
+      },
+      {
+        "move_name": "Screech",
+        "level": 45
+      },
+      {
+        "move_name": "Thrash",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": [
+      "Beat Up",
+      "Counter",
+      "Foresight",
+      "Meditate",
+      "Reversal",
+      "Rock Slide"
+    ]
+  },
+  {
+    "pokemon_id": 57,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Rage",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 9
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 21
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Rage",
+        "level": 28
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 36
+      },
+      {
+        "move_name": "Cross Chop",
+        "level": 45
+      },
+      {
+        "move_name": "Screech",
+        "level": 54
+      },
+      {
+        "move_name": "Thrash",
+        "level": 63
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 58,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Roar",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 9
+      },
+      {
+        "move_name": "Leer",
+        "level": 18
+      },
+      {
+        "move_name": "Take Down",
+        "level": 26
+      },
+      {
+        "move_name": "Flame Wheel",
+        "level": 34
+      },
+      {
+        "move_name": "Agility",
+        "level": 42
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": ["Body Slam", "Crunch", "Fire Spin", "Safeguard", "Thrash"]
+  },
+  {
+    "pokemon_id": 59,
+    "level_up": [
+      {
+        "move_name": "Flame Wheel",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Roar",
+        "level": 1
+      },
+      {
+        "move_name": "Take Down",
+        "level": 1
+      },
+      {
+        "move_name": "Extreme Speed",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 60,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 7
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 13
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 19
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 25
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 31
+      },
+      {
+        "move_name": "Belly Drum",
+        "level": 37
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": ["Bubble Beam", "Haze", "Mind Reader", "Mist", "Splash"]
+  },
+  {
+    "pokemon_id": 61,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 7
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 13
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 19
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 27
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 35
+      },
+      {
+        "move_name": "Belly Drum",
+        "level": 43
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 62,
+    "level_up": [
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Submission",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Submission",
+        "level": 35
+      },
+      {
+        "move_name": "Mind Reader",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 63,
+    "level_up": [
+      {
+        "move_name": "Teleport",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Barrier", "Encore", "Light Screen"]
+  },
+  {
+    "pokemon_id": 64,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Kinesis",
+        "level": 1
+      },
+      {
+        "move_name": "Teleport",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Disable",
+        "level": 18
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 21
+      },
+      {
+        "move_name": "Recover",
+        "level": 26
+      },
+      {
+        "move_name": "Future Sight",
+        "level": 31
+      },
+      {
+        "move_name": "Psychic",
+        "level": 38
+      },
+      {
+        "move_name": "Reflect",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 65,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Kinesis",
+        "level": 1
+      },
+      {
+        "move_name": "Teleport",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Disable",
+        "level": 18
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 21
+      },
+      {
+        "move_name": "Recover",
+        "level": 26
+      },
+      {
+        "move_name": "Future Sight",
+        "level": 31
+      },
+      {
+        "move_name": "Psychic",
+        "level": 38
+      },
+      {
+        "move_name": "Reflect",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 66,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 7
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 13
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 19
+      },
+      {
+        "move_name": "Foresight",
+        "level": 25
+      },
+      {
+        "move_name": "Vital Throw",
+        "level": 31
+      },
+      {
+        "move_name": "Cross Chop",
+        "level": 37
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 43
+      },
+      {
+        "move_name": "Submission",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": ["Encore", "Light Screen", "Meditate", "Rolling Kick"]
+  },
+  {
+    "pokemon_id": 67,
+    "level_up": [
+      {
+        "move_name": "Focus Energy",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 8
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 19
+      },
+      {
+        "move_name": "Foresight",
+        "level": 25
+      },
+      {
+        "move_name": "Vital Throw",
+        "level": 34
+      },
+      {
+        "move_name": "Cross Chop",
+        "level": 43
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 52
+      },
+      {
+        "move_name": "Submission",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 68,
+    "level_up": [
+      {
+        "move_name": "Focus Energy",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 8
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 19
+      },
+      {
+        "move_name": "Foresight",
+        "level": 25
+      },
+      {
+        "move_name": "Vital Throw",
+        "level": 34
+      },
+      {
+        "move_name": "Cross Chop",
+        "level": 43
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 52
+      },
+      {
+        "move_name": "Submission",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 69,
+    "level_up": [
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Growth",
+        "level": 6
+      },
+      {
+        "move_name": "Wrap",
+        "level": 11
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 17
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 19
+      },
+      {
+        "move_name": "Acid",
+        "level": 23
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 30
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 37
+      },
+      {
+        "move_name": "Slam",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": ["Encore", "Leech Life", "Reflect", "Swords Dance", "Synthesis"]
+  },
+  {
+    "pokemon_id": 70,
+    "level_up": [
+      {
+        "move_name": "Growth",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Growth",
+        "level": 6
+      },
+      {
+        "move_name": "Wrap",
+        "level": 11
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 17
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 19
+      },
+      {
+        "move_name": "Acid",
+        "level": 24
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 33
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 42
+      },
+      {
+        "move_name": "Slam",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 71,
+    "level_up": [
+      {
+        "move_name": "Razor Leaf",
+        "level": 1
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Sweet Scent",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 72,
+    "level_up": [
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 6
+      },
+      {
+        "move_name": "Constrict",
+        "level": 12
+      },
+      {
+        "move_name": "Acid",
+        "level": 19
+      },
+      {
+        "move_name": "Bubble Beam",
+        "level": 25
+      },
+      {
+        "move_name": "Wrap",
+        "level": 30
+      },
+      {
+        "move_name": "Barrier",
+        "level": 36
+      },
+      {
+        "move_name": "Screech",
+        "level": 43
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": ["Aurora Beam", "Haze", "Mirror Coat", "Rapid Spin", "Safeguard"]
+  },
+  {
+    "pokemon_id": 73,
+    "level_up": [
+      {
+        "move_name": "Constrict",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 6
+      },
+      {
+        "move_name": "Constrict",
+        "level": 12
+      },
+      {
+        "move_name": "Acid",
+        "level": 19
+      },
+      {
+        "move_name": "Bubble Beam",
+        "level": 25
+      },
+      {
+        "move_name": "Wrap",
+        "level": 30
+      },
+      {
+        "move_name": "Barrier",
+        "level": 38
+      },
+      {
+        "move_name": "Screech",
+        "level": 47
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 74,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 6
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 11
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 26
+      },
+      {
+        "move_name": "Rollout",
+        "level": 31
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 36
+      },
+      {
+        "move_name": "Explosion",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Toxic"
+    ],
+    "egg": ["Mega Punch", "Rock Slide"]
+  },
+  {
+    "pokemon_id": 75,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 6
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 11
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 27
+      },
+      {
+        "move_name": "Rollout",
+        "level": 34
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 41
+      },
+      {
+        "move_name": "Explosion",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 76,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 1
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 6
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 11
+      },
+      {
+        "move_name": "Magnitude",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 27
+      },
+      {
+        "move_name": "Rollout",
+        "level": 34
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 41
+      },
+      {
+        "move_name": "Explosion",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Defense Curl",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 77,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 4
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 8
+      },
+      {
+        "move_name": "Ember",
+        "level": 13
+      },
+      {
+        "move_name": "Stomp",
+        "level": 19
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 26
+      },
+      {
+        "move_name": "Take Down",
+        "level": 34
+      },
+      {
+        "move_name": "Agility",
+        "level": 43
+      },
+      {
+        "move_name": "Fire Blast",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": [
+      "Charm",
+      "Double Kick",
+      "Flame Wheel",
+      "Hypnosis",
+      "Quick Attack",
+      "Thrash"
+    ]
+  },
+  {
+    "pokemon_id": 78,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 4
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 8
+      },
+      {
+        "move_name": "Ember",
+        "level": 13
+      },
+      {
+        "move_name": "Stomp",
+        "level": 19
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 26
+      },
+      {
+        "move_name": "Take Down",
+        "level": 34
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 40
+      },
+      {
+        "move_name": "Agility",
+        "level": 47
+      },
+      {
+        "move_name": "Fire Blast",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 79,
+    "level_up": [
+      {
+        "move_name": "Curse",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 6
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 15
+      },
+      {
+        "move_name": "Confusion",
+        "level": 20
+      },
+      {
+        "move_name": "Disable",
+        "level": 29
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 34
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 43
+      },
+      {
+        "move_name": "Psychic",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dream Eater",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Belly Drum", "Future Sight", "Safeguard", "Stomp"]
+  },
+  {
+    "pokemon_id": 80,
+    "level_up": [
+      {
+        "move_name": "Curse",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 6
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 15
+      },
+      {
+        "move_name": "Confusion",
+        "level": 20
+      },
+      {
+        "move_name": "Disable",
+        "level": 29
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 34
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 37
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 46
+      },
+      {
+        "move_name": "Psychic",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Flash",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 81,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 6
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 11
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 16
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 21
+      },
+      {
+        "move_name": "Lock On",
+        "level": 27
+      },
+      {
+        "move_name": "Swift",
+        "level": 33
+      },
+      {
+        "move_name": "Screech",
+        "level": 39
+      },
+      {
+        "move_name": "Zap Cannon",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Hidden Power",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 82,
+    "level_up": [
+      {
+        "move_name": "Sonic Boom",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 6
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 11
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 16
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 21
+      },
+      {
+        "move_name": "Lock On",
+        "level": 27
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 35
+      },
+      {
+        "move_name": "Screech",
+        "level": 43
+      },
+      {
+        "move_name": "Zap Cannon",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 83,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Leer",
+        "level": 13
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 19
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 25
+      },
+      {
+        "move_name": "Agility",
+        "level": 31
+      },
+      {
+        "move_name": "Slash",
+        "level": 37
+      },
+      {
+        "move_name": "False Swipe",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Flail", "Foresight", "Gust", "Mirror Move", "Quick Attack"]
+  },
+  {
+    "pokemon_id": 84,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 9
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 13
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 21
+      },
+      {
+        "move_name": "Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 33
+      },
+      {
+        "move_name": "Agility",
+        "level": 37
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Feint Attack", "Flail", "Haze", "Quick Attack", "Supersonic"]
+  },
+  {
+    "pokemon_id": 85,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 1
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 9
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 13
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 21
+      },
+      {
+        "move_name": "Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 38
+      },
+      {
+        "move_name": "Agility",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 86,
+    "level_up": [
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 5
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 16
+      },
+      {
+        "move_name": "Rest",
+        "level": 21
+      },
+      {
+        "move_name": "Take Down",
+        "level": 32
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 37
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": ["Disable", "Encore", "Lick", "Peck", "Perish Song", "Slam"]
+  },
+  {
+    "pokemon_id": 87,
+    "level_up": [
+      {
+        "move_name": "Aurora Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 5
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 16
+      },
+      {
+        "move_name": "Rest",
+        "level": 21
+      },
+      {
+        "move_name": "Take Down",
+        "level": 32
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 43
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 88,
+    "level_up": [
+      {
+        "move_name": "Poison Gas",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Harden",
+        "level": 5
+      },
+      {
+        "move_name": "Disable",
+        "level": 10
+      },
+      {
+        "move_name": "Sludge",
+        "level": 16
+      },
+      {
+        "move_name": "Minimize",
+        "level": 23
+      },
+      {
+        "move_name": "Screech",
+        "level": 31
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 40
+      },
+      {
+        "move_name": "Sludge Bomb",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Haze", "Lick", "Mean Look"]
+  },
+  {
+    "pokemon_id": 89,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Minimize",
+        "level": 23
+      },
+      {
+        "move_name": "Screech",
+        "level": 31
+      },
+      {
+        "move_name": "Harden",
+        "level": 33
+      },
+      {
+        "move_name": "Disable",
+        "level": 37
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 45
+      },
+      {
+        "move_name": "Sludge",
+        "level": 45
+      },
+      {
+        "move_name": "Sludge Bomb",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 90,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 9
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 17
+      },
+      {
+        "move_name": "Protect",
+        "level": 25
+      },
+      {
+        "move_name": "Leer",
+        "level": 33
+      },
+      {
+        "move_name": "Clamp",
+        "level": 41
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": ["Barrier", "Bubble Beam", "Rapid Spin", "Screech", "Take Down"]
+  },
+  {
+    "pokemon_id": 91,
+    "level_up": [
+      {
+        "move_name": "Aurora Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Protect",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Spikes",
+        "level": 33
+      },
+      {
+        "move_name": "Spike Cannon",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 92,
+    "level_up": [
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Spite",
+        "level": 8
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 13
+      },
+      {
+        "move_name": "Curse",
+        "level": 16
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 21
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 28
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 33
+      },
+      {
+        "move_name": "Destiny Bond",
+        "level": 36
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Haze", "Perish Song", "Psywave"]
+  },
+  {
+    "pokemon_id": 93,
+    "level_up": [
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Spite",
+        "level": 1
+      },
+      {
+        "move_name": "Spite",
+        "level": 8
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 13
+      },
+      {
+        "move_name": "Curse",
+        "level": 16
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 21
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 31
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 39
+      },
+      {
+        "move_name": "Destiny Bond",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 94,
+    "level_up": [
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Spite",
+        "level": 1
+      },
+      {
+        "move_name": "Spite",
+        "level": 8
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 13
+      },
+      {
+        "move_name": "Curse",
+        "level": 16
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 21
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 31
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 39
+      },
+      {
+        "move_name": "Destiny Bond",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Frustration",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 95,
+    "level_up": [
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Bind",
+        "level": 10
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 14
+      },
+      {
+        "move_name": "Harden",
+        "level": 23
+      },
+      {
+        "move_name": "Rage",
+        "level": 27
+      },
+      {
+        "move_name": "Sandstorm",
+        "level": 36
+      },
+      {
+        "move_name": "Slam",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Toxic"
+    ],
+    "egg": ["Flail", "Rock Slide"]
+  },
+  {
+    "pokemon_id": 96,
+    "level_up": [
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 10
+      },
+      {
+        "move_name": "Confusion",
+        "level": 18
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 25
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 31
+      },
+      {
+        "move_name": "Meditate",
+        "level": 36
+      },
+      {
+        "move_name": "Psychic",
+        "level": 40
+      },
+      {
+        "move_name": "Psych Up",
+        "level": 43
+      },
+      {
+        "move_name": "Future Sight",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Barrier", "Light Screen"]
+  },
+  {
+    "pokemon_id": 97,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 10
+      },
+      {
+        "move_name": "Confusion",
+        "level": 18
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 25
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 33
+      },
+      {
+        "move_name": "Meditate",
+        "level": 40
+      },
+      {
+        "move_name": "Psychic",
+        "level": 49
+      },
+      {
+        "move_name": "Psych Up",
+        "level": 55
+      },
+      {
+        "move_name": "Future Sight",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 98,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 5
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 12
+      },
+      {
+        "move_name": "Harden",
+        "level": 16
+      },
+      {
+        "move_name": "Stomp",
+        "level": 23
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 27
+      },
+      {
+        "move_name": "Protect",
+        "level": 34
+      },
+      {
+        "move_name": "Crabhammer",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Hidden Power",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": ["Amnesia", "Dig", "Flail", "Haze", "Slam"]
+  },
+  {
+    "pokemon_id": 99,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 5
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 12
+      },
+      {
+        "move_name": "Harden",
+        "level": 16
+      },
+      {
+        "move_name": "Stomp",
+        "level": 23
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 27
+      },
+      {
+        "move_name": "Protect",
+        "level": 38
+      },
+      {
+        "move_name": "Crabhammer",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 100,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Screech",
+        "level": 9
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 17
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 23
+      },
+      {
+        "move_name": "Rollout",
+        "level": 29
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 33
+      },
+      {
+        "move_name": "Swift",
+        "level": 37
+      },
+      {
+        "move_name": "Explosion",
+        "level": 39
+      },
+      {
+        "move_name": "Mirror Coat",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 101,
+    "level_up": [
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Screech",
+        "level": 9
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 17
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 23
+      },
+      {
+        "move_name": "Rollout",
+        "level": 29
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 34
+      },
+      {
+        "move_name": "Swift",
+        "level": 40
+      },
+      {
+        "move_name": "Explosion",
+        "level": 44
+      },
+      {
+        "move_name": "Mirror Coat",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 102,
+    "level_up": [
+      {
+        "move_name": "Barrage",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Reflect",
+        "level": 7
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 13
+      },
+      {
+        "move_name": "Confusion",
+        "level": 19
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 25
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 31
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 37
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Ancient Power", "Mega Drain", "Moonlight", "Reflect", "Synthesis"]
+  },
+  {
+    "pokemon_id": 103,
+    "level_up": [
+      {
+        "move_name": "Barrage",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 19
+      },
+      {
+        "move_name": "Egg Bomb",
+        "level": 31
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 104,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 5
+      },
+      {
+        "move_name": "Bone Club",
+        "level": 9
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 13
+      },
+      {
+        "move_name": "Leer",
+        "level": 17
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 21
+      },
+      {
+        "move_name": "Bonemerang",
+        "level": 25
+      },
+      {
+        "move_name": "Rage",
+        "level": 29
+      },
+      {
+        "move_name": "False Swipe",
+        "level": 33
+      },
+      {
+        "move_name": "Thrash",
+        "level": 37
+      },
+      {
+        "move_name": "Bone Rush",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": [
+      "Ancient Power",
+      "Belly Drum",
+      "Perish Song",
+      "Rock Slide",
+      "Screech",
+      "Skull Bash",
+      "Swords Dance"
+    ]
+  },
+  {
+    "pokemon_id": 105,
+    "level_up": [
+      {
+        "move_name": "Bone Club",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 5
+      },
+      {
+        "move_name": "Bone Club",
+        "level": 9
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 13
+      },
+      {
+        "move_name": "Leer",
+        "level": 17
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 21
+      },
+      {
+        "move_name": "Bonemerang",
+        "level": 25
+      },
+      {
+        "move_name": "Rage",
+        "level": 32
+      },
+      {
+        "move_name": "False Swipe",
+        "level": 39
+      },
+      {
+        "move_name": "Thrash",
+        "level": 46
+      },
+      {
+        "move_name": "Bone Rush",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 106,
+    "level_up": [
+      {
+        "move_name": "Double Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Meditate",
+        "level": 6
+      },
+      {
+        "move_name": "Rolling Kick",
+        "level": 11
+      },
+      {
+        "move_name": "Jump Kick",
+        "level": 16
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 21
+      },
+      {
+        "move_name": "High Jump Kick",
+        "level": 26
+      },
+      {
+        "move_name": "Mind Reader",
+        "level": 31
+      },
+      {
+        "move_name": "Foresight",
+        "level": 36
+      },
+      {
+        "move_name": "Endure",
+        "level": 41
+      },
+      {
+        "move_name": "Mega Kick",
+        "level": 46
+      },
+      {
+        "move_name": "Reversal",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 107,
+    "level_up": [
+      {
+        "move_name": "Comet Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Agility",
+        "level": 7
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 13
+      },
+      {
+        "move_name": "Fire Punch",
+        "level": 26
+      },
+      {
+        "move_name": "Ice Punch",
+        "level": 26
+      },
+      {
+        "move_name": "Thunder Punch",
+        "level": 26
+      },
+      {
+        "move_name": "Mach Punch",
+        "level": 32
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 38
+      },
+      {
+        "move_name": "Detect",
+        "level": 44
+      },
+      {
+        "move_name": "Counter",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Ice Punch",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 108,
+    "level_up": [
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 7
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 13
+      },
+      {
+        "move_name": "Stomp",
+        "level": 19
+      },
+      {
+        "move_name": "Wrap",
+        "level": 25
+      },
+      {
+        "move_name": "Disable",
+        "level": 31
+      },
+      {
+        "move_name": "Slam",
+        "level": 37
+      },
+      {
+        "move_name": "Screech",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": ["Belly Drum", "Body Slam", "Magnitude"]
+  },
+  {
+    "pokemon_id": 109,
+    "level_up": [
+      {
+        "move_name": "Poison Gas",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Smog",
+        "level": 9
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 17
+      },
+      {
+        "move_name": "Sludge",
+        "level": 21
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 25
+      },
+      {
+        "move_name": "Haze",
+        "level": 33
+      },
+      {
+        "move_name": "Explosion",
+        "level": 41
+      },
+      {
+        "move_name": "Destiny Bond",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Hidden Power",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Destiny Bond", "Pain Split", "Psybeam", "Psywave", "Screech"]
+  },
+  {
+    "pokemon_id": 110,
+    "level_up": [
+      {
+        "move_name": "Poison Gas",
+        "level": 1
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 1
+      },
+      {
+        "move_name": "Smog",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Smog",
+        "level": 9
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 17
+      },
+      {
+        "move_name": "Sludge",
+        "level": 21
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 25
+      },
+      {
+        "move_name": "Haze",
+        "level": 33
+      },
+      {
+        "move_name": "Explosion",
+        "level": 44
+      },
+      {
+        "move_name": "Destiny Bond",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rollout",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 111,
+    "level_up": [
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 13
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 19
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 31
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 37
+      },
+      {
+        "move_name": "Take Down",
+        "level": 49
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": [
+      "Counter",
+      "Crunch",
+      "Magnitude",
+      "Pursuit",
+      "Reversal",
+      "Rock Slide",
+      "Thrash"
+    ]
+  },
+  {
+    "pokemon_id": 112,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 13
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 19
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 31
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 37
+      },
+      {
+        "move_name": "Take Down",
+        "level": 54
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Dig",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 113,
+    "level_up": [
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 5
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 9
+      },
+      {
+        "move_name": "Soft Boiled",
+        "level": 13
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 17
+      },
+      {
+        "move_name": "Minimize",
+        "level": 23
+      },
+      {
+        "move_name": "Sing",
+        "level": 29
+      },
+      {
+        "move_name": "Egg Bomb",
+        "level": 35
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 41
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 49
+      },
+      {
+        "move_name": "Double Edge",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Heal Bell", "Metronome", "Present"]
+  },
+  {
+    "pokemon_id": 114,
+    "level_up": [
+      {
+        "move_name": "Constrict",
+        "level": 1
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 4
+      },
+      {
+        "move_name": "Absorb",
+        "level": 10
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 13
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 19
+      },
+      {
+        "move_name": "Bind",
+        "level": 25
+      },
+      {
+        "move_name": "Mega Drain",
+        "level": 31
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 34
+      },
+      {
+        "move_name": "Slam",
+        "level": 40
+      },
+      {
+        "move_name": "Growth",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Psych Up",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Sweet Scent",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Amnesia", "Confusion", "Flail", "Mega Drain", "Reflect"]
+  },
+  {
+    "pokemon_id": 115,
+    "level_up": [
+      {
+        "move_name": "Comet Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 7
+      },
+      {
+        "move_name": "Bite",
+        "level": 13
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 19
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 25
+      },
+      {
+        "move_name": "Rage",
+        "level": 31
+      },
+      {
+        "move_name": "Endure",
+        "level": 37
+      },
+      {
+        "move_name": "Dizzy Punch",
+        "level": 43
+      },
+      {
+        "move_name": "Reversal",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Disable", "Focus Energy", "Foresight", "Safeguard", "Stomp"]
+  },
+  {
+    "pokemon_id": 116,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 8
+      },
+      {
+        "move_name": "Leer",
+        "level": 15
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 22
+      },
+      {
+        "move_name": "Twister",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 36
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": [
+      "Aurora Beam",
+      "Disable",
+      "Dragon Rage",
+      "Flail",
+      "Octazooka",
+      "Splash"
+    ]
+  },
+  {
+    "pokemon_id": 117,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 8
+      },
+      {
+        "move_name": "Leer",
+        "level": 15
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 22
+      },
+      {
+        "move_name": "Twister",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 40
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 118,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 10
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Flail",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 29
+      },
+      {
+        "move_name": "Waterfall",
+        "level": 38
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 43
+      },
+      {
+        "move_name": "Agility",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall"
+    ],
+    "egg": ["Haze", "Hydro Pump", "Psybeam"]
+  },
+  {
+    "pokemon_id": 119,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 10
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Flail",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 29
+      },
+      {
+        "move_name": "Waterfall",
+        "level": 41
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 49
+      },
+      {
+        "move_name": "Agility",
+        "level": 61
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 120,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 7
+      },
+      {
+        "move_name": "Rapid Spin",
+        "level": 13
+      },
+      {
+        "move_name": "Recover",
+        "level": 19
+      },
+      {
+        "move_name": "Swift",
+        "level": 25
+      },
+      {
+        "move_name": "Bubble Beam",
+        "level": 31
+      },
+      {
+        "move_name": "Minimize",
+        "level": 37
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 43
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 121,
+    "level_up": [
+      {
+        "move_name": "Bubble Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Rapid Spin",
+        "level": 1
+      },
+      {
+        "move_name": "Recover",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 37
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 122,
+    "level_up": [
+      {
+        "move_name": "Barrier",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 6
+      },
+      {
+        "move_name": "Substitute",
+        "level": 11
+      },
+      {
+        "move_name": "Meditate",
+        "level": 16
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 21
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 26
+      },
+      {
+        "move_name": "Reflect",
+        "level": 26
+      },
+      {
+        "move_name": "Encore",
+        "level": 31
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 36
+      },
+      {
+        "move_name": "Baton Pass",
+        "level": 41
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Future Sight", "Hypnosis", "Mimic"]
+  },
+  {
+    "pokemon_id": 123,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 6
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 12
+      },
+      {
+        "move_name": "False Swipe",
+        "level": 18
+      },
+      {
+        "move_name": "Agility",
+        "level": 24
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 30
+      },
+      {
+        "move_name": "Slash",
+        "level": 36
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 42
+      },
+      {
+        "move_name": "Double Team",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": [
+      "Baton Pass",
+      "Counter",
+      "Light Screen",
+      "Razor Wind",
+      "Reversal",
+      "Safeguard"
+    ]
+  },
+  {
+    "pokemon_id": 124,
+    "level_up": [
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Lovely Kiss",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Powder Snow",
+        "level": 1
+      },
+      {
+        "move_name": "Lovely Kiss",
+        "level": 9
+      },
+      {
+        "move_name": "Powder Snow",
+        "level": 13
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 21
+      },
+      {
+        "move_name": "Ice Punch",
+        "level": 25
+      },
+      {
+        "move_name": "Mean Look",
+        "level": 35
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 41
+      },
+      {
+        "move_name": "Perish Song",
+        "level": 51
+      },
+      {
+        "move_name": "Blizzard",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Sweet Scent",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 125,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Punch",
+        "level": 9
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 17
+      },
+      {
+        "move_name": "Swift",
+        "level": 25
+      },
+      {
+        "move_name": "Screech",
+        "level": 36
+      },
+      {
+        "move_name": "Thunderbolt",
+        "level": 47
+      },
+      {
+        "move_name": "Thunder",
+        "level": 58
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 126,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Fire Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Smog",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 7
+      },
+      {
+        "move_name": "Smog",
+        "level": 13
+      },
+      {
+        "move_name": "Fire Punch",
+        "level": 19
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 25
+      },
+      {
+        "move_name": "Sunny Day",
+        "level": 33
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 41
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 49
+      },
+      {
+        "move_name": "Fire Blast",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Psychic",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Thunder Punch",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 127,
+    "level_up": [
+      {
+        "move_name": "Vice Grip",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 7
+      },
+      {
+        "move_name": "Bind",
+        "level": 13
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 19
+      },
+      {
+        "move_name": "Harden",
+        "level": 25
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 31
+      },
+      {
+        "move_name": "Submission",
+        "level": 37
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Flail", "Fury Attack"]
+  },
+  {
+    "pokemon_id": 128,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 4
+      },
+      {
+        "move_name": "Rage",
+        "level": 8
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 13
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 19
+      },
+      {
+        "move_name": "Pursuit",
+        "level": 26
+      },
+      {
+        "move_name": "Rest",
+        "level": 34
+      },
+      {
+        "move_name": "Thrash",
+        "level": 43
+      },
+      {
+        "move_name": "Take Down",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Protect",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 129,
+    "level_up": [
+      {
+        "move_name": "Splash",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 15
+      },
+      {
+        "move_name": "Flail",
+        "level": 30
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 130,
+    "level_up": [
+      {
+        "move_name": "Thrash",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 20
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Leer",
+        "level": 30
+      },
+      {
+        "move_name": "Twister",
+        "level": 35
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 40
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 45
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 131,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Mist",
+        "level": 8
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 15
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 22
+      },
+      {
+        "move_name": "Perish Song",
+        "level": 29
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 36
+      },
+      {
+        "move_name": "Rain Dance",
+        "level": 43
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 50
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dragon Breath",
+      "Dream Eater",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Nightmare",
+      "Protect",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sleep Talk",
+      "Snore",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Toxic",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": ["Aurora Beam", "Foresight"]
+  },
+  {
+    "pokemon_id": 132,
+    "level_up": [
+      {
+        "move_name": "Transform",
+        "level": 1
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 133,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Growl",
+        "level": 16
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 23
+      },
+      {
+        "move_name": "Bite",
+        "level": 30
+      },
+      {
+        "move_name": "Baton Pass",
+        "level": 36
+      },
+      {
+        "move_name": "Take Down",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": ["Charm", "Flail"]
+  },
+  {
+    "pokemon_id": 134,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 16
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 23
+      },
+      {
+        "move_name": "Bite",
+        "level": 30
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 36
+      },
+      {
+        "move_name": "Haze",
+        "level": 42
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 47
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 135,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 16
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 23
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 30
+      },
+      {
+        "move_name": "Pin Missile",
+        "level": 36
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 42
+      },
+      {
+        "move_name": "Agility",
+        "level": 47
+      },
+      {
+        "move_name": "Thunder",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 136,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Ember",
+        "level": 16
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 23
+      },
+      {
+        "move_name": "Bite",
+        "level": 30
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 36
+      },
+      {
+        "move_name": "Smog",
+        "level": 42
+      },
+      {
+        "move_name": "Leer",
+        "level": 47
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 137,
+    "level_up": [
+      {
+        "move_name": "Conversion",
+        "level": 1
+      },
+      {
+        "move_name": "Conversion 2",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Agility",
+        "level": 9
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 12
+      },
+      {
+        "move_name": "Recover",
+        "level": 20
+      },
+      {
+        "move_name": "Sharpen",
+        "level": 24
+      },
+      {
+        "move_name": "Lock On",
+        "level": 32
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 36
+      },
+      {
+        "move_name": "Zap Cannon",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Dream Eater",
+      "Endure",
+      "Flash",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Iron Tail",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 138,
+    "level_up": [
+      {
+        "move_name": "Constrict",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 13
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 19
+      },
+      {
+        "move_name": "Leer",
+        "level": 31
+      },
+      {
+        "move_name": "Protect",
+        "level": 37
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 49
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": ["Aurora Beam", "Bubble Beam", "Haze", "Slam", "Supersonic"]
+  },
+  {
+    "pokemon_id": 139,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Constrict",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 13
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 19
+      },
+      {
+        "move_name": "Leer",
+        "level": 31
+      },
+      {
+        "move_name": "Protect",
+        "level": 37
+      },
+      {
+        "move_name": "Spike Cannon",
+        "level": 40
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 54
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 140,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Absorb",
+        "level": 10
+      },
+      {
+        "move_name": "Leer",
+        "level": 19
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 28
+      },
+      {
+        "move_name": "Endure",
+        "level": 37
+      },
+      {
+        "move_name": "Mega Drain",
+        "level": 46
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Giga Drain",
+      "Hidden Power",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Swagger",
+      "Thief",
+      "Toxic"
+    ],
+    "egg": ["Aurora Beam", "Bubble Beam", "Dig", "Flail", "Rapid Spin"]
+  },
+  {
+    "pokemon_id": 141,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Absorb",
+        "level": 10
+      },
+      {
+        "move_name": "Leer",
+        "level": 19
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 28
+      },
+      {
+        "move_name": "Endure",
+        "level": 37
+      },
+      {
+        "move_name": "Slash",
+        "level": 40
+      },
+      {
+        "move_name": "Mega Drain",
+        "level": 51
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Double Team",
+      "Endure",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Thief",
+      "Toxic",
+      "Whirlpool"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 142,
+    "level_up": [
+      {
+        "move_name": "Wing Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Agility",
+        "level": 8
+      },
+      {
+        "move_name": "Bite",
+        "level": 15
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 22
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 29
+      },
+      {
+        "move_name": "Scary Face",
+        "level": 36
+      },
+      {
+        "move_name": "Take Down",
+        "level": 43
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dragon Breath",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fly",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Iron Tail",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": ["Foresight", "Pursuit", "Whirlwind"]
+  },
+  {
+    "pokemon_id": 143,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 8
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 15
+      },
+      {
+        "move_name": "Belly Drum",
+        "level": 22
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 29
+      },
+      {
+        "move_name": "Rest",
+        "level": 36
+      },
+      {
+        "move_name": "Snore",
+        "level": 36
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 43
+      },
+      {
+        "move_name": "Rollout",
+        "level": 50
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Defense Curl",
+      "Double Team",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": ["Lick"]
+  },
+  {
+    "pokemon_id": 144,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Powder Snow",
+        "level": 1
+      },
+      {
+        "move_name": "Mist",
+        "level": 13
+      },
+      {
+        "move_name": "Agility",
+        "level": 25
+      },
+      {
+        "move_name": "Mind Reader",
+        "level": 37
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 49
+      },
+      {
+        "move_name": "Reflect",
+        "level": 61
+      },
+      {
+        "move_name": "Blizzard",
+        "level": 73
+      }
+    ],
+    "tm": [
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Icy Wind",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 145,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 13
+      },
+      {
+        "move_name": "Agility",
+        "level": 25
+      },
+      {
+        "move_name": "Detect",
+        "level": 37
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 49
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 61
+      },
+      {
+        "move_name": "Thunder",
+        "level": 73
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Flash",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 146,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 13
+      },
+      {
+        "move_name": "Agility",
+        "level": 25
+      },
+      {
+        "move_name": "Endure",
+        "level": 37
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 49
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 61
+      },
+      {
+        "move_name": "Sky Attack",
+        "level": 73
+      }
+    ],
+    "tm": [
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Endure",
+      "Fire Blast",
+      "Fly",
+      "Frustration",
+      "Hidden Power",
+      "Hyper Beam",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Toxic"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 147,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 8
+      },
+      {
+        "move_name": "Twister",
+        "level": 15
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 22
+      },
+      {
+        "move_name": "Slam",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 36
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 43
+      },
+      {
+        "move_name": "Outrage",
+        "level": 50
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 57
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Waterfall",
+      "Zap Cannon"
+    ],
+    "egg": ["Haze", "Light Screen", "Mist", "Supersonic"]
+  },
+  {
+    "pokemon_id": 148,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 1
+      },
+      {
+        "move_name": "Twister",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 8
+      },
+      {
+        "move_name": "Twister",
+        "level": 15
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 22
+      },
+      {
+        "move_name": "Slam",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 38
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 47
+      },
+      {
+        "move_name": "Outrage",
+        "level": 56
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dragon Breath",
+      "Endure",
+      "Fire Blast",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Icy Wind",
+      "Iron Tail",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Sleep Talk",
+      "Snore",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Toxic",
+      "Waterfall",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 149,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 1
+      },
+      {
+        "move_name": "Twister",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 8
+      },
+      {
+        "move_name": "Twister",
+        "level": 15
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 22
+      },
+      {
+        "move_name": "Slam",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 38
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 47
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 55
+      },
+      {
+        "move_name": "Outrage",
+        "level": 61
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 75
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dragon Breath",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Fly",
+      "Frustration",
+      "Fury Cutter",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Protect",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Sandstorm",
+      "Sleep Talk",
+      "Snore",
+      "Steel Wing",
+      "Strength",
+      "Surf",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 150,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Barrier",
+        "level": 11
+      },
+      {
+        "move_name": "Swift",
+        "level": 22
+      },
+      {
+        "move_name": "Psych Up",
+        "level": 33
+      },
+      {
+        "move_name": "Future Sight",
+        "level": 44
+      },
+      {
+        "move_name": "Mist",
+        "level": 55
+      },
+      {
+        "move_name": "Psychic",
+        "level": 66
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 77
+      },
+      {
+        "move_name": "Recover",
+        "level": 88
+      },
+      {
+        "move_name": "Safeguard",
+        "level": 99
+      }
+    ],
+    "tm": [
+      "Blizzard",
+      "Curse",
+      "Detect",
+      "Double Team",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Frustration",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Rock Smash",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Snore",
+      "Solar Beam",
+      "Strength",
+      "Sunny Day",
+      "Swagger",
+      "Swift",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Zap Cannon"
+    ],
+    "egg": []
+  },
+  {
+    "pokemon_id": 151,
+    "level_up": [
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Transform",
+        "level": 10
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 20
+      },
+      {
+        "move_name": "Metronome",
+        "level": 30
+      },
+      {
+        "move_name": "Psychic",
+        "level": 40
+      },
+      {
+        "move_name": "Ancient Power",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Attract",
+      "Blizzard",
+      "Curse",
+      "Cut",
+      "Defense Curl",
+      "Detect",
+      "Dig",
+      "Double Team",
+      "Dragon Breath",
+      "Dream Eater",
+      "Dynamic Punch",
+      "Earthquake",
+      "Endure",
+      "Fire Blast",
+      "Fire Punch",
+      "Flash",
+      "Fly",
+      "Frustration",
+      "Fury Cutter",
+      "Giga Drain",
+      "Headbutt",
+      "Hidden Power",
+      "Hyper Beam",
+      "Ice Punch",
+      "Icy Wind",
+      "Iron Tail",
+      "Mud Slap",
+      "Nightmare",
+      "Protect",
+      "Psych Up",
+      "Psychic",
+      "Rain Dance",
+      "Rest",
+      "Return",
+      "Roar",
+      "Rock Smash",
+      "Rollout",
+      "Sandstorm",
+      "Shadow Ball",
+      "Sleep Talk",
+      "Sludge Bomb",
+      "Snore",
+      "Solar Beam",
+      "Steel Wing",
+      "Strength",
+      "Sunny Day",
+      "Surf",
+      "Swagger",
+      "Sweet Scent",
+      "Swift",
+      "Thief",
+      "Thunder",
+      "Thunder Punch",
+      "Toxic",
+      "Waterfall",
+      "Whirlpool",
+      "Zap Cannon"
+    ],
+    "egg": []
+  }
+]

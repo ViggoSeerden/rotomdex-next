@@ -1,0 +1,8450 @@
+[
+  {
+    "pokemon_id": 1,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 20
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 27
+      },
+      {
+        "move_name": "Growth",
+        "level": 34
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 41
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 2,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 22
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 30
+      },
+      {
+        "move_name": "Growth",
+        "level": 38
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 46
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 3,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 7
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 22
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 30
+      },
+      {
+        "move_name": "Growth",
+        "level": 43
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 55
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 65
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 4,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 9
+      },
+      {
+        "move_name": "Leer",
+        "level": 15
+      },
+      {
+        "move_name": "Rage",
+        "level": 22
+      },
+      {
+        "move_name": "Slash",
+        "level": 30
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 38
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 5,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 9
+      },
+      {
+        "move_name": "Leer",
+        "level": 15
+      },
+      {
+        "move_name": "Rage",
+        "level": 24
+      },
+      {
+        "move_name": "Slash",
+        "level": 33
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 42
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 56
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 6,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 9
+      },
+      {
+        "move_name": "Leer",
+        "level": 15
+      },
+      {
+        "move_name": "Rage",
+        "level": 24
+      },
+      {
+        "move_name": "Slash",
+        "level": 36
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 46
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 7,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Bubble",
+        "level": 8
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 15
+      },
+      {
+        "move_name": "Bite",
+        "level": 22
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 28
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 35
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 8,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Bubble",
+        "level": 8
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 15
+      },
+      {
+        "move_name": "Bite",
+        "level": 24
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 31
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 39
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 9,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Bubble",
+        "level": 8
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 15
+      },
+      {
+        "move_name": "Bite",
+        "level": 24
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 31
+      },
+      {
+        "move_name": "Skull Bash",
+        "level": 42
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 10,
+    "level_up": [
+      {
+        "move_name": "String Shot",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 11,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 12,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 12
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 16
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 17
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 21
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 26
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 32
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 13,
+    "level_up": [
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "String Shot",
+        "level": 1
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 14,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 15,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 12
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 16
+      },
+      {
+        "move_name": "Twineedle",
+        "level": 20
+      },
+      {
+        "move_name": "Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Pin Missile",
+        "level": 30
+      },
+      {
+        "move_name": "Agility",
+        "level": 35
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 16,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 12
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 19
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 28
+      },
+      {
+        "move_name": "Agility",
+        "level": 36
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 17,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 12
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 21
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 31
+      },
+      {
+        "move_name": "Agility",
+        "level": 40
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 18,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 5
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 12
+      },
+      {
+        "move_name": "Whirlwind",
+        "level": 21
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 31
+      },
+      {
+        "move_name": "Agility",
+        "level": 44
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 19,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Hyper Fang",
+        "level": 14
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 23
+      },
+      {
+        "move_name": "Super Fang",
+        "level": 34
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 20,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 7
+      },
+      {
+        "move_name": "Hyper Fang",
+        "level": 14
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Super Fang",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 21,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 9
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 22
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 29
+      },
+      {
+        "move_name": "Agility",
+        "level": 36
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 22,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 9
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Mirror Move",
+        "level": 25
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 34
+      },
+      {
+        "move_name": "Agility",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 23,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 10
+      },
+      {
+        "move_name": "Bite",
+        "level": 17
+      },
+      {
+        "move_name": "Glare",
+        "level": 24
+      },
+      {
+        "move_name": "Screech",
+        "level": 31
+      },
+      {
+        "move_name": "Acid",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 24,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 10
+      },
+      {
+        "move_name": "Bite",
+        "level": 17
+      },
+      {
+        "move_name": "Glare",
+        "level": 27
+      },
+      {
+        "move_name": "Screech",
+        "level": 36
+      },
+      {
+        "move_name": "Acid",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 25,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 9
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 16
+      },
+      {
+        "move_name": "Swift",
+        "level": 26
+      },
+      {
+        "move_name": "Agility",
+        "level": 33
+      },
+      {
+        "move_name": "Thunder",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 26,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 27,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 10
+      },
+      {
+        "move_name": "Slash",
+        "level": 17
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 24
+      },
+      {
+        "move_name": "Swift",
+        "level": 31
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 28,
+    "level_up": [
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 10
+      },
+      {
+        "move_name": "Slash",
+        "level": 17
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 27
+      },
+      {
+        "move_name": "Swift",
+        "level": 36
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 29,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 21
+      },
+      {
+        "move_name": "Bite",
+        "level": 29
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 36
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 30,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 23
+      },
+      {
+        "move_name": "Bite",
+        "level": 32
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 41
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 31,
+    "level_up": [
+      {
+        "move_name": "Body Slam",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 23
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 32,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 21
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 29
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 36
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 33,
+    "level_up": [
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 23
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 32
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 41
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 34,
+    "level_up": [
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thrash",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 8
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 14
+      },
+      {
+        "move_name": "Thrash",
+        "level": 23
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 35,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 13
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 18
+      },
+      {
+        "move_name": "Minimize",
+        "level": 24
+      },
+      {
+        "move_name": "Metronome",
+        "level": 31
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 39
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Flash",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 36,
+    "level_up": [
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Metronome",
+        "level": 1
+      },
+      {
+        "move_name": "Minimize",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 37,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 16
+      },
+      {
+        "move_name": "Roar",
+        "level": 21
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 28
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 35
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 38,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Roar",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 39,
+    "level_up": [
+      {
+        "move_name": "Sing",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 9
+      },
+      {
+        "move_name": "Disable",
+        "level": 14
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 19
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 24
+      },
+      {
+        "move_name": "Rest",
+        "level": 29
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Flash",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 40,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 41,
+    "level_up": [
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 10
+      },
+      {
+        "move_name": "Bite",
+        "level": 15
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 21
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 28
+      },
+      {
+        "move_name": "Haze",
+        "level": 36
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Rest",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 42,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 10
+      },
+      {
+        "move_name": "Bite",
+        "level": 15
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 21
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 32
+      },
+      {
+        "move_name": "Haze",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Rest",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 43,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 17
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 19
+      },
+      {
+        "move_name": "Acid",
+        "level": 24
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 33
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 44,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 17
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 19
+      },
+      {
+        "move_name": "Acid",
+        "level": 28
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 38
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 45,
+    "level_up": [
+      {
+        "move_name": "Acid",
+        "level": 1
+      },
+      {
+        "move_name": "Petal Dance",
+        "level": 1
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 17
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 19
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 46,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 13
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 20
+      },
+      {
+        "move_name": "Spore",
+        "level": 27
+      },
+      {
+        "move_name": "Slash",
+        "level": 34
+      },
+      {
+        "move_name": "Growth",
+        "level": 41
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 47,
+    "level_up": [
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 13
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 20
+      },
+      {
+        "move_name": "Spore",
+        "level": 30
+      },
+      {
+        "move_name": "Slash",
+        "level": 39
+      },
+      {
+        "move_name": "Growth",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 48,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 24
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 27
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 30
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 35
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 38
+      },
+      {
+        "move_name": "Psychic",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 49,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 24
+      },
+      {
+        "move_name": "Leech Life",
+        "level": 27
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 30
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 38
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 43
+      },
+      {
+        "move_name": "Psychic",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 50,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 15
+      },
+      {
+        "move_name": "Dig",
+        "level": 19
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Slash",
+        "level": 31
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 51,
+    "level_up": [
+      {
+        "move_name": "Dig",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 15
+      },
+      {
+        "move_name": "Dig",
+        "level": 19
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Slash",
+        "level": 35
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 52,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 12
+      },
+      {
+        "move_name": "Pay Day",
+        "level": 17
+      },
+      {
+        "move_name": "Screech",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 33
+      },
+      {
+        "move_name": "Slash",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 53,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 12
+      },
+      {
+        "move_name": "Pay Day",
+        "level": 17
+      },
+      {
+        "move_name": "Screech",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 37
+      },
+      {
+        "move_name": "Slash",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 54,
+    "level_up": [
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 28
+      },
+      {
+        "move_name": "Disable",
+        "level": 31
+      },
+      {
+        "move_name": "Confusion",
+        "level": 36
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 43
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 55,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 28
+      },
+      {
+        "move_name": "Disable",
+        "level": 31
+      },
+      {
+        "move_name": "Confusion",
+        "level": 39
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 48
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 59
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 56,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 21
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 33
+      },
+      {
+        "move_name": "Thrash",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 57,
+    "level_up": [
+      {
+        "move_name": "Fury Swipes",
+        "level": 1
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Karate Chop",
+        "level": 15
+      },
+      {
+        "move_name": "Fury Swipes",
+        "level": 21
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 27
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 37
+      },
+      {
+        "move_name": "Thrash",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 58,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Roar",
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "level": 18
+      },
+      {
+        "move_name": "Leer",
+        "level": 23
+      },
+      {
+        "move_name": "Take Down",
+        "level": 30
+      },
+      {
+        "move_name": "Agility",
+        "level": 39
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 59,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Roar",
+        "level": 1
+      },
+      {
+        "move_name": "Take Down",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 60,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 16
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 19
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 25
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 31
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 38
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 61,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 16
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 19
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 26
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 33
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 41
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 62,
+    "level_up": [
+      {
+        "move_name": "Body Slam",
+        "level": 1
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 16
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 19
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 63,
+    "level_up": [
+      {
+        "move_name": "Teleport",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 64,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Teleport",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Disable",
+        "level": 20
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 27
+      },
+      {
+        "move_name": "Recover",
+        "level": 31
+      },
+      {
+        "move_name": "Psychic",
+        "level": 38
+      },
+      {
+        "move_name": "Reflect",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 65,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Teleport",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 16
+      },
+      {
+        "move_name": "Disable",
+        "level": 20
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 27
+      },
+      {
+        "move_name": "Recover",
+        "level": 31
+      },
+      {
+        "move_name": "Psychic",
+        "level": 38
+      },
+      {
+        "move_name": "Reflect",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 66,
+    "level_up": [
+      {
+        "move_name": "Karate Chop",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 20
+      },
+      {
+        "move_name": "Leer",
+        "level": 25
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 32
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 39
+      },
+      {
+        "move_name": "Submission",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 67,
+    "level_up": [
+      {
+        "move_name": "Karate Chop",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 20
+      },
+      {
+        "move_name": "Leer",
+        "level": 25
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 36
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 44
+      },
+      {
+        "move_name": "Submission",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 68,
+    "level_up": [
+      {
+        "move_name": "Karate Chop",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Low Kick",
+        "level": 20
+      },
+      {
+        "move_name": "Leer",
+        "level": 25
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 36
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 44
+      },
+      {
+        "move_name": "Submission",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 69,
+    "level_up": [
+      {
+        "move_name": "Growth",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 18
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 21
+      },
+      {
+        "move_name": "Acid",
+        "level": 26
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 33
+      },
+      {
+        "move_name": "Slam",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 70,
+    "level_up": [
+      {
+        "move_name": "Growth",
+        "level": 1
+      },
+      {
+        "move_name": "Vine Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 18
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 23
+      },
+      {
+        "move_name": "Acid",
+        "level": 29
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 38
+      },
+      {
+        "move_name": "Slam",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 71,
+    "level_up": [
+      {
+        "move_name": "Acid",
+        "level": 1
+      },
+      {
+        "move_name": "Razor Leaf",
+        "level": 1
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 15
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 18
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 72,
+    "level_up": [
+      {
+        "move_name": "Acid",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 7
+      },
+      {
+        "move_name": "Wrap",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 18
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 22
+      },
+      {
+        "move_name": "Constrict",
+        "level": 27
+      },
+      {
+        "move_name": "Barrier",
+        "level": 33
+      },
+      {
+        "move_name": "Screech",
+        "level": 40
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 73,
+    "level_up": [
+      {
+        "move_name": "Acid",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 7
+      },
+      {
+        "move_name": "Wrap",
+        "level": 13
+      },
+      {
+        "move_name": "Poison Sting",
+        "level": 18
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 22
+      },
+      {
+        "move_name": "Constrict",
+        "level": 27
+      },
+      {
+        "move_name": "Barrier",
+        "level": 35
+      },
+      {
+        "move_name": "Screech",
+        "level": 43
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 74,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 11
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 26
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 31
+      },
+      {
+        "move_name": "Explosion",
+        "level": 36
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Explosion",
+      "Fire Blast",
+      "Fissure",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Self Destruct",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 75,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 11
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 29
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 36
+      },
+      {
+        "move_name": "Explosion",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Explosion",
+      "Fire Blast",
+      "Fissure",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Self Destruct",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 76,
+    "level_up": [
+      {
+        "move_name": "Defense Curl",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 11
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 16
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 21
+      },
+      {
+        "move_name": "Harden",
+        "level": 29
+      },
+      {
+        "move_name": "Earthquake",
+        "level": 36
+      },
+      {
+        "move_name": "Explosion",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Explosion",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Self Destruct",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 77,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 30
+      },
+      {
+        "move_name": "Stomp",
+        "level": 32
+      },
+      {
+        "move_name": "Growl",
+        "level": 35
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 39
+      },
+      {
+        "move_name": "Take Down",
+        "level": 43
+      },
+      {
+        "move_name": "Agility",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Horn Drill",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 78,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 30
+      },
+      {
+        "move_name": "Stomp",
+        "level": 32
+      },
+      {
+        "move_name": "Growl",
+        "level": 35
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 39
+      },
+      {
+        "move_name": "Take Down",
+        "level": 47
+      },
+      {
+        "move_name": "Agility",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Horn Drill",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 79,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 18
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 22
+      },
+      {
+        "move_name": "Growl",
+        "level": 27
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 33
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 40
+      },
+      {
+        "move_name": "Psychic",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Flash",
+      "Ice Beam",
+      "Mimic",
+      "Pay Day",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 80,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 18
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 22
+      },
+      {
+        "move_name": "Growl",
+        "level": 27
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 33
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 37
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 44
+      },
+      {
+        "move_name": "Psychic",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 81,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 21
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 25
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 29
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 35
+      },
+      {
+        "move_name": "Swift",
+        "level": 41
+      },
+      {
+        "move_name": "Screech",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 82,
+    "level_up": [
+      {
+        "move_name": "Sonic Boom",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 21
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 25
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 29
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 38
+      },
+      {
+        "move_name": "Swift",
+        "level": 46
+      },
+      {
+        "move_name": "Screech",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 83,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 7
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 15
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 23
+      },
+      {
+        "move_name": "Agility",
+        "level": 31
+      },
+      {
+        "move_name": "Slash",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 84,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 20
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 30
+      },
+      {
+        "move_name": "Rage",
+        "level": 36
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 40
+      },
+      {
+        "move_name": "Agility",
+        "level": 44
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Sky Attack",
+      "Substitute",
+      "Take Down",
+      "Toxic",
+      "Tri Attack",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 85,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 20
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Drill Peck",
+        "level": 30
+      },
+      {
+        "move_name": "Rage",
+        "level": 39
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 45
+      },
+      {
+        "move_name": "Agility",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Sky Attack",
+      "Substitute",
+      "Take Down",
+      "Toxic",
+      "Tri Attack",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 86,
+    "level_up": [
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 30
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 35
+      },
+      {
+        "move_name": "Rest",
+        "level": 40
+      },
+      {
+        "move_name": "Take Down",
+        "level": 45
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Ice Beam",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 87,
+    "level_up": [
+      {
+        "move_name": "Aurora Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 30
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 35
+      },
+      {
+        "move_name": "Rest",
+        "level": 44
+      },
+      {
+        "move_name": "Take Down",
+        "level": 50
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 56
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 88,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 30
+      },
+      {
+        "move_name": "Minimize",
+        "level": 33
+      },
+      {
+        "move_name": "Sludge",
+        "level": 37
+      },
+      {
+        "move_name": "Harden",
+        "level": 42
+      },
+      {
+        "move_name": "Screech",
+        "level": 48
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Team",
+      "Explosion",
+      "Fire Blast",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 89,
+    "level_up": [
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 30
+      },
+      {
+        "move_name": "Minimize",
+        "level": 33
+      },
+      {
+        "move_name": "Sludge",
+        "level": 37
+      },
+      {
+        "move_name": "Harden",
+        "level": 45
+      },
+      {
+        "move_name": "Screech",
+        "level": 53
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Team",
+      "Explosion",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 90,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 18
+      },
+      {
+        "move_name": "Clamp",
+        "level": 23
+      },
+      {
+        "move_name": "Aurora Beam",
+        "level": 30
+      },
+      {
+        "move_name": "Leer",
+        "level": 39
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Explosion",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 91,
+    "level_up": [
+      {
+        "move_name": "Aurora Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Clamp",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Spike Cannon",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Explosion",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 92,
+    "level_up": [
+      {
+        "move_name": "Confuse Ray",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 27
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 35
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Dream Eater",
+      "Explosion",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 93,
+    "level_up": [
+      {
+        "move_name": "Confuse Ray",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 29
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Dream Eater",
+      "Explosion",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 94,
+    "level_up": [
+      {
+        "move_name": "Confuse Ray",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 1
+      },
+      {
+        "move_name": "Night Shade",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 29
+      },
+      {
+        "move_name": "Dream Eater",
+        "level": 38
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Dream Eater",
+      "Explosion",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Self Destruct",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 95,
+    "level_up": [
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Bind",
+        "level": 15
+      },
+      {
+        "move_name": "Rock Throw",
+        "level": 19
+      },
+      {
+        "move_name": "Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Slam",
+        "level": 33
+      },
+      {
+        "move_name": "Harden",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Explosion",
+      "Fissure",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Self Destruct",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 96,
+    "level_up": [
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 12
+      },
+      {
+        "move_name": "Confusion",
+        "level": 17
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 24
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 29
+      },
+      {
+        "move_name": "Psychic",
+        "level": 32
+      },
+      {
+        "move_name": "Meditate",
+        "level": 37
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Dream Eater",
+      "Flash",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 97,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 12
+      },
+      {
+        "move_name": "Confusion",
+        "level": 17
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 24
+      },
+      {
+        "move_name": "Poison Gas",
+        "level": 33
+      },
+      {
+        "move_name": "Psychic",
+        "level": 37
+      },
+      {
+        "move_name": "Meditate",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Dream Eater",
+      "Flash",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder Wave",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 98,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 20
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 25
+      },
+      {
+        "move_name": "Stomp",
+        "level": 30
+      },
+      {
+        "move_name": "Crabhammer",
+        "level": 35
+      },
+      {
+        "move_name": "Harden",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 99,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 1
+      },
+      {
+        "move_name": "Vice Grip",
+        "level": 20
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 25
+      },
+      {
+        "move_name": "Stomp",
+        "level": 34
+      },
+      {
+        "move_name": "Crabhammer",
+        "level": 42
+      },
+      {
+        "move_name": "Harden",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 100,
+    "level_up": [
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 17
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 22
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 29
+      },
+      {
+        "move_name": "Swift",
+        "level": 36
+      },
+      {
+        "move_name": "Explosion",
+        "level": 43
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Explosion",
+      "Flash",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 101,
+    "level_up": [
+      {
+        "move_name": "Screech",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sonic Boom",
+        "level": 17
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 22
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 29
+      },
+      {
+        "move_name": "Swift",
+        "level": 40
+      },
+      {
+        "move_name": "Explosion",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Explosion",
+      "Flash",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 102,
+    "level_up": [
+      {
+        "move_name": "Barrage",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Reflect",
+        "level": 25
+      },
+      {
+        "move_name": "Leech Seed",
+        "level": 28
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 32
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 37
+      },
+      {
+        "move_name": "Solar Beam",
+        "level": 42
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Egg Bomb",
+      "Explosion",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 103,
+    "level_up": [
+      {
+        "move_name": "Barrage",
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 28
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Egg Bomb",
+      "Explosion",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Self Destruct",
+      "Solar Beam",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 104,
+    "level_up": [
+      {
+        "move_name": "Bone Club",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 25
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 31
+      },
+      {
+        "move_name": "Thrash",
+        "level": 38
+      },
+      {
+        "move_name": "Bonemerang",
+        "level": 43
+      },
+      {
+        "move_name": "Rage",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 105,
+    "level_up": [
+      {
+        "move_name": "Bone Club",
+        "level": 1
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 1
+      },
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 25
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 33
+      },
+      {
+        "move_name": "Thrash",
+        "level": 41
+      },
+      {
+        "move_name": "Bonemerang",
+        "level": 48
+      },
+      {
+        "move_name": "Rage",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 106,
+    "level_up": [
+      {
+        "move_name": "Double Kick",
+        "level": 1
+      },
+      {
+        "move_name": "Meditate",
+        "level": 1
+      },
+      {
+        "move_name": "Rolling Kick",
+        "level": 33
+      },
+      {
+        "move_name": "Jump Kick",
+        "level": 38
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 43
+      },
+      {
+        "move_name": "High Jump Kick",
+        "level": 48
+      },
+      {
+        "move_name": "Mega Kick",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 107,
+    "level_up": [
+      {
+        "move_name": "Agility",
+        "level": 1
+      },
+      {
+        "move_name": "Comet Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Fire Punch",
+        "level": 33
+      },
+      {
+        "move_name": "Ice Punch",
+        "level": 38
+      },
+      {
+        "move_name": "Thunder Punch",
+        "level": 43
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 48
+      },
+      {
+        "move_name": "Counter",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 108,
+    "level_up": [
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 7
+      },
+      {
+        "move_name": "Disable",
+        "level": 15
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 23
+      },
+      {
+        "move_name": "Slam",
+        "level": 31
+      },
+      {
+        "move_name": "Screech",
+        "level": 39
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 109,
+    "level_up": [
+      {
+        "move_name": "Smog",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sludge",
+        "level": 32
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 37
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 40
+      },
+      {
+        "move_name": "Haze",
+        "level": 45
+      },
+      {
+        "move_name": "Explosion",
+        "level": 48
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Explosion",
+      "Fire Blast",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 110,
+    "level_up": [
+      {
+        "move_name": "Sludge",
+        "level": 1
+      },
+      {
+        "move_name": "Smog",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Sludge",
+        "level": 32
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 39
+      },
+      {
+        "move_name": "Self Destruct",
+        "level": 43
+      },
+      {
+        "move_name": "Haze",
+        "level": 49
+      },
+      {
+        "move_name": "Explosion",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Team",
+      "Explosion",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Self Destruct",
+      "Substitute",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 111,
+    "level_up": [
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 30
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 35
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 40
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 45
+      },
+      {
+        "move_name": "Leer",
+        "level": 50
+      },
+      {
+        "move_name": "Take Down",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Horn Drill",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 112,
+    "level_up": [
+      {
+        "move_name": "Fury Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 30
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 35
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 40
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 48
+      },
+      {
+        "move_name": "Leer",
+        "level": 55
+      },
+      {
+        "move_name": "Take Down",
+        "level": 64
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Pay Day",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 113,
+    "level_up": [
+      {
+        "move_name": "Double Slap",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 24
+      },
+      {
+        "move_name": "Growl",
+        "level": 30
+      },
+      {
+        "move_name": "Minimize",
+        "level": 38
+      },
+      {
+        "move_name": "Defense Curl",
+        "level": 44
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 48
+      },
+      {
+        "move_name": "Double Edge",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Egg Bomb",
+      "Fire Blast",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Soft Boiled",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 114,
+    "level_up": [
+      {
+        "move_name": "Bind",
+        "level": 1
+      },
+      {
+        "move_name": "Constrict",
+        "level": 1
+      },
+      {
+        "move_name": "Absorb",
+        "level": 29
+      },
+      {
+        "move_name": "Poison Powder",
+        "level": 32
+      },
+      {
+        "move_name": "Stun Spore",
+        "level": 36
+      },
+      {
+        "move_name": "Sleep Powder",
+        "level": 39
+      },
+      {
+        "move_name": "Slam",
+        "level": 45
+      },
+      {
+        "move_name": "Growth",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mega Drain",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Solar Beam",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 115,
+    "level_up": [
+      {
+        "move_name": "Comet Punch",
+        "level": 1
+      },
+      {
+        "move_name": "Rage",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 26
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 31
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 36
+      },
+      {
+        "move_name": "Leer",
+        "level": 41
+      },
+      {
+        "move_name": "Dizzy Punch",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 116,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 19
+      },
+      {
+        "move_name": "Leer",
+        "level": 24
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 30
+      },
+      {
+        "move_name": "Agility",
+        "level": 37
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 117,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 1
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 19
+      },
+      {
+        "move_name": "Leer",
+        "level": 24
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 30
+      },
+      {
+        "move_name": "Agility",
+        "level": 41
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 118,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 19
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 30
+      },
+      {
+        "move_name": "Waterfall",
+        "level": 37
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 45
+      },
+      {
+        "move_name": "Agility",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 119,
+    "level_up": [
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 1
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 19
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 24
+      },
+      {
+        "move_name": "Fury Attack",
+        "level": 30
+      },
+      {
+        "move_name": "Waterfall",
+        "level": 39
+      },
+      {
+        "move_name": "Horn Drill",
+        "level": 48
+      },
+      {
+        "move_name": "Agility",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 120,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 17
+      },
+      {
+        "move_name": "Harden",
+        "level": 22
+      },
+      {
+        "move_name": "Recover",
+        "level": 27
+      },
+      {
+        "move_name": "Swift",
+        "level": 32
+      },
+      {
+        "move_name": "Minimize",
+        "level": 37
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 42
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Ice Beam",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 121,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 122,
+    "level_up": [
+      {
+        "move_name": "Barrier",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "level": 15
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 23
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 31
+      },
+      {
+        "move_name": "Meditate",
+        "level": 39
+      },
+      {
+        "move_name": "Substitute",
+        "level": 47
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Solar Beam",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 123,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 17
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 20
+      },
+      {
+        "move_name": "Double Team",
+        "level": 24
+      },
+      {
+        "move_name": "Slash",
+        "level": 29
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 35
+      },
+      {
+        "move_name": "Agility",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 124,
+    "level_up": [
+      {
+        "move_name": "Lovely Kiss",
+        "level": 1
+      },
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Lick",
+        "level": 18
+      },
+      {
+        "move_name": "Double Slap",
+        "level": 23
+      },
+      {
+        "move_name": "Ice Punch",
+        "level": 31
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 39
+      },
+      {
+        "move_name": "Thrash",
+        "level": 47
+      },
+      {
+        "move_name": "Blizzard",
+        "level": 58
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 125,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 34
+      },
+      {
+        "move_name": "Screech",
+        "level": 37
+      },
+      {
+        "move_name": "Thunder Punch",
+        "level": 42
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 49
+      },
+      {
+        "move_name": "Thunder",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 126,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 36
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 39
+      },
+      {
+        "move_name": "Fire Punch",
+        "level": 43
+      },
+      {
+        "move_name": "Smokescreen",
+        "level": 48
+      },
+      {
+        "move_name": "Smog",
+        "level": 52
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 127,
+    "level_up": [
+      {
+        "move_name": "Vice Grip",
+        "level": 1
+      },
+      {
+        "move_name": "Seismic Toss",
+        "level": 25
+      },
+      {
+        "move_name": "Guillotine",
+        "level": 30
+      },
+      {
+        "move_name": "Focus Energy",
+        "level": 36
+      },
+      {
+        "move_name": "Harden",
+        "level": 43
+      },
+      {
+        "move_name": "Slash",
+        "level": 49
+      },
+      {
+        "move_name": "Swords Dance",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Cut",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Seismic Toss",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Swords Dance",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 128,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Stomp",
+        "level": 21
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 28
+      },
+      {
+        "move_name": "Leer",
+        "level": 35
+      },
+      {
+        "move_name": "Rage",
+        "level": 44
+      },
+      {
+        "move_name": "Take Down",
+        "level": 51
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 129,
+    "level_up": [
+      {
+        "move_name": "Splash",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 15
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 130,
+    "level_up": [
+      {
+        "move_name": "Bite",
+        "level": 1
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 1
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Bite",
+        "level": 20
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 25
+      },
+      {
+        "move_name": "Leer",
+        "level": 32
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 41
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 52
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 131,
+    "level_up": [
+      {
+        "move_name": "Growl",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Sing",
+        "level": 16
+      },
+      {
+        "move_name": "Mist",
+        "level": 20
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 25
+      },
+      {
+        "move_name": "Confuse Ray",
+        "level": 31
+      },
+      {
+        "move_name": "Ice Beam",
+        "level": 38
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 46
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 132,
+    "level_up": [
+      {
+        "move_name": "Transform",
+        "level": 1
+      }
+    ],
+    "tm": []
+  },
+  {
+    "pokemon_id": 133,
+    "level_up": [
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 27
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 31
+      },
+      {
+        "move_name": "Bite",
+        "level": 37
+      },
+      {
+        "move_name": "Take Down",
+        "level": 45
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 134,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 27
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 31
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 37
+      },
+      {
+        "move_name": "Bite",
+        "level": 40
+      },
+      {
+        "move_name": "Acid Armor",
+        "level": 42
+      },
+      {
+        "move_name": "Haze",
+        "level": 44
+      },
+      {
+        "move_name": "Mist",
+        "level": 48
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 135,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 27
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 31
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 37
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 40
+      },
+      {
+        "move_name": "Double Kick",
+        "level": 42
+      },
+      {
+        "move_name": "Agility",
+        "level": 44
+      },
+      {
+        "move_name": "Pin Missile",
+        "level": 48
+      },
+      {
+        "move_name": "Thunder",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 136,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Sand Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "level": 27
+      },
+      {
+        "move_name": "Ember",
+        "level": 31
+      },
+      {
+        "move_name": "Tail Whip",
+        "level": 37
+      },
+      {
+        "move_name": "Bite",
+        "level": 40
+      },
+      {
+        "move_name": "Leer",
+        "level": 42
+      },
+      {
+        "move_name": "Fire Spin",
+        "level": 44
+      },
+      {
+        "move_name": "Rage",
+        "level": 48
+      },
+      {
+        "move_name": "Flamethrower",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Body Slam",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic"
+    ]
+  },
+  {
+    "pokemon_id": 137,
+    "level_up": [
+      {
+        "move_name": "Conversion",
+        "level": 1
+      },
+      {
+        "move_name": "Sharpen",
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "level": 1
+      },
+      {
+        "move_name": "Psybeam",
+        "level": 23
+      },
+      {
+        "move_name": "Recover",
+        "level": 28
+      },
+      {
+        "move_name": "Agility",
+        "level": 35
+      },
+      {
+        "move_name": "Tri Attack",
+        "level": 42
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack"
+    ]
+  },
+  {
+    "pokemon_id": 138,
+    "level_up": [
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 34
+      },
+      {
+        "move_name": "Leer",
+        "level": 39
+      },
+      {
+        "move_name": "Spike Cannon",
+        "level": 46
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 139,
+    "level_up": [
+      {
+        "move_name": "Horn Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Water Gun",
+        "level": 1
+      },
+      {
+        "move_name": "Withdraw",
+        "level": 1
+      },
+      {
+        "move_name": "Horn Attack",
+        "level": 34
+      },
+      {
+        "move_name": "Leer",
+        "level": 39
+      },
+      {
+        "move_name": "Spike Cannon",
+        "level": 44
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 140,
+    "level_up": [
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Absorb",
+        "level": 34
+      },
+      {
+        "move_name": "Slash",
+        "level": 39
+      },
+      {
+        "move_name": "Leer",
+        "level": 44
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 49
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 141,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "level": 1
+      },
+      {
+        "move_name": "Harden",
+        "level": 1
+      },
+      {
+        "move_name": "Scratch",
+        "level": 1
+      },
+      {
+        "move_name": "Absorb",
+        "level": 34
+      },
+      {
+        "move_name": "Slash",
+        "level": 39
+      },
+      {
+        "move_name": "Leer",
+        "level": 46
+      },
+      {
+        "move_name": "Hydro Pump",
+        "level": 53
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Skull Bash",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swords Dance",
+      "Take Down",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 142,
+    "level_up": [
+      {
+        "move_name": "Agility",
+        "level": 1
+      },
+      {
+        "move_name": "Wing Attack",
+        "level": 1
+      },
+      {
+        "move_name": "Supersonic",
+        "level": 33
+      },
+      {
+        "move_name": "Bite",
+        "level": 38
+      },
+      {
+        "move_name": "Take Down",
+        "level": 45
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 54
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 143,
+    "level_up": [
+      {
+        "move_name": "Amnesia",
+        "level": 1
+      },
+      {
+        "move_name": "Headbutt",
+        "level": 1
+      },
+      {
+        "move_name": "Rest",
+        "level": 1
+      },
+      {
+        "move_name": "Body Slam",
+        "level": 35
+      },
+      {
+        "move_name": "Harden",
+        "level": 41
+      },
+      {
+        "move_name": "Double Edge",
+        "level": 48
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 56
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Earthquake",
+      "Fire Blast",
+      "Fissure",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Pay Day",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Self Destruct",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Take Down",
+      "Thunder",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 144,
+    "level_up": [
+      {
+        "move_name": "Ice Beam",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Blizzard",
+        "level": 51
+      },
+      {
+        "move_name": "Agility",
+        "level": 55
+      },
+      {
+        "move_name": "Mist",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Fly",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Water Gun",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 145,
+    "level_up": [
+      {
+        "move_name": "Drill Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder",
+        "level": 51
+      },
+      {
+        "move_name": "Agility",
+        "level": 55
+      },
+      {
+        "move_name": "Light Screen",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Flash",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 146,
+    "level_up": [
+      {
+        "move_name": "Fire Spin",
+        "level": 1
+      },
+      {
+        "move_name": "Peck",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 51
+      },
+      {
+        "move_name": "Agility",
+        "level": 55
+      },
+      {
+        "move_name": "Sky Attack",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Fly",
+      "Hyper Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Sky Attack",
+      "Substitute",
+      "Swift",
+      "Take Down",
+      "Toxic",
+      "Whirlwind"
+    ]
+  },
+  {
+    "pokemon_id": 147,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 10
+      },
+      {
+        "move_name": "Agility",
+        "level": 20
+      },
+      {
+        "move_name": "Slam",
+        "level": 30
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 40
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 50
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 148,
+    "level_up": [
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 10
+      },
+      {
+        "move_name": "Agility",
+        "level": 20
+      },
+      {
+        "move_name": "Slam",
+        "level": 35
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 45
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 55
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Horn Drill",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 149,
+    "level_up": [
+      {
+        "move_name": "Agility",
+        "level": 1
+      },
+      {
+        "move_name": "Leer",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 1
+      },
+      {
+        "move_name": "Wrap",
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Wave",
+        "level": 10
+      },
+      {
+        "move_name": "Agility",
+        "level": 20
+      },
+      {
+        "move_name": "Slam",
+        "level": 35
+      },
+      {
+        "move_name": "Dragon Rage",
+        "level": 45
+      },
+      {
+        "move_name": "Hyper Beam",
+        "level": 60
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Fire Blast",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mimic",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Skull Bash",
+      "Strength",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Take Down",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 150,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "level": 1
+      },
+      {
+        "move_name": "Disable",
+        "level": 1
+      },
+      {
+        "move_name": "Psychic",
+        "level": 1
+      },
+      {
+        "move_name": "Swift",
+        "level": 1
+      },
+      {
+        "move_name": "Barrier",
+        "level": 63
+      },
+      {
+        "move_name": "Psychic",
+        "level": 66
+      },
+      {
+        "move_name": "Recover",
+        "level": 70
+      },
+      {
+        "move_name": "Mist",
+        "level": 75
+      },
+      {
+        "move_name": "Amnesia",
+        "level": 81
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Double Edge",
+      "Double Team",
+      "Fire Blast",
+      "Flash",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Pay Day",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Reflect",
+      "Rest",
+      "Seismic Toss",
+      "Self Destruct",
+      "Skull Bash",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun"
+    ]
+  },
+  {
+    "pokemon_id": 151,
+    "level_up": [
+      {
+        "move_name": "Pound",
+        "level": 1
+      },
+      {
+        "move_name": "Transform",
+        "level": 10
+      },
+      {
+        "move_name": "Mega Punch",
+        "level": 20
+      },
+      {
+        "move_name": "Metronome",
+        "level": 30
+      },
+      {
+        "move_name": "Psychic",
+        "level": 40
+      }
+    ],
+    "tm": [
+      "Bide",
+      "Blizzard",
+      "Body Slam",
+      "Bubble Beam",
+      "Counter",
+      "Cut",
+      "Dig",
+      "Double Edge",
+      "Double Team",
+      "Dragon Rage",
+      "Dream Eater",
+      "Earthquake",
+      "Egg Bomb",
+      "Explosion",
+      "Fire Blast",
+      "Fissure",
+      "Flash",
+      "Fly",
+      "Horn Drill",
+      "Hyper Beam",
+      "Ice Beam",
+      "Mega Drain",
+      "Mega Kick",
+      "Mega Punch",
+      "Metronome",
+      "Mimic",
+      "Pay Day",
+      "Psychic",
+      "Psywave",
+      "Rage",
+      "Razor Wind",
+      "Reflect",
+      "Rest",
+      "Rock Slide",
+      "Seismic Toss",
+      "Self Destruct",
+      "Skull Bash",
+      "Sky Attack",
+      "Soft Boiled",
+      "Solar Beam",
+      "Strength",
+      "Submission",
+      "Substitute",
+      "Surf",
+      "Swift",
+      "Swords Dance",
+      "Take Down",
+      "Teleport",
+      "Thunder",
+      "Thunder Wave",
+      "Thunderbolt",
+      "Toxic",
+      "Tri Attack",
+      "Water Gun",
+      "Whirlwind"
+    ]
+  }
+]

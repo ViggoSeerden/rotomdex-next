@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+### RotomDex
 
-## Getting Started
+## TODO
 
-First, run the development server:
+# Data
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Finish adding data for all 1025 Pokemon for all game versions
+- Finish adding data for all remaining alternate Pokemon forms for all game versions
+- Fix Catch Rate Percentages on Pokemon Data
+- Fix Experience yields on Pokemon Data pre-Gen 5
+- Add EV Yields where missing on Pokemon Data
+- Add missing dex entries on Pokemon Data
+- Fix weaknesses, resistances and immunities pre-Gen 6 on Pokemon Data
+- Finish adding location data for Pokemon and Items
+- More detailed effect descriptions on moves and abilities
+- Add Move Data for all game versions
+- Add Ability Data for all game versions
+- Add General Item Data
+- Add Item Data for all game versions
+- Add Pokemon, Move and Item Data for Legends Z-A once that releases
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# App
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Pokedex selection for Pokemon List
+- Display Location Data for Pokemon
+- Move Detail Screen
+- Ability Detail Screen
+- Item List Screen
+- Item Detail Screen
+- Settings Page
+  - Theme Selection
+  - Pokemon Image Selection
+- About Page
+  - Include credits for data sources, inspiration and potential testers
+- Themes for all 18 types
+- PWA Support
+- Finalize UI/UX
+  - Responsive UI for both Desktop and Mobile
+  - Smooth Page Transitions (for mobile)
+  - Finalize Game Switching UI
+  - Improve "error handling" UX
+- Bug Fixes
+- Move Pokemon and Item images to remote location
+  - Add Image Caching for offline support
+  - Add HOME art and HOME icons as Pokemon image options
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+# Publishing
 
-## Learn More
+- Secure a Domain Name
+- Figure out whether the name "RotomDex" plus its related iconography are copyrighted material or whatever
+- Publish PWA version in Play Store
 
-To learn more about Next.js, take a look at the following resources:
+## CONSIDERATIONS
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Data
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Pokeathlon Data for HGSS
+- Footprints for Gen 4
+- Contest Data for RSE, DPPt, ORAS and BDSP
+- General location data per game
 
-## Deploy on Vercel
+# App
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- General guides to Pokemon
+- Pokemon Image Recognition
+- AR Pokemon Model Viewing
+- Native Android and iOS versions
+  - Native Android version in Play Store, native iOS version in App Store
+- More themes to add
+- Team Builder
+- Pokemon, Move and Item data for Pokemon GO

@@ -1,0 +1,2208 @@
+[
+  {
+    "pokemon_id": 25,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 9,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 14,
+        "level": 5
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 18,
+        "level": 9
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 25,
+        "level": 15
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 31,
+        "level": 21
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 40,
+        "level": 29
+      },
+      {
+        "move_name": "Iron Tail",
+        "mastery": 48,
+        "level": 37
+      },
+      {
+        "move_name": "Thunder",
+        "mastery": 59,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 26,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Iron Tail",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Thunder",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 35,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Fairy Wind",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Draining Kiss",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Psychic",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Moonblast",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 36,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Fairy Wind",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Draining Kiss",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Psychic",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Moonblast",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 37,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Nasty Plot",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Flame Wheel",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Extrasensory",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Flamethrower",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Fire Blast",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 38,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Nasty Plot",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Flame Wheel",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Extrasensory",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Flamethrower",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Fire Blast",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 41,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bite",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Air Cutter",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Cross Poison",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Air Slash",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Leech Life",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 42,
+    "level_up": [
+      {
+        "move_name": "Gust",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bite",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Air Cutter",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Cross Poison",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Air Slash",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Leech Life",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 46,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Poison Powder",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Venoshock",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Slash",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Spore",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "X Scissor",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Energy Ball",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 47,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Poison Powder",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Venoshock",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Slash",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Spore",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "X Scissor",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Energy Ball",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 54,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Water Pulse",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Aqua Tail",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Hydro Pump",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 55,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Water Pulse",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Aqua Tail",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Hydro Pump",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 63,
+    "level_up": [
+      {
+        "move_name": "Teleport",
+        "mastery": 0,
+        "level": 1
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 64,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "mastery": 0,
+        "level": 0
+      },
+      {
+        "move_name": "Teleport",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Psycho Cut",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Recover",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Psychic",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 65,
+    "level_up": [
+      {
+        "move_name": "Teleport",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Confusion",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Psycho Cut",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Recover",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Psychic",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 66,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Rock Smash",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bullet Punch",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mach Punch",
+        "mastery": 0,
+        "level": 22
+      },
+      {
+        "move_name": "Bulk Up",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Close Combat",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 67,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Rock Smash",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bullet Punch",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mach Punch",
+        "mastery": 0,
+        "level": 22
+      },
+      {
+        "move_name": "Bulk Up",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Close Combat",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 68,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Rock Smash",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bullet Punch",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mach Punch",
+        "mastery": 0,
+        "level": 22
+      },
+      {
+        "move_name": "Bulk Up",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Drain Punch",
+        "mastery": 0,
+        "level": 30
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Close Combat",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 72,
+    "level_up": [
+      {
+        "move_name": "Poison Sting",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Bubble",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Water Pulse",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Poison Jab",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Acid Armor",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Hydro Pump",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 73,
+    "level_up": [
+      {
+        "move_name": "Poison Sting",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Bubble",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Water Pulse",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Poison Jab",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Acid Armor",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Hydro Pump",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 74,
+    "level_up": [
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Mud Slap",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Iron Defense",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 26
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Self Destruct",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 75,
+    "level_up": [
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Mud Slap",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Iron Defense",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 26
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Self Destruct",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 76,
+    "level_up": [
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Mud Slap",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Iron Defense",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 26
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Self Destruct",
+        "mastery": 0,
+        "level": 47
+      },
+      {
+        "move_name": "Stone Edge",
+        "mastery": 0,
+        "level": 57
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 77,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Flame Wheel",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Fire Blast",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Flare Blitz",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 78,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Flame Wheel",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Fire Blast",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Flare Blitz",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 81,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Flash Cannon",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Thunder",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 82,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Flash Cannon",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Tri Attack",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Thunder",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 92,
+    "level_up": [
+      {
+        "move_name": "Astonish",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Venoshock",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Dark Pulse",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Shadow Ball",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 93,
+    "level_up": [
+      {
+        "move_name": "Astonish",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Venoshock",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Dark Pulse",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Shadow Ball",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 94,
+    "level_up": [
+      {
+        "move_name": "Astonish",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Poison Gas",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Hex",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Venoshock",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Dark Pulse",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Shadow Ball",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 95,
+    "level_up": [
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "High Horsepower",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Iron Tail",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 108,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Rest",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Giga Impact",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 111,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Rock Smash",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "High Horsepower",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      },
+      {
+        "move_name": "Giga Impact",
+        "mastery": 0,
+        "level": 52
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 112,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Rock Smash",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Stealth Rock",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Rock Slide",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "High Horsepower",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      },
+      {
+        "move_name": "Giga Impact",
+        "mastery": 0,
+        "level": 52
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 113,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Fairy Wind",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Draining Kiss",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Soft Boiled",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 114,
+    "level_up": [
+      {
+        "move_name": "Absorb",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Stun Spore",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Poison Powder",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Acid Spray",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Energy Ball",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Ancient Power",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Sleep Powder",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 122,
+    "level_up": [
+      {
+        "move_name": "Confusion",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Hypnosis",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Iron Defense",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mimic",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Psychic",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 43
+      },
+      {
+        "move_name": "Dazzling Gleam",
+        "mastery": 0,
+        "level": 46
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 123,
+    "level_up": [
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Silver Wind",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Aerial Ace",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Double Hit",
+        "mastery": 0,
+        "level": 14
+      },
+      {
+        "move_name": "Air Slash",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Swords Dance",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "X Scissor",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Close Combat",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 125,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Thunder Punch",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Thunder",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 126,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Flame Wheel",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Poison Gas",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Fire Punch",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Flamethrower",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Fire Blast",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 129,
+    "level_up": [
+      {
+        "move_name": "Splash",
+        "mastery": 0,
+        "level": 1
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 130,
+    "level_up": [
+      {
+        "move_name": "Water Pulse",
+        "mastery": 0,
+        "level": 0
+      },
+      {
+        "move_name": "Splash",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Twister",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Bite",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Focus Energy",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Crunch",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Aqua Tail",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Hurricane",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Hydro Pump",
+        "mastery": 0,
+        "level": 47
+      },
+      {
+        "move_name": "Hyper Beam",
+        "mastery": 0,
+        "level": 57
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 133,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mimic",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 134,
+    "level_up": [
+      {
+        "move_name": "Bubble",
+        "mastery": 0,
+        "level": 0
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Aqua Tail",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Mimic",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 135,
+    "level_up": [
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 0
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Mimic",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 136,
+    "level_up": [
+      {
+        "move_name": "Ember",
+        "mastery": 0,
+        "level": 0
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Quick Attack",
+        "mastery": 0,
+        "level": 6
+      },
+      {
+        "move_name": "Swift",
+        "mastery": 0,
+        "level": 11
+      },
+      {
+        "move_name": "Baby Doll Eyes",
+        "mastery": 0,
+        "level": 18
+      },
+      {
+        "move_name": "Flamethrower",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Mimic",
+        "mastery": 0,
+        "level": 25
+      },
+      {
+        "move_name": "Calm Mind",
+        "mastery": 0,
+        "level": 34
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 43
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 137,
+    "level_up": [
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Thunder Shock",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Thunder Wave",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Spark",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Tri Attack",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Tri Attack",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Thunderbolt",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Recover",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Recover",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Hyper Beam",
+        "mastery": 0,
+        "level": 47
+      },
+      {
+        "move_name": "Hyper Beam",
+        "mastery": 0,
+        "level": 47
+      }
+    ],
+    "tm": [],
+    "egg": []
+  },
+  {
+    "pokemon_id": 143,
+    "level_up": [
+      {
+        "move_name": "Rollout",
+        "mastery": 0,
+        "level": 1
+      },
+      {
+        "move_name": "Tackle",
+        "mastery": 0,
+        "level": 5
+      },
+      {
+        "move_name": "Rest",
+        "mastery": 0,
+        "level": 9
+      },
+      {
+        "move_name": "Bulldoze",
+        "mastery": 0,
+        "level": 15
+      },
+      {
+        "move_name": "Bite",
+        "mastery": 0,
+        "level": 21
+      },
+      {
+        "move_name": "Zen Headbutt",
+        "mastery": 0,
+        "level": 29
+      },
+      {
+        "move_name": "Crunch",
+        "mastery": 0,
+        "level": 35
+      },
+      {
+        "move_name": "High Horsepower",
+        "mastery": 0,
+        "level": 37
+      },
+      {
+        "move_name": "Double Edge",
+        "mastery": 0,
+        "level": 46
+      },
+      {
+        "move_name": "Giga Impact",
+        "mastery": 0,
+        "level": 57
+      }
+    ],
+    "tm": [],
+    "egg": []
+  }
+]

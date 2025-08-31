@@ -1,0 +1,610 @@
+[
+  {
+    "pokemon_id": 1,
+    "raids": [],
+    "locations": [
+      {
+        "name": "Torchlit Mountain (Coastal biomes) - Blueberry Academy Terarium",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "58 - 68",
+            "spawns": {
+              "Morning": 100,
+              "Day": 100,
+              "Evening": 100,
+              "Night": 100
+            }
+          },
+          {
+            "name": "Rocky",
+            "level": "58 - 68",
+            "spawns": {
+              "Morning": 30,
+              "Day": 30,
+              "Evening": 30,
+              "Night": 30
+            }
+          }
+        ],
+        "notes": "Only appears after boosting diversity.",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 10,
+        "grouped_with": [1],
+        "type": "Wild Encounter"
+      }
+    ]
+  },
+
+  {
+    "pokemon_id": 52,
+    "raids": [2],
+    "locations": [
+      {
+        "name": "East Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "23 - 24",
+            "spanws": {
+              "Morning": 30,
+              "Day": 30,
+              "Evening": 30,
+              "Night": 30
+            }
+          },
+          {
+            "name": "Town",
+            "level": "24 - 28",
+            "spanws": {
+              "Morning": 60,
+              "Day": 60,
+              "Evening": 60,
+              "Night": 60
+            }
+          },
+          {
+            "name": "Mine",
+            "level": "22 - 29",
+            "spanws": {
+              "Morning": 15,
+              "Day": 15,
+              "Evening": 15,
+              "Night": 15
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "West Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "28 - 32",
+            "spawns": {
+              "Morning": 30,
+              "Day": 30,
+              "Evening": 30,
+              "Night": 30
+            }
+          },
+          {
+            "name": "Town",
+            "level": "28 - 32",
+            "spawns": {
+              "Morning": 60,
+              "Day": 60,
+              "Evening": 60,
+              "Night": 60
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "South Province - Area 2 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "15",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "Flying-type",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Terastalized"
+      }
+    ]
+  },
+  {
+    "pokemon_id": 53,
+    "raids": [4],
+    "locations": [
+      {
+        "name": "South Province - Area 4 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "28",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Fixed"
+      },
+      {
+        "name": "West Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "28 - 35",
+            "spawns": {
+              "Morning": 30,
+              "Day": 30,
+              "Evening": 30,
+              "Night": 30
+            }
+          },
+          {
+            "name": "Town",
+            "level": "28 - 32",
+            "spawns": {
+              "Morning": 30,
+              "Day": 30,
+              "Evening": 30,
+              "Night": 30
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      }
+    ]
+  },
+
+  {
+    "pokemon_id": 133,
+    "raids": [3, 5],
+    "locations": [
+      {
+        "name": "South Province - Area 2 (Paldea)",
+        "biomes": [
+          {
+            "name": "Olive",
+            "level": "11",
+            "spawns": {
+              "Morning": 5,
+              "Day": 5,
+              "Evening": 5,
+              "Night": 5
+            }
+          }
+        ],
+        "notes": "Can only be found in the olive field west of Cortondo and the grass area north of the Olive Roll Gym Test field.",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "West Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Town",
+            "level": "28 - 30",
+            "spawns": {
+              "Morning": 10,
+              "Day": 10,
+              "Evening": 10,
+              "Night": 10
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "South Province - Area 5 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "10",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Fixed"
+      },
+      {
+        "name": "League Club Room (Blueberry Academy)",
+        "biomes": [],
+        "notes": "Trade with Penny during her third visit.",
+        "game_id": [38, 39],
+        "terrain": [],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Trade"
+      }
+    ]
+  },
+  {
+    "pokemon_id": 134,
+    "raids": [6],
+    "locations": [
+      {
+        "name": "South Province - Area 6 (Paldea)",
+        "biomes": [
+          {
+            "name": "Lake",
+            "level": "37 - 40",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          },
+          {
+            "name": "Riverside",
+            "level": "37 - 40",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground", "Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "North Province - Area 2 (Paldea)",
+        "biomes": [
+          {
+            "name": "Lake",
+            "level": "49 - 52",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground", "Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "North Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Riverside",
+            "level": "43 - 50",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground", "Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "Casseroya Lake (Paldea)",
+        "biomes": [
+          {
+            "name": "Lake",
+            "level": "49 - 55",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          },
+          {
+            "name": "Riverside",
+            "level": "49 - 53",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground", "Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "Glaseado Mountain (Paldea)",
+        "biomes": [
+          {
+            "name": "Lake",
+            "level": "36 - 39",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          },
+          {
+            "name": "Riverside",
+            "level": "35 - 40",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground", "Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "Casseroya Lake (Paldea)",
+        "biomes": [
+          {
+            "name": "Riverside",
+            "level": "50",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "Water-type",
+        "game_id": [38, 39],
+        "terrain": ["Water"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Terastalized"
+      }
+    ]
+  },
+  {
+    "pokemon_id": 135,
+    "raids": [6],
+    "locations": [
+      {
+        "name": "West Province - Area 3 (Paldea)",
+        "biomes": [
+          {
+            "name": "Forest",
+            "level": "35",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "Socarrat Trail (Paldea)",
+        "biomes": [
+          {
+            "name": "Forest",
+            "level": "53 - 56",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "West Province - Area 1 (Paldea)",
+        "biomes": [
+          {
+            "name": "Prairie",
+            "level": "50",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "Electric-type",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Terastalized"
+      }
+    ]
+  },
+  {
+    "pokemon_id": 136,
+    "raids": [6],
+    "locations": [
+      {
+        "name": "South Province - Area 6 (Paldea)",
+        "biomes": [
+          {
+            "name": "Mountain",
+            "level": "37 - 43",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "North Province - Area 1 (Paldea)",
+        "biomes": [
+          {
+            "name": "Mountain",
+            "level": "46 - 53",
+            "spawns": {
+              "Morning": 1,
+              "Day": 1,
+              "Evening": 1,
+              "Night": 1
+            }
+          }
+        ],
+        "notes": "",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Wild Encounter"
+      },
+      {
+        "name": "Dalizapa Passage (Paldea)",
+        "biomes": [
+          {
+            "name": "Mountain",
+            "level": "50",
+            "spawns": {
+              "Morning": 0,
+              "Day": 0,
+              "Evening": 0,
+              "Night": 0
+            }
+          }
+        ],
+        "notes": "Fire-type",
+        "game_id": [38, 39],
+        "terrain": ["Ground"],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Terastalized"
+      }
+    ]
+  },
+
+  {
+    "pokemon_id": 1000052,
+    "raids": [],
+    "locations": [
+      {
+        "name": "League Club Room (Blueberry Academy)",
+        "biomes": [],
+        "notes": "Trade with Salvatore during his third visit.",
+        "game_id": [38, 39],
+        "terrain": [],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Trade"
+      }
+    ]
+  },
+  {
+    "pokemon_id": 1010052,
+    "raids": [],
+    "locations": [
+      {
+        "name": "Naranja/Uva Academy (Paldea)",
+        "biomes": [],
+        "notes": "Gift from Salvatore after fully bonding with him.",
+        "game_id": [38, 39],
+        "terrain": [],
+        "group_rate": 0,
+        "grouped_with": [],
+        "type": "Gift"
+      }
+    ]
+  }
+]

@@ -1,0 +1,701 @@
+[
+  {
+    "pokemon_ids": [172, 25, 26],
+    "family": [
+      {
+        "id": 172,
+        "name": "Pichu",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 25,
+        "name": "Pikachu",
+        "method": "Level up with high friendship",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 26,
+        "name": "Raichu",
+        "method": "Thunder Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [173, 35, 36],
+    "family": [
+      {
+        "id": 173,
+        "name": "Cleffa",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 35,
+        "name": "Clefairy",
+        "method": "Level up with high friendship",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 36,
+        "name": "Clefable",
+        "method": "Moon Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [37, 38],
+    "family": [
+      {
+        "id": 37,
+        "name": "Vulpix",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 38,
+        "name": "Ninetales",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [41, 42, 169],
+    "family": [
+      {
+        "id": 41,
+        "name": "Zubat",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 42,
+        "name": "Golbat",
+        "method": "Level 22",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 169,
+        "name": "Crobat",
+        "method": "Level up with high friendship",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [46, 47],
+    "family": [
+      {
+        "id": 46,
+        "name": "Paras",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 47,
+        "name": "Parasect",
+        "method": "Level 24",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [54, 55],
+    "family": [
+      {
+        "id": 54,
+        "name": "Psyduck",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 55,
+        "name": "Golduck",
+        "method": "Level 33",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [63, 64, 65],
+    "family": [
+      {
+        "id": 63,
+        "name": "Arba",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 64,
+        "name": "Kadabra",
+        "method": "Level 16",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 65,
+        "name": "Alakazam",
+        "method": "Linking Cord or Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [66, 67, 68],
+    "family": [
+      {
+        "id": 66,
+        "name": "Machop",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 67,
+        "name": "Machoke",
+        "method": "Level 28",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 68,
+        "name": "Machamp",
+        "method": "Linking Cord or Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [72, 73],
+    "family": [
+      {
+        "id": 72,
+        "name": "Tentacool",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 73,
+        "name": "Tentacruel",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [1000074, 1000075, 1000076],
+    "family": [
+      {
+        "id": 1000074,
+        "name": "Geodude",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 1000075,
+        "name": "Graveler",
+        "method": "Level 25",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 1000076,
+        "name": "Golem",
+        "method": "Linking Cord or Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [77, 78],
+    "family": [
+      {
+        "id": 77,
+        "name": "Ponyta",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 78,
+        "name": "Rapidash",
+        "method": "Level 40",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [81, 82, 462],
+    "family": [
+      {
+        "id": 81,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 82,
+        "name": "",
+        "method": "Level 30",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 462,
+        "name": "",
+        "method": "Thunder Stone or level up in Coronet Highlands",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [92, 93, 94],
+    "family": [
+      {
+        "id": 92,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 93,
+        "name": "",
+        "method": "Level 25",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 94,
+        "name": "",
+        "method": "Trade",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [95, 208],
+    "family": [
+      {
+        "id": 95,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 208,
+        "name": "",
+        "method": "Metal Coat",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [108, 463],
+    "family": [
+      {
+        "id": 108,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 463,
+        "name": "",
+        "method": "Level up knowing Rollout",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [111, 112, 464],
+    "family": [
+      {
+        "id": 111,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 112,
+        "name": "",
+        "method": "Level 42",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 464,
+        "name": "",
+        "method": "Protector",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [440, 113, 242],
+    "family": [
+      {
+        "id": 440,
+        "name": "",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 113,
+        "name": "",
+        "method": "Level up holding an Oval Stone at daytime",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 242,
+        "name": "",
+        "method": "Level up with high friendship",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [114, 465],
+    "family": [
+      {
+        "id": 114,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 465,
+        "name": "",
+        "method": "Level up knowing Ancient Power",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [439, 122],
+    "family": [
+      {
+        "id": 439,
+        "name": "",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 122,
+        "name": "",
+        "method": "Level up knowing Mimic",
+        "stage": 0,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [123, 212, 900],
+    "family": [
+      {
+        "id": 123,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 212,
+        "name": "",
+        "method": "Metal Coat",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 900,
+        "name": "",
+        "method": "Black Augurite",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [239, 125, 466],
+    "family": [
+      {
+        "id": 239,
+        "name": "",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 125,
+        "name": "",
+        "method": "Level 30",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 466,
+        "name": "",
+        "method": "Electirizer",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [240, 126, 467],
+    "family": [
+      {
+        "id": 240,
+        "name": "",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 126,
+        "name": "",
+        "method": "Level 30",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 467,
+        "name": "",
+        "method": "Magmarizer",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [129, 130],
+    "family": [
+      {
+        "id": 129,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 130,
+        "name": "",
+        "method": "Level 20",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [133, 134, 135, 136, 196, 197, 470, 471],
+    "family": [
+      {
+        "id": 133,
+        "name": "Eevee",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 134,
+        "name": "Vaporeon",
+        "method": "Water Stone",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 135,
+        "name": "Jolteon",
+        "method": "Thunder Stone",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 136,
+        "name": "Flareon",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 196,
+        "name": "Espeon",
+        "method": "Level up with high friendship at daytime",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 197,
+        "name": "Umbreon",
+        "method": "Level up with high friendship at nighttime",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 470,
+        "name": "Leafeon",
+        "method": "Leaf Stone or level up near a Moss Rock",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 471,
+        "name": "Glaceon",
+        "method": "Ice Stone or level up near an Ice Rock",
+        "stage": 1,
+        "can_evolve": false
+      },
+      {
+        "id": 700,
+        "name": "Sylveon",
+        "method": "Level up knowing a Fairy-type move and with 2 hearts of affection",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [137, 233, 474],
+    "family": [
+      {
+        "id": 137,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 233,
+        "name": "",
+        "method": "Upgrade",
+        "stage": 1,
+        "can_evolve": true
+      },
+      {
+        "id": 474,
+        "name": "",
+        "method": "Dubious Disc",
+        "stage": 2,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [446, 143],
+    "family": [
+      {
+        "id": 446,
+        "name": "",
+        "method": "",
+        "stage": -1,
+        "can_evolve": true
+      },
+      {
+        "id": 143,
+        "name": "",
+        "method": "Level up with high friendship",
+        "stage": 0,
+        "can_evolve": false
+      }
+    ]
+  },
+
+  {
+    "pokemon_ids": [1000037, 1000038],
+    "family": [
+      {
+        "id": 1000037,
+        "name": "Vulpix",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 1000038,
+        "name": "Ninetales",
+        "method": "Ice Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [1000058, 1000059],
+    "family": [
+      {
+        "id": 1000058,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 1000059,
+        "name": "",
+        "method": "Fire Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  },
+  {
+    "pokemon_ids": [1000100, 1000101],
+    "family": [
+      {
+        "id": 1000100,
+        "name": "",
+        "method": "",
+        "stage": 0,
+        "can_evolve": true
+      },
+      {
+        "id": 1000101,
+        "name": "",
+        "method": "Leaf Stone",
+        "stage": 1,
+        "can_evolve": false
+      }
+    ]
+  }
+]

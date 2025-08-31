@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+html,
+body {
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+body::-webkit-scrollbar,
+body::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* @theme inline {
+  --color-primary: var(--primary);
+  --color-primary-on: var(--primary-on);
+  --color-primary-container: var(--primary-container);
+  --color-primary-container-on: var(--primary-container-on);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-on: var(--secondary-on);
+  --color-secondary-container: var(--csecondary-container);
+  --color-secondary-container-on: var(--secondary-container-on);
+
+  --color-tertiary: var(--tertiary);
+  --color-tertiary-on: var(--tertiary-on);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-tertiary-container-on: var(--tertiary-container-on);
+
+  --color-surface: var(--surface);
+  --color-surface-on: var(--surface-on);
+  --color-surface-alt: var(--surface-alt);
+  --color-surface-alt-on: var(--surface-alt-on);
+
+  --color-outline: var(--outline);
+  --color-outline-alt: var(--outline-alt);
+
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-container-on: var(--surface-container-on);
+
+  /* --font: var(--font); */
+/* } */
+
+@theme inline {
+  /* DEX */
+  --color-dex-background: var(--dex-background);
+  --color-dex-background-on: var(--dex-background-on);
+
+  --color-dex-search: var(--dex-search);
+  --color-dex-search-on: var(--dex-search-on);
+  --color-dex-search-placeholder: var(--dex-search-placeholder);
+
+  --color-dex-card: var(--dex-card);
+  --color-dex-card-on: var(--dex-card-on);
+  --color-dex-card-detail: var(--dex-card-detail);
+  --color-dex-card-box: var(--dex-card-box);
+
+  --color-dex-fab: var(--dex-fab);
+  --color-dex-fab-on: var(--dex-fab-on);
+
+  --color-dex-filter: var(--dex-filter);
+  --color-dex-filter-on: var(--dex-filter-on);
+  --color-dex-filter-dropdown: var(--dex-filter-dropdown);
+
+  /* DETAIL */
+  --color-detail-background: var(--detail-background);
+  --color-detail-background-on: var(--background);
+
+  --color-detail-container-base: var(--detail-container-base);
+  --color-detail-container-1: var(--detail-container-1);
+  --color-detail-container-2: var(--detail-container-2);
+  --color-detail-container-3: var(--detail-container-3);
+  --color-detail-container-4: var(--detail-container-4);
+  --color-detail-container-on: var(--detail-container-on);
+  --color-detail-container-detail: var(--detail-container-detail);
+  --color-detail-container-base-detail: var(--detail-container-base-detail);
+
+  --color-detail-button: var(--detail-button);
+  --color-detail-button-on: var(--detail-button-on);
+
+  --color-detail-tab: var(--detail-tab);
+  --color-detail-tab-selected: var(--detail-tab-selected);
+  --color-detail-tab-line: var(--detail-tab-line);
+  --color-detail-tab-on: var(--detail-tab-on);
+
+  --color-detail-graph: var(--detail-tab);
+  --color-detail-graph-fill: var(--detail-tab-fill);
+  --color-detail-graph-line: var(--detail-tab-line);
+
+  /* MENU's */
+  --color-menu: var(--menu);
+  --color-menu-head: var(--menu-head);
+  --color-menu-on: var(--menu-on);
+  --color-menu-selected: var(--menu-selected);
+
+  --color-switch: var(--switch);
+  --color-switch-on: var(--switch-on);
+  --color-switch-button: var(--switch-button);
+  --color-switch-button-on: var(--switch-button-on);
+
+  --color-header: var(--header);
+  --color-header-on: var(--header-on);
+
+  --color-tab: var(--tab);
+  --color-tab-selected: var(--tab-selected);
+  --color-tab-on: var(--tab-on);
+}
+
+@layer base {
+  :root {
+    /* DEX */
+    --dex-background: #aee1dc;
+    --dex-background-on: #000;
+
+    --dex-search: #194448;
+    --dex-search-on: #fff;
+    --dex-search-placeholder: #d1d5dc;
+
+    --dex-card: #194448;
+    --dex-card-on: #fff;
+    --dex-card-detail: #1a656b;
+    --dex-card-box: #1a656b;
+
+    --dex-fab: #ec6d4f;
+    --dex-fab-on: #fff;
+
+    --dex-filter: #d1f6f4;
+    --dex-filter-on: #000;
+    --dex-filter-dropdown: #000;
+
+    /* DETAIL */
+    --detail-background: #aee1dc;
+    --detail-background-on: #000;
+
+    --detail-container-base: #3b8e91;
+    --detail-container-1: #1a656b;
+    --detail-container-2: #194448;
+    --detail-container-3: #194448;
+    --detail-container-4: #194448;
+    --detail-container-on: #fff;
+    --detail-container-base-detail: #194448;
+    --detail-container-detail: #1a656b;
+
+    --detail-button: #96351e;
+    --detail-button-on: #fff;
+
+    --detail-tab: #3b8e91;
+    --detail-tab-selected: #194448;
+    --detail-tab-line: #ec6d4f;
+    --detail-tab-on: #fff;
+
+    --detail-graph: #fff;
+    --detail-graph-fill: #ec6d4f;
+    --detail-graph-line: #96351e;
+
+    /* MENU's */
+    --menu: #1a656b;
+    --menu-head: #ec6d4f;
+    --menu-on: #fff;
+    --menu-selected: #3b8e91;
+
+    --switch: #d1f6f4;
+    --switch-on: #000;
+    --switch-button: #96351e;
+    --switch-button-on: #fff;
+
+    --header: #1a656b;
+    --header-on: #fff;
+
+    --tab: #194448;
+    --tab-on: #fff;
+    --tab-selected: #3b8e91;
+  }
+
+  /* 
+@layer base {
+  :root {
+    --primary: #ec6d4f;
+    --primary-on: #fff;
+    --primary-container: #fdd5cb;
+    --primary-container-on: #96351e;
+
+    --secondary: #2e6eae;
+    --secondary-on: #fff;
+    --secondary-container: #203c5a;
+    --secondary-container-on: #97bee2;
+
+    /* --tertiary: ;
+    --tertiary-on: ;
+    --tertiary-container: ;
+    --tertiary-container-on: ; */
+
+  /* --surface: #aee1dc;
+    --surface-on: #183134; */
+  /* --surface-alt: ;
+    --surface-alt-on: ;
+
+    --outline: ;
+    --outline-alt: ; */
+  /* 
+    --surface-container-lowest: #194448;
+    --surface-container-low: #1a656b;
+    --surface-container: #3b8e91;
+    --surface-container-high: #91dbda;
+    --surface-container-highest: #d1f6f4;
+    --surface-container-on: #fff; */
+
+  /* --font: ; }*/
+}

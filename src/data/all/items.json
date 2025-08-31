@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Master Ball",
+    "category": "Standard Ball",
+    "cost": 0,
+    "description": "",
+    "fling-power": 10,
+    "fling-effect": "Flinch",
+    "countable": true,
+    "consumable": true,
+    "usable-overworld": false,
+    "usable-in-battle": true,
+    "holdable": true,
+    "holdable-passive": false,
+    "holdable-active": false,
+    "underground": false
+  }
+]

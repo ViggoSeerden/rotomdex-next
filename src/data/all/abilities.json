@@ -1,0 +1,2765 @@
+[
+  {
+    "id": 91,
+    "name": "Adaptability",
+    "effect": "Increases damage dealt by moves of the same type as the Pokémon by 200%, instead of the usual 150%. \nWhen Terastallized, this Ability also increases damage dealt by moves of the same type as the Pokémon's Tera Type by 200%. If its Tera Type is also the same as one of its original types, damage will be increased by 225%. Stellar-type moves are unaffected.",
+    "out_of_battle_effect": "",
+    "description": "Powers up moves of the same type as the Pokémon. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 2,
+    "name": "Aerilate",
+    "effect": "Turns Normal-type moves into Flying-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 106,
+    "name": "Aftermath",
+    "effect": "Damages the attacker by 1/4 of their maximum HP when fainting due to a move that makes contact. \nThis does not activate against opponents with the Damp Ability.",
+    "out_of_battle_effect": "",
+    "description": "Damages the attacker if it knocks out the Pokémon with a move that makes direct contact. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 76,
+    "name": "Air Lock",
+    "effect": "Eliminates the effects of weather. \nDuring extemely harsh sunlight, heavy rain, and strong winds, weather-changing moves and abilities will still fail.",
+    "out_of_battle_effect": "",
+    "description": "Eliminates the effects of weather.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 5,
+    "name": "Analytic",
+    "effect": "Boosts move power when the Pokémon moves last.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 83,
+    "name": "Anger Point",
+    "effect": "Maxes Attack after getting hit by a critical hit.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is angered when it takes a critical hit, and that maxes its Attack stat.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 107,
+    "name": "Anticipation",
+    "effect": "Provides a vague warning when entering battle if the opponent has a move that deals super effective damage, or a one-hit K.O. move. This warning will be conveyed through a message stating that the Pokémon with this Ability 'Shudders with Anticipation'. \nThe moves Judgment, Weather Ball, Natural Gift, Techno Blast, Revelation Dance and Multi-Attack are treated as Normal-type moves, while Flying Press, Synchronoise and Aura Wheel are treated as Fighting-type, Psychic-type and Electric-type respectively. Countering moves, including Counter, Mirror Coat and Metal Burst, are treated as attacking moves of their type, and can thus trigger Anticipation. \nThis Ability does not take other factors that can influence a move's super effective damage into account, such as other Abilities, weather, or being grounded.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon can sense an opposing Pokémon's dangerous moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 71,
+    "name": "Arena Trap",
+    "effect": "Prevents all grounded adjacent opponents from escaping, unless they are Flying-type or Ghost-type. \nIf a Pokémon with this Ability switches in, opponents are not prevented from switching out for that turn. \nThis Ability does not block the moves Baton Pass, U-Turn, Flip Turn or Parting Shot, and does not work against Ghost-type Pokémon and opponents with this same Ability. \nThe Run Away Ability and the Smoke Ball and Shed Shell items allow opponents to flee or use Teleport, but not switch. \nThis Ability does not prevent trying to run away from an opponent after your Pokémon faints.",
+    "out_of_battle_effect": "",
+    "description": "Prevents opposing Pokémon from fleeing.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 9,
+    "name": "Aroma Veil",
+    "effect": "Protects allies from attacks that limit their move choices.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 266,
+    "name": "As One (Glastrier)",
+    "effect": "This Ability combines the effects of both Calyrex's Unnerve Ability and Glastrier's Chilling Neigh Ability.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 267,
+    "name": "As One (Spectrier)",
+    "effect": "This Ability combines the effects of both Calyrex's Unnerve Ability and Spectrier's Grim Neigh Ability.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 10,
+    "name": "Aura Break",
+    "effect": "The effects of Aura Abilities are reversed.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 123,
+    "name": "Bad Dreams",
+    "effect": "Reduces sleeping opponent's HP by 1/8 at the end of each turn. \nThis inflicts damage after a Pokémon has fallen asleep due to the move Yawn. \nThis Ability also applies after an opponent has had the opportunity to be woken up by the Abilities Hydration, Shed Skin or Healer.",
+    "out_of_battle_effect": "",
+    "description": "Damages opposing Pokémon that are asleep.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 12,
+    "name": "Ball Fetch",
+    "effect": "The Pokémon can retrieve a Poké Ball used on the last turn.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 13,
+    "name": "Battery",
+    "effect": "Powers up allies' special moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 4,
+    "name": "Battle Armor",
+    "effect": "Prevents the opponent from landing critical hits. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Hard armor protects the Pokémon from critical hits.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 15,
+    "name": "Battle Bond",
+    "effect": "When the Pokémon knocks out a target, its bond with its Trainer is strengthened, and its Attack, Sp. Atk, and Speed stats are boosted.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 16,
+    "name": "Beast Boost",
+    "effect": "The Pokémon boosts its most proficient stat each time it knocks out a Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 17,
+    "name": "Berserk",
+    "effect": "Raises Special Attack when HP drops below half.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 18,
+    "name": "Big Pecks",
+    "effect": "Protects the Pokémon from Defense-lowering effects.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 66,
+    "name": "Blaze",
+    "effect": "Boosts the Attack and Special Attack stats when using Fire-type moves by 50% during damage calculation when the user has less than or equal to 1/3 of its maximum HP remaining.",
+    "out_of_battle_effect": "",
+    "description": "Powers up Fire-type moves when the Pokémon's HP is low.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 20,
+    "name": "Bulletproof",
+    "effect": "Protects the Pokémon from some ball and bomb moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 21,
+    "name": "Cheek Pouch",
+    "effect": "Restores HP as well when the Pokémon eats a Berry.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 264,
+    "name": "Chilling Neigh",
+    "effect": "When the Pokémon knocks out a target, it utters a chilling neigh, which boosts its Attack stat.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 34,
+    "name": "Chlorophyll",
+    "effect": "Doubles the Speed stat in harsh sunlight.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's Speed stat in harsh sunlight.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 29,
+    "name": "Clear Body",
+    "effect": "Prevents stat stage reductions by opponents. \nIt does not prevent reductions caused by status conditions, held items, or self-inflicted reductions. \nDirect modifications by the moves Heart Swap, Guard Swap, Power Swap, Baton Pass, Topsy-Turvy and Spectral Thief are also not prevented. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Prevents other Pokémon's moves or Abilities from lowering the Pokémon's stats.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 13,
+    "name": "Cloud Nine",
+    "effect": "Eliminates the effects of weather. \nDuring extemely harsh sunlight, heavy rain, and strong winds, weather-changing moves and abilities will still fail.",
+    "out_of_battle_effect": "",
+    "description": "Eliminates the effects of weather.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 16,
+    "name": "Color Change",
+    "effect": "The Pokémon's type becomes the type of damage-dealing moves when hit by one, with the exception of typeless moves, Shadow moves, and Pain Split, or if the move used is of the same type as the Pokémon with this Ability. \nWhen hit by a Multistrike move, the ability will activate after the last hit. \nIf a substitute of a Pokémon with this Ability is hit, the Ability will not activate. \nStatus conditions are inflicted before the Ability activates. \nWhen a Pokémon with this Ability is hit by the move Weather Ball during shadowy aura, it will become Normal-type.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's type becomes the type of the move used on it.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 26,
+    "name": "Comatose",
+    "effect": "Prevents all status conditions except sleep.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 27,
+    "name": "Competitive",
+    "effect": "Boosts the Sp. Atk stat sharply when a stat is lowered.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 14,
+    "name": "Compound Eyes",
+    "effect": "Increases accuracy by multiplying the original accuracy by a factor of 1.3. \nThis does not affect One-hit K.O. moves.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's compound eyes boost its accuracy.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 29,
+    "name": "Contrary",
+    "effect": "Makes stat changes have an opposite effect.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 30,
+    "name": "Corrosion",
+    "effect": "The Pokémon can poison the target even if it's a Steel or Poison type.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 31,
+    "name": "Cotton Down",
+    "effect": "Lowers the Speed stat of Pokémon that hit the user with a physical move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 260,
+    "name": "Curious Medicine",
+    "effect": "When the Pokémon enters a battle, it scatters medicine from its shell, which removes all stat changes from allies.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 32,
+    "name": "Cursed Body",
+    "effect": "May disable a move used on the Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 56,
+    "name": "Cute Charm",
+    "effect": "When hit by a move that makes contact, there is a 30% chance the attacker will become infatuated if it's the opposite gender. \nThis Ability does not work for genderless Pokémon. \nWhen hit by a Multistrike move that makes contact, each hit can trigger this Ability. \nThis Ability does not work in Tera Raid Battles. ",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon may infatuate attackers that make direct contact with it. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 6,
+    "name": "Damp",
+    "effect": "Prevents Explosion, Mind Blown, Misty Explosion and Self-Destruct from being used. Also prevents damage done to this Pokémon by the Aftermath ability. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon dampens its surroundings, preventing all Pokémon from using explosive moves such as Self-Destruct.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 35,
+    "name": "Dancer",
+    "effect": "Copies the foe's Dance moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 36,
+    "name": "Dark Aura",
+    "effect": "Powers up each Pokémon's Dark-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 37,
+    "name": "Dauntless Shield",
+    "effect": "Boosts the Pokémon's Defense stat when it enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 38,
+    "name": "Dazzling",
+    "effect": "Surprises the opposing Pokémon, making it unable to use priority moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 39,
+    "name": "Defeatist",
+    "effect": "Halves Attack and Special Attack below 50% HP.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 40,
+    "name": "Defiant",
+    "effect": "Raises Attack two stages upon having any stat lowered.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 41,
+    "name": "Delta Stream",
+    "effect": "The Pokémon changes the weather to eliminate all of the Flying type's weaknesses.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 42,
+    "name": "Desolate Land",
+    "effect": "The Pokémon changes the weather to nullify Water-type attacks.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 43,
+    "name": "Disguise",
+    "effect": "Once per battle, the shroud that covers the Pokémon can protect it from an attack.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 88,
+    "name": "Download",
+    "effect": "Raises either Attack or Special Attack by one stage, depending on the opponent's lower defensive stat (Attack raises for lower Defense, Special Attack raises for lower Special Defense). If the opponent's defensive stats are the same, Special Attack will be raised. In a battle with multiple opponents, Download calculates the average Defense and Special Defense stats by adding the defensive stats of all opposing Pokémon to determine which is lower overall. \nThis Ability takes the effects of stat changes and the move Power Trick into account, but not the effects of held items, Abilities, or Wonder Room.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon compares an opposing Pokémon's Defense and Sp. Def stats before raising its own Attack or Sp. Atk stat—whichever will be more effective.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 45,
+    "name": "Dragon's Maw",
+    "effect": "Powers up biting moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 2,
+    "name": "Drizzle",
+    "effect": "Summons rain for five turns when entering battle. \nHolding a Damp Rock will boost this to 8 turns. \nIf a Pokémon with this Ability is sent in during the same turn as another Pokémon with an Ability that summons a different weather condition, the slower Pokémon's Ability will prevail. \nIf heavy rain, extremely harsh sunlight, or strong winds are present upon entering battle, this Ability will fail to activate.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon makes it rain when it enters a battle.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 70,
+    "name": "Drought",
+    "effect": "Summons harsh sunlight for five turns when entering battle. \nHolding a Heat Rock will boost this to 8 turns. \nIf a Pokémon with this Ability is sent in during the same turn as another Pokémon with an Ability that summons a different weather condition, the slower Pokémon's Ability will prevail. \nIf heavy rain, extremely harsh sunlight, or strong winds are present upon entering battle, this Ability will fail to activate.",
+    "out_of_battle_effect": "",
+    "description": "Turns the sunlight harsh when the Pokémon enters a battle.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 87,
+    "name": "Dry Skin",
+    "effect": "Restores HP each turn in rain by 1/8 of the maximum HP, and heals 25% HP when hit by Water-type moves instead of taking damage. Also reduces HP by 1/8 of the maximum HP each turn in harsh sunlight, and increases the damage taken from Fire-type moves by 25%. Multistrike moves will only activate this Ability once. If a Pokémon with this Ability is holding an Absorb Bulb or Luminous Moss and is hit by a Water-type move, the item will not be used.",
+    "out_of_battle_effect": "",
+    "description": "Restores the Pokémon's HP in rain or when it is hit by Water-type moves. Reduces HP in harsh sunlight, and increases the damage received from Fire-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 48,
+    "name": "Early Bird",
+    "effect": "Halves the sleep duration. The number of turns a Pokémon will remain asleep (ranging from 1 to 5) will be halved, and rounded down in case of an odd number of turns. \nThis also applies to self-induced sleep.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon awakens from sleep twice as fast as other Pokémon. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 27,
+    "name": "Effect Spore",
+    "effect": "When hit by a move that makes contact, there is a 30% chance the attacker will become poisoned, paralyzed, or asleep, with a 9%, 10% and 11% chance respectively. \nWhen hit by a Multistrike move that makes contact, each hit can trigger this Ability. \nIf the attacker is immune to one of the possible conditions, the overall chance of infliction decreases.",
+    "out_of_battle_effect": "",
+    "description": "Contact with the Pokémon may inflict poison, sleep, or paralysis on the attacker.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 51,
+    "name": "Electric Surge",
+    "effect": "Turns the ground into Electric Terrain when the Pokémon enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 52,
+    "name": "Emergency Exit",
+    "effect": "The Pokémon, sensing danger, switches out when its HP becomes half or less.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 53,
+    "name": "Fairy Aura",
+    "effect": "Powers up each Pokémon's Fairy-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 111,
+    "name": "Filter",
+    "effect": "Reduces damage taken from super effective moves by 25%.",
+    "out_of_battle_effect": "",
+    "description": "Reduces the power of supereffective attacks that hit the Pokémon. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 49,
+    "name": "Flame Body",
+    "effect": "When hit by a move that makes contact, there is a 30% chance of the attacker becoming burned. When hit by a Multistrike move that makes contact, each hit can activate this Ability.",
+    "out_of_battle_effect": "If a Pokémon with this Ability is in the party, the number of cycles it takes for Eggs in the party to hatch are halved. This effect does not stack with other Abilities.",
+    "description": "Contact with the Pokémon may burn the attacker.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 56,
+    "name": "Flare Boost",
+    "effect": "Powers up special attacks when the Pokémon is burned.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 18,
+    "name": "Flash Fire",
+    "effect": "When hit by a Fire-type move (including Will-O-Wisp), Pokémon with this Ability will gain a 50% Attack or Special Attack boost during damage calculation if a Fire-type move is used by it, instead of taking damage. \nThis boost cannot be passed with the Baton Pass move. \nThe Ability does not activate when protected from an incoming Fire-type move. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "If hit by a Fire-type move, the Pokémon absorbs the flames and uses them to power up its own Fire-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 122,
+    "name": "Flower Gift",
+    "effect": "Increases the Attack and Special Defense stats by 50% during harsh sunlight, and will do the same for any allies in battle. Also causes the Pokémon Cherrim to change from it Overcast Form to its Sunshine Form during harsh sunlight. \nIf the Ability is lost or suppresed, Cherrim will change back to its Overcast Form. \nThis Ability cannot be copied or swapped by moves and other Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Attack and Sp. Def stats of the Pokémon and its allies in harsh sunlight.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 59,
+    "name": "Flower Veil",
+    "effect": "Prevents lowering of ally Grass-type Pokémon's stats.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 60,
+    "name": "Fluffy",
+    "effect": "Halves the damage taken from moves that make direct contact, but doubles that of Fire-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 59,
+    "name": "Forecast",
+    "effect": "Changes types depending on the weather; Fire-type during (extremely) harsh sunlight, Water-type during (heavy) rain, Ice-type during hail, and Normal-type for everything else. \nIt's only usable by the Pokémon Castform, and does not work for Pokémon transformed into Castform. \nThis ability does not activate until after damage is taken from the Stealth Rock terrain hazard. \nIf this Ability is supressed or taken away, Castform will change back to normal until the Ability is regained. \nThis Ability cannot be copied or traded by other Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon transforms with the weather to change its type to Water, Fire, or Ice. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 62,
+    "name": "Forewarn",
+    "effect": "Reveals the opponent's move with the highest power though a message. \nIf two or more moves have the same power, one will be chosen randomly. \nIn battles with multiple opponents, this Ability will only reveal the move with the overall highest power out of all opponents' moves, including ones from opponents who are not adjacent. \nDamaging moves with variable power are assigned a static power, which can be 150, 120, 80 or 20, depending on the move. \nIf the opposing Pokémon only have status moves, they will also be assigned a power value.",
+    "out_of_battle_effect": "",
+    "description": "When it enters a battle, the Pokémon can tell one of the moves an opposing Pokémon has.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 63,
+    "name": "Friend Guard",
+    "effect": "Reduces damage done to allies.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 119,
+    "name": "Frisk",
+    "effect": "Reveals items held by the opponent upon entering battle through a message. In a battle with multiple opponents that are holding items, all items will be revealed (from left to right).",
+    "out_of_battle_effect": "",
+    "description": "When it enters a battle, the Pokémon can check an opposing Pokémon's held item.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 65,
+    "name": "Full Metal Body",
+    "effect": "Prevents other Pokémon's moves or Abilities from lowering the Pokémon's stats.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 66,
+    "name": "Fur Coat",
+    "effect": "Halves damage from physical moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 67,
+    "name": "Gale Wings",
+    "effect": "Gives priority to Flying-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 68,
+    "name": "Galvanize",
+    "effect": "Turns Normal-type moves into Electric-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 82,
+    "name": "Gluttony",
+    "effect": "Uses berries at 50% HP or less that would otherwise be used at 25% or less.\n Berries that activate under non-HP-related conditions at other HP percentages are unaffected.",
+    "out_of_battle_effect": "",
+    "description": "If the Pokémon is holding a Berry to be eaten when its HP is low, it will instead eat the Berry when its HP drops to half or less.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 70,
+    "name": "Gooey",
+    "effect": "Contact with the Pokémon lowers the attacker's Speed stat.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 71,
+    "name": "Gorilla Tactics",
+    "effect": "Boosts the Pokémon's Attack stat but only allows the use of the first selected move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 72,
+    "name": "Grass Pelt",
+    "effect": "Boosts the Defense stat in Grassy Terrain.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 73,
+    "name": "Grassy Surge",
+    "effect": "Turns the ground into Grassy Terrain when the Pokémon enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 265,
+    "name": "Grim Neigh",
+    "effect": "When the Pokémon knocks out a target, it utters a terrifying neigh, which boosts its Sp. Atk stat",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 263,
+    "name": "Gulp Missile",
+    "effect": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 62,
+    "name": "Guts",
+    "effect": "Boosts Attack by 50% with a non-volatile status condition. Also prevents the Attack stat reduction caused by burn. \nA frozen Pokémon does not get this benefit when using a move that thaws it out.",
+    "out_of_battle_effect": "",
+    "description": "It's so gutsy that having a status condition boosts the Pokémon's Attack stat. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 75,
+    "name": "Harvest",
+    "effect": "May create another Berry after one is used.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 76,
+    "name": "Healer",
+    "effect": "Sometimes heals an ally's status condition.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 85,
+    "name": "Heatproof",
+    "effect": "Reduces the opponents Attack or Special Attack by 50% during damage calculation when hit by a Fire-type move. Also halves the damage done when burned, from 1/16 to 1/32 of the maximum HP",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's heatproof body halves the damage taken from Fire-type moves. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 78,
+    "name": "Heavy Metal",
+    "effect": "Doubles the Pokémon's weight.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 118,
+    "name": "Honey Gather",
+    "effect": "Chance to gain Honey as a held item after winning a battle, if not already holding an item. \nThis chance is determined by the Pokémon's level. Between levels 1 and 10, it's 5%, and goes up by 5% every 10 levels, maxing out at a 50% chance.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon may gather Honey after a battle.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 37,
+    "name": "Huge Power",
+    "effect": "Doubles the Attack stat, including when using the moves Foul Play or Body Press.",
+    "out_of_battle_effect": "",
+    "description": "Doubles the Pokémon's Attack stat.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 81,
+    "name": "Hunger Switch",
+    "effect": "Changes the Pokémon's form when it uses G-Max Move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 55,
+    "name": "Hustle",
+    "effect": "Increases the Attack stat by 50% but lowers the accuracy of physical moves by 20%, with the exception of One-hit K.O. moves.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's Attack stat but lowers its accuracy. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 93,
+    "name": "Hydration",
+    "effect": "Heals non-volatile status conditions during rain at the end of each turn. This activates before poison or burn damage is dealt. \nWhen made drowsy by the move Yawn, sleep will take effect after Hydration, meaning the healing will not occur until the end of the next turn.",
+    "out_of_battle_effect": "",
+    "description": "Cures the Pokémon's status conditions in rain. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 52,
+    "name": "Hyper Cutter",
+    "effect": "Prevents Attack stat stage reductions and ignores the target's evasion stat stage changes. \nThis Ability does not work against direct accuracy stat reductions, such as by the Wonder Skin and Sand Veil abilities or Spectral Thief move, and does not prevent self-inflicted Attack stat stage reductions. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's prized, mighty pincers prevent other Pokémon from lowering its Attack stat. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 115,
+    "name": "Ice Body",
+    "effect": "Heals 1/16 of the maximum HP in a hailstorm at the end of every turn, instead of taking damage.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon gradually regains HP in snow. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 86,
+    "name": "Ice Face",
+    "effect": "The Pokémon's Ice Head can take a physical attack as a substitute, but the attack also changes the Pokémon's appearance. \nThe Ice Head will be broken after it takes a certain amount of damage.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 87,
+    "name": "Ice Scales",
+    "effect": "The Pokémon is protected by ice scales, which halve the damage taken from special moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 35,
+    "name": "Illuminate",
+    "effect": "Prevents accuracy stat stage reductions and ignores the target's evasion stat stage changes, starting in version 2.0.1 of the games. \nThis Ability does not work against direct accuracy stat reductions, such as by the Wonder Skin and Sand Veil abilities.",
+    "out_of_battle_effect": "",
+    "description": "By illuminating its surroundings, the Pokémon prevents its accuracy from being lowered.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 89,
+    "name": "Illusion",
+    "effect": "Takes the appearance of the Pokémon in the party's last spot.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 17,
+    "name": "Immunity",
+    "effect": "Grants immunity to being poisoned. \nA Pokémon with this Ability will be cured of poison if it is poisoned while in battle. \nIf a Pokémon with this ability is holding a Pecha or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "If a poisoned Pokémon gains this Ability by Evolution or Ability Capsule, it will not be cured of poison until sent into battle.",
+    "description": "The Pokémon's immune system prevents it from being poisoned.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 91,
+    "name": "Imposter",
+    "effect": "The Pokémon transforms itself into the Pokémon it's facing.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 92,
+    "name": "Infiltrator",
+    "effect": "Passes through the opposing Pokémon's barrier, substitute, and the like and strikes.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 93,
+    "name": "Innards Out",
+    "effect": "Deals damage when the Pokémon faints.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 39,
+    "name": "Inner Focus",
+    "effect": "Prevents flinching, and blocks the Intimidate Ability. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's intense focus prevents it from flinching or being affected by Intimidate.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 15,
+    "name": "Insomnia",
+    "effect": "Prevents the Pokémon from falling asleep in battle. \nRest will fail when used by the Pokémon. \nA Pokémon with this Ability will wake up if it is asleep while in battle. \nIf a sleeping Pokémon with this Ability is holding a Chesto or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "If a sleeping Pokémon gains Insomnia by Evolution or the Ability Capsule, it will not wake up until sent into battle.",
+    "description": "The Pokémon's insomnia prevents it from falling asleep.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 22,
+    "name": "Intimidate",
+    "effect": "Lowers the Attack stat of all opponents by one stage when entering battle. Also activates upon gaining the Ability during a battle. \nThis Ability does not work when the opponent is immune to (Attack) stat reductions, or targets with a substitute. \nTargets with the Guard Dog Ability will have their Attack stat raised instead. \nIf the opponent is holding an Adrenaline Orb, it will be consumed and increase the holder's Speed stat by one stage.",
+    "out_of_battle_effect": "",
+    "description": "When the Pokémon enters a battle, it intimidates opposing Pokémon and makes them cower, lowering their Attack stats.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 97,
+    "name": "Intrepid Sword",
+    "effect": "Boosts the Pokémon's Attack stat when it enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 98,
+    "name": "Iron Barbs",
+    "effect": "Inflicts damage to the attacker on contact with iron barbs.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 89,
+    "name": "Iron Fist",
+    "effect": "Increases the power punching moves by 20%. \nThis boost stacks with the Punching Glove held item, resulting in a 32% boost. \nMoves affected include all moves with 'Punch' in the name (except Sucker Punch), as well as Double Iron Bash, Hammer Arm, Ice Hammer, Sky Uppercut, Headlong Rush, Meteor Mash, Plasma Fists, Rage Fist, Surging Strikes and Wicked Blow.",
+    "out_of_battle_effect": "",
+    "description": "Powers up punching moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 100,
+    "name": "Justified",
+    "effect": "Raises Attack when hit by a Dark-type move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 51,
+    "name": "Keen Eye",
+    "effect": "Prevents accuracy stat stage reductions and ignores the target's evasion stat stage changes. \nThis Ability does not work against direct accuracy stat reductions, such as by the Wonder Skin and Sand Veil abilities or Spectral Thief move. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's keen eyes prevent its accuracy from being lowered. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 103,
+    "name": "Klutz",
+    "effect": "Prevents the effects of held items. \nIt does not negate item effects that affect prize money, experience, effort values, or friendship, does not prevent form changes caused by held items, does not prevent held items' effects outside of battle, and does not negate the Speed drop from the Macho Brace and all Power items. \nA Pokémon with Klutz cannot use the moves Fling and Natural Gift. \nIf a Pokémon with Klutz uses Judgment, Multi-Attack or Techno Blast, it will be a Normal-type move. \nIf a Pokémon with Klutz is holding a Choice item, which is then removed while its effect is negated, the Pokémon will be affected by the Choice item lock glitch.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon can't use any held items.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 102,
+    "name": "Leaf Guard",
+    "effect": "Prevents being afflicted by non-volatile status conditions in harsh sunlight. This includes the move Yawn, self-inflicted conditions as well as being afflicted from held items. \nIt has no effect on any status conditions gained prior to harsh sunlight being set up. \nIf harsh sunlight is set up in the turn where a Pokémon with this Ability would fall asleep due to Yawn, the Ability will activate and keep it awake.",
+    "out_of_battle_effect": "",
+    "description": "Prevents status conditions in harsh sunlight. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 26,
+    "name": "Levitate",
+    "effect": "Grants immunity to all damaging Ground-type moves, except Thousand Arrows, and the effects of Arena Trap, Spikes, Toxic Spikes, Sticky Web, Rototiller and any terrain. \nPoison-type Pokémon with Levitate do not remove Toxic Spikes upon switching in. \nThese immunities are lost when the opponent uses the move Gravity, or if a Pokémon with this ability is holding an Iron Ball, is under the effects of Ingrain, or has been hit by the moves Smack Down or Thousand Arrows. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "By floating in the air, the Pokémon receives full immunity to all Ground-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 105,
+    "name": "Libero",
+    "effect": "Changes the Pokémon's type to the type of the move it's about to use.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 106,
+    "name": "Light Metal",
+    "effect": "Halves the Pokémon's weight.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 31,
+    "name": "Lightning Rod",
+    "effect": "Increases Special Attack by one stage when hit by an Electric-type move instead of taking damage, and forces all single-target Electric-type moves to target a Pokémon with this ability. \nIt cannot redirect the move Sky Drop when it's turned Electric-type by Electrify. \nElectric-type Multistrike moves will only activate this Ability once. \nIf a Pokémon with this Ability is holding a Cell Battery, the item will not be used. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon draws in all Electric-type moves. Instead of taking damage from them, its Special Attack stat is boosted.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 7,
+    "name": "Limber",
+    "effect": "Grants immunity to being afflicted by paralysis. \nIf a Pokémon with Limber is paralyzed and holding a Cheri or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "If a paralyzed Pokémon gains Limber by Evolution or the Ability Capsule, it will not be cured of paralysis until sent into battle.",
+    "description": "The Pokémon's limber body prevents it from being paralyzed.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 64,
+    "name": "Liquid Ooze",
+    "effect": "Damages opponents using HP-draining moves instead of healing them. Also works for the move Strength Sap, and the seeded status condition caused by the move Leech Seed. \nIf both the Pokémon with this Ability and the attacker using a draining move faint on the same turn due to this Ability, the attacker faints first, except if caused by Leech Seed.",
+    "out_of_battle_effect": "",
+    "description": "The strong stench of the Pokémon's oozed liquid damages attackers that use HP-draining moves. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 109,
+    "name": "Liquid Voice",
+    "effect": "All sound-based moves become Water type.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 110,
+    "name": "Long Reach",
+    "effect": "The Pokémon uses its moves without making contact with the target.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 111,
+    "name": "Magic Bounce",
+    "effect": "Reflects status moves, instead of getting hit by them.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 98,
+    "name": "Magic Guard",
+    "effect": "Prevents indirect damage. This includes damage by status conditions, weather, terrain hazards, recoil (except from Struggle), crash damage, damage from the Life Orb held item, damage from the Gulp Missile ability's counterattack, and damage from using the moves Mind Blown and Steel Beam, while also preventing the Jacoba and Rowap Berries from being eaten. \nIt does not prevent confusion damage or direct modifications to HP or moves that cause the user or target to faint instantly. \nThe bad poison counter still increases on Pokémon with this Ability, meaning that increased damage will be taken when the ability is suppresed, depending on the amount of turns that have passed since infliction.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon only takes damage from attacks.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 113,
+    "name": "Magician",
+    "effect": "The Pokémon steals the held item of a Pokémon it hits with a move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 40,
+    "name": "Magma Armor",
+    "effect": "Prevents being frozen. \nIf a frozen Pokémon with this Ability enters battle or gains this Ability in battle, it will be thawed out. \nIf a frozen Pokémon with this Ability is holding an Aspear or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "If a Pokémon with this Ability is in the party, the number of cycles it takes for Eggs in the party to hatch are halved, but this effect does not stack with other Abilities. \nIf a frozen Pokémon gains this Ability by Evolution or Ability Capsule, it will not be thawed out until sent into battle.",
+    "description": "The Pokémon's hot magma coating prevents it from being frozen.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 42,
+    "name": "Magnet Pull",
+    "effect": "Prevents all adjacent Steel-type Pokémon from escaping, unless they are also part Ghost-type. \nIf a Pokémon with this Ability switches in, opponents are not prevented from switching out for that turn. \nThis Ability does not block the moves Baton Pass, U-Turn, Flip Turn or Parting Shot, and does not work against Ghost-type Pokémon and opponents with this same Ability. \nThe Run Away Ability and the Smoke Ball and Shed Shell items allow opponents to flee or use Teleport, but not switch. \nThis Ability does not prevent trying to run away from an opponent after your Pokémon faints.",
+    "out_of_battle_effect": "",
+    "description": "Prevents Steel-type Pokémon from fleeing by pulling them in with magnetism. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 63,
+    "name": "Marvel Scale",
+    "effect": "Boosts Defense by 50% with a non-volatile status condition.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's marvelous scales boost its Defense stat if it has a status condition. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 117,
+    "name": "Mega Launcher",
+    "effect": "Powers up aura and pulse moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 118,
+    "name": "Merciless",
+    "effect": "The Pokémon's attacks become critical hits if the target is poisoned.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 119,
+    "name": "Mimicry",
+    "effect": "Changes the Pokémon's type depending on the terrain.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 58,
+    "name": "Minus",
+    "effect": "Increases Special Attack by 50% when an ally Pokémon has either the Plus or Minus Ability. \nUsing the move Magnetic Flux raises the Defense and Special Defense of allied Pokémon with either the Plus or Minus Ability by 1 stage, while Gear Up does the same for the Attack and Special Attack stats.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Sp. Atk stat of the Pokémon if an ally with the Plus or Minus Ability is also in battle. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 121,
+    "name": "Mirror Armor",
+    "effect": "Bounces back only the stat-lowering effects that the Pokémon receives.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 122,
+    "name": "Misty Surge",
+    "effect": "Turns the ground into Misty Terrain when the Pokémon enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 123,
+    "name": "Mold Breaker",
+    "effect": "Ignores other Pokémon's Abilities, if they are ignorable. \nIf a Pokémon with this Ability forces a Pokémon to switch in by using a move that switches out the target, ignorable Abilities are ignored when applying entry hazards.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's moves are unimpeded by the Ability of the target. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 124,
+    "name": "Moody",
+    "effect": "Raises a random stat two stages and lowers another stat one stage every turn.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 78,
+    "name": "Motor Drive",
+    "effect": "Raises Speed by one stage when hit by an Electric-type move instead of taking damage. \nMultistrike moves turned Electric-type, such as ones affected by Electrify or Galvanize, will only activate this ability once. \nIf a Pokémon with this Ability is holding a Cell Battery, the Cell Battery will remain unused.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon takes no damage when hit by Electric-type moves. Instead, its Speed stat is boosted.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 126,
+    "name": "Moxie",
+    "effect": "Boosts Attack after knocking out any Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 127,
+    "name": "Multiscale",
+    "effect": "Reduces the amount of damage the Pokémon takes while its HP is full.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 121,
+    "name": "Multitype",
+    "effect": "Changes the Pokémon's type to match the Plate it holds. \nThis Ability cannot be copied, suppressed, replaced or swapped by moves and other Abilities. \nThe Plate held cannot be taken, and a Pokémon with this Ability cannot be given a Plate to hold by other Pokémon in battle. \nWhen Terastallizing, the effects of this Ability will be nullified.",
+    "out_of_battle_effect": "",
+    "description": "Changes the Pokémon's type to match the plate it holds. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 129,
+    "name": "Mummy",
+    "effect": "Contact with the Pokémon spreads this Ability.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 30,
+    "name": "Natural Cure",
+    "effect": "Heals status conditions upon switching out. ",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's status conditions are cured when it switches out.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 131,
+    "name": "Neuroforce",
+    "effect": "Powers up moves that are super effective.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 132,
+    "name": "Neutralizing Gas",
+    "effect": "The Pokémon's Ability nullifies other Pokémon's Abilities.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 99,
+    "name": "No Guard",
+    "effect": "All incoming and outgoing moves cannot miss. \nA Pokémon with this Ability can also be hit during the semi-invulnerable turn of the moves Fly, Dig, Dive, Shadow Force, Phantom Force, Sky Drop and Bounce. \nA Tatsugiri hidden inside a Dondozo's mouth via the Commander Ability is immune to the effects of No Guard.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon employs no-guard tactics to ensure incoming and outgoing attacks always land.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 134,
+    "name": "Normalize",
+    "effect": "All moves used become Normal-type instead of their usual type, while also boosting all Normal-type moves' power (including ones turned Normal-type by this Ability) by 20%. \nIf the move Flying Press is affected, it deals Normal/Flying damage. \nIf the move Freeze-Dry is affected, it will still deal super effective damage against Water-type targets. \nIf a Pokémon with this Ability is under the effect of Electrify or Ion Deluge, all of its moves become Electric-type instead. \nThe moves Multi-Attack and Terrain Pulse are not affected.",
+    "out_of_battle_effect": "",
+    "description": "All the Pokémon's moves become Normal type. The power of those moves is boosted a little. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 12,
+    "name": "Oblivious",
+    "effect": "A Pokémon with this Ability cannot be affected by the infatuation condition, the moves Captivate and Taunt, and the Ability Intimidate. \nIf an infatuated or taunted Pokémon gains this Ability in battle, it will be cured of its condition. \nIf a Pokémon with this Ability is holding a Destiny Knot or a Mental Herb, the item will be used instead. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is oblivious, keeping it from being infatuated, falling for taunts, or being affected by Intimidate.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 136,
+    "name": "Overcoat",
+    "effect": "Protects the Pokémon from weather-related damage.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 65,
+    "name": "Overgrow",
+    "effect": "Boosts the Attack and Special Attack stats when using Grass-type moves by 50% during damage calculation when the user has less than or equal to 1/3 of its maximum HP remaining.",
+    "out_of_battle_effect": "",
+    "description": "Powers up Grass-type moves when the Pokémon's HP is low.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 20,
+    "name": "Own Tempo",
+    "effect": "Grants immunity to confusion, even when self-inflicted, and blocks the effects of the Ability Intimidate. \nA Pokémon with this Ability will be cured of confusion if it is confused while in battle, unless it was obtained from the move Baton Pass, in which case it will be cured after a Pokémon takes its turn. \nIf a Pokémon with this Ability is holding a Persim or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "The Ability Capsule and Ability Patch are unable to change Rockruff's Ability from or to Own Tempo.",
+    "description": "The Pokémon sticks to its own tempo, preventing it from becoming confused or being affected by Intimidate.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 139,
+    "name": "Parental Bond",
+    "effect": "Parent and child attack together.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 140,
+    "name": "Pastel Veil",
+    "effect": "Prevents the Pokémon and its allies from becoming poisoned.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 141,
+    "name": "Perish Body",
+    "effect": "When hit by a move that makes direct contact, the Pokémon and the attacker will faint after three turns unless they switch out of battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 142,
+    "name": "Pickpocket",
+    "effect": "Steals an item when hit by another Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 53,
+    "name": "Pickup",
+    "effect": "Collects one-time use items used by other Pokémon, if not already holding an item, at the end of a turn. \nIf multiple Pokémon in battle have this Ability or Harvest, the faster Pokémon will prevail. \nIf multiple items are consumed in one turn, the most recent item will be restored. \nItems destroyed with the move Incinerate, eaten with the moves Pluck or Bug Bite, of knocked off with the move Knock Off, cannot be recovered. A popped Air Balloon item also cannot be recovered. \nIf a Pokémon with this Ability uses a one-time item itself, it can also be recovered at the end of a turn, but only in battles against wild Pokémon.",
+    "out_of_battle_effect": "After each battle, a Pokémon with this Ability in the party has a 10% chance of obtaining an item out of a predefined selection, each with their own odds. The items it may pick up and their individual odds are determined by the Pokémon's level.",
+    "description": "The Pokémon may pick up an item another Pokémon used during a battle. It may pick up items outside of battle, too. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 144,
+    "name": "Pixilate",
+    "effect": "Turns Normal-type moves into Fairy-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 57,
+    "name": "Plus",
+    "effect": "Increases Special Attack by 50% when an ally Pokémon has either the Plus or Minus Ability. \nUsing the move Magnetic Flux raises the Defense and Special Defense of allied Pokémon with either the Plus or Minus Ability by 1 stage, while Gear Up does the same for the Attack and Special Attack stats.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Sp. Atk stat of the Pokémon if an ally with the Plus or Minus Ability is also in battle. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 90,
+    "name": "Poison Heal",
+    "effect": "Restores 1/8 of the maximum HP instead of taking damage when (badly) poisoned. \nThe bad poison counter still increases on Pokémon with this Ability, meaning that increased damage will be taken when the ability is suppresed, depending on the amount of turns that have passed since infliction. \nIf a (badly) poisoned Pokémon with this Ability is affected by Heal Block, it will be neither damaged nor healed.",
+    "out_of_battle_effect": "",
+    "description": "If poisoned, the Pokémon has its HP restored instead of taking damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 38,
+    "name": "Poison Point",
+    "effect": "When hit by a move that makes contact, there is a 30% chance of the attacker becoming poisoned, except against Poison or Steel-type Pokémon. \nWhen hit by a Multistrike move that makes contact, each hit can activate this Ability.",
+    "out_of_battle_effect": "",
+    "description": "Contact with the Pokémon may poison the attacker.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 148,
+    "name": "Poison Touch",
+    "effect": "May poison a target when the Pokémon makes contact.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 149,
+    "name": "Power Construct",
+    "effect": "Other Cells gather to aid when its HP becomes half or less. Then the Pokémon changes its form to Complete Forme.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 150,
+    "name": "Power of Alchemy",
+    "effect": "The Pokémon copies the Ability of a defeated ally.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 151,
+    "name": "Power Spot",
+    "effect": "Strengthens allies' special moves to guarantee critical hits.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 152,
+    "name": "Prankster",
+    "effect": "Gives priority to a status move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 46,
+    "name": "Pressure",
+    "effect": "Opponents' moves targeting a Pokémon with this Ability cost 1 more PP than usual, even when the move misses, has no effect, or has multiple targets. \nThis stacks with other targeted Pokémon with this Ability in battle. \nPressure also applies to moves targeting the entire field, Curse when used by a non-Ghost-type (singleplayer only), Imprison and Snatch. Snatch also costs one additional PP even if the move fails. \nTera Blast costs one additional PP when an opponent with Pressure is in battle, even if this opponent is not targeted.",
+    "out_of_battle_effect": "",
+    "description": "Puts other Pokémon under pressure, causing them to expend more PP to use their moves. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 154,
+    "name": "Primordial Sea",
+    "effect": "The Pokémon changes the weather to nullify Water-type attacks.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 155,
+    "name": "Prism Armor",
+    "effect": "Reduces the power of supereffective attacks taken.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 156,
+    "name": "Propeller Tail",
+    "effect": "Ignores the effects of opposing Pokémon's moves and Abilities that draw in moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 157,
+    "name": "Protean",
+    "effect": "Changes the Pokémon's type to the type of the move it's about to use.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 158,
+    "name": "Psychic Surge",
+    "effect": "Turns the ground into Psychic Terrain when the Pokémon enters a battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 159,
+    "name": "Punk Rock",
+    "effect": "Boosts sound-based moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 74,
+    "name": "Pure Power",
+    "effect": "Doubles the Attack stat, including when using the moves Foul Play or Body Press.",
+    "out_of_battle_effect": "",
+    "description": "Doubles the Pokémon's Attack stat.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 161,
+    "name": "Queenly Majesty",
+    "effect": "Prevents use of priority moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 162,
+    "name": "Quick Draw",
+    "effect": "The Pokémon is quick to fight and use moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 95,
+    "name": "Quick Feet",
+    "effect": "Boosts Speed when inflicted by a status condition. Additionally, Speed is not lost when paralysed.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Speed stat if the Pokémon has a status condition. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 44,
+    "name": "Rain Dish",
+    "effect": "Heals 1/16 of maximum HP during rain at the end of each turn.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon gradually regains HP in rain. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 165,
+    "name": "Rattled",
+    "effect": "The Pokémon is prone to wild stat changes when it is scared.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 166,
+    "name": "Receiver",
+    "effect": "The Pokémon copies the Ability of a defeated ally.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 120,
+    "name": "Reckless",
+    "effect": "Powers up moves that have recoil damage by 20%, except Struggle. This also means the recoil damage taken will be increased.",
+    "out_of_battle_effect": "",
+    "description": "Powers up moves that have recoil damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 168,
+    "name": "Refrigerate",
+    "effect": "Turns Normal-type moves into Ice-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 169,
+    "name": "Regenerator",
+    "effect": "Restores a little HP when withdrawn from battle.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 170,
+    "name": "Ripen",
+    "effect": "Ripens Berries and doubles their effect.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 79,
+    "name": "Rivalry",
+    "effect": "Deals 25% more damage to Pokémon of the same gender, and 25% less damage to Pokémon of the opposite gender. This Ability has no effect if the user or target is genderless.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's competitive spirit makes it deal more damage to Pokémon of the same gender, but less damage to Pokémon of the opposite gender.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 172,
+    "name": "RKS System",
+    "effect": "Changes the Pokémon's type and form depending on its held item.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 69,
+    "name": "Rock Head",
+    "effect": "Prevents recoil damage, except when using Struggle.\n When using a contact move with recoil on a target with either the Lingering Aroma or Mummy Ability, the user will take recoil damage. \nCrash damage, damage from held items, and moves that cause the user to faint are not prevented by this Ability, nor does it prevent the damage taken by the moves Steel Beam and Mind Blown.",
+    "out_of_battle_effect": "",
+    "description": "Protects the Pokémon from recoil damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 24,
+    "name": "Rough Skin",
+    "effect": "Damages opponents by 1/8 of its maximum HP after attacking with a move that make contact. \nWhen hit by a Multistrike move that makes contact, this Ability will be activated on each hit. \nIf Rough Skin causes both the Pokémon with this Ability and the attacking Pokémon to faint, then the attacking Pokémon will faint first. ",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's rough skin damages attackers that make direct contact with it.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 50,
+    "name": "Run Away",
+    "effect": "Always allows for fleeing and using Teleport, regardless of trapping/binding moves and Abilities. \nThis Ability has no effect on switching out.",
+    "out_of_battle_effect": "",
+    "description": "Enables a sure getaway from wild Pokémon.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 176,
+    "name": "Sand Force",
+    "effect": "Boosts certain moves' power in a sandstorm.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 177,
+    "name": "Sand Rush",
+    "effect": "Boosts the Pokémon's Speed stat in a sandstorm.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 178,
+    "name": "Sand Spit",
+    "effect": "The Pokémon creates a sandstorm when it's hit by an attack.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 45,
+    "name": "Sand Stream",
+    "effect": "Summons a sandstorm for five turns when entering battle. \nHolding a Smooth Rock will boost this to 8 turns. \nIf a Pokémon with this Ability is sent in during the same turn as another Pokémon with an Ability that summons a different weather condition, the slower Pokémon's Ability will prevail. \nIf heavy rain, extremely harsh sunlight, or strong winds are present upon entering battle, this Ability will fail to activate.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon summons a sandstorm when it enters a battle.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 8,
+    "name": "Sand Veil",
+    "effect": "Boosts evasiveness in a sandstorm. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's evasiveness in a sandstorm.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 181,
+    "name": "Sap Sipper",
+    "effect": "Boosts Attack when hit by a Grass-type move, instead of taking damage.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 182,
+    "name": "Schooling",
+    "effect": "When it has a lot of HP, the Pokémon forms a powerful school. It stops schooling when its HP is low.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 113,
+    "name": "Scrappy",
+    "effect": "Allows damaging Normal- and Fighting-type moves to hit Ghost-type Pokémon. Also grants immunity to the effects of the Intimidate Ability.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon can hit Ghost-type Pokémon with Normal- and Fighting-type moves. It is also unaffected by Intimidate.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 184,
+    "name": "Screen Cleaner",
+    "effect": "The Pokémon breaks the mold, and that removes the effects of moves like Reflect and Light Screen.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 32,
+    "name": "Serene Grace",
+    "effect": "Will boost the chance of a damaging move's additional effect happening by 50%. \nIt will also double the 10% flinch chance by the King's Rock and Razor Fang held items to 20%, and quadruples the chances of additional effects happening when a rainbow is caused by the Fire Pledge and Water Pledge moves being used on the same turn.",
+    "out_of_battle_effect": "",
+    "description": "Raises the likelihood of additional effects occurring when the Pokémon uses its moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 186,
+    "name": "Shadow Shield",
+    "effect": "Reduces the amount of damage the Pokémon takes while its HP is full.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 23,
+    "name": "Shadow Tag",
+    "effect": "Prevents all adjacent opponents from fleeing or switching out. \nIf a Pokémon with Shadow Tag switches in, opponents are not prevented from switching out for that turn. \nThis Ability does not block the moves Baton Pass, U-Turn, Flip Turn or Parting Shot, and does not work against Ghost-type Pokémon and opponents with this same Ability. \nThe Run Away Ability and the Smoke Ball and Shed Shell items allow opponents to flee or use Teleport, but not switch. \nThis Ability does not prevent trying to run away from an opponent after your Pokémon faints.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon steps on the opposing Pokémon's shadows to prevent them from fleeing or switching out.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 61,
+    "name": "Shed Skin",
+    "effect": "Grants a 1/3 chance to heal a non-volatile status condition at the end of each turn. It does so before burn or poison takes effect.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon may cure its own status conditions by shedding its skin. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 189,
+    "name": "Sheer Force",
+    "effect": "Removes additional effects to increase the power of moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 75,
+    "name": "Shell Armor",
+    "effect": "Prevents the opponent from landing critical hits. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "A hard shell protects the Pokémon from critical hits. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 19,
+    "name": "Shield Dust",
+    "effect": "Prevents being affected by additional effects of incoming damaging moves, including ones provided by the abilities Poison Touch and Stench, the items King's Rock and Razor Fang, the move Toxic Chain, and all Max Moves. \nExceptions include being hit by the moves Wake-Up Slap and Smelling Salts, as well as Sparkling Aria if the move only has one target. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Protective dust shields the Pokémon from the additional effects of moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 192,
+    "name": "Shields Down",
+    "effect": "When its HP becomes half or less, the Pokémon's shell breaks, and it becomes aggressive.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 86,
+    "name": "Simple",
+    "effect": "Doubles amount of stat stages whenever one is increased or decreased. \nIf Simple is gained during battle, stat changes made prior will not be doubled. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Doubles the effects of the Pokémon's stat changes.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 92,
+    "name": "Skill Link",
+    "effect": "Allows multistrike moves to always strike the maximum number of times, which is usually 5. \nThis affects the moves Arm Thrust, Bullet Seed, Double Slap, Fury Attack, Fury Swipes, Icicle Spear, Pin Missile, Rock Blast, Spike Cannon, Tail Slap, Barrage, Bone Rush, Comet Punch, Scale Shot and Water Shuriken. \nAdditionally, the moves Triple Axel and Triple Kick will each hit 3 times, and Population Bomb will hit 10 times. These three moves specifically will also check for accuracy only once for the whole move, instead of once for each hit. \nIf this Ability is lost in the middle of the move, the user will still hit the maximum number of times that turn.",
+    "out_of_battle_effect": "",
+    "description": "Maximizes the number of times multistrike moves hit.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 112,
+    "name": "Slow Start",
+    "effect": "Halves Attack and Speed for the first 5 turns in battle. This counter is reset upon switching out. \nThis also halves the effective Attack stat of the moves Foul Play and Body Press.",
+    "out_of_battle_effect": "",
+    "description": "For five turns, the Pokémon's Attack and Speed stats are halved. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 195,
+    "name": "Slush Rush",
+    "effect": "Boosts the Pokémon's Speed stat in a hailstorm.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 97,
+    "name": "Sniper",
+    "effect": "Increases critical hit damage by 50%",
+    "out_of_battle_effect": "",
+    "description": "If the Pokémon's attack lands a critical hit, the attack is powered up even further. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 81,
+    "name": "Snow Cloak",
+    "effect": "During hail or snow, moves targeting this Pokémon have their accuracy reduced by 20%. Also grants immunity to hail damage.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's evasiveness in snow.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 117,
+    "name": "Snow Warning",
+    "effect": "Summons a snowstorm for five turns when entering battle. \nHolding an Icy Rock will boost this to 8 turns. \nIf a Pokémon with this Ability is sent in during the same turn as another Pokémon with an Ability that summons a different weather condition, the slower Pokémon's Ability will prevail. \nIf heavy rain, extremely harsh sunlight, or strong winds are present upon entering battle, this Ability will fail to activate.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon makes it snow when it enters a battle. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 94,
+    "name": "Solar Power",
+    "effect": "Boosts Special Attack by 50% during harsh sunlight, but also loses 1/8 of the maximum HP at the end of each turn if the harsh sunlight is still active after that turn.",
+    "out_of_battle_effect": "",
+    "description": "In harsh sunlight, the Pokémon's Sp. Atk stat is boosted, but its HP decreases every turn.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 116,
+    "name": "Solid Rock",
+    "effect": "Reduces damage taken from super effective moves by 25%.",
+    "out_of_battle_effect": "",
+    "description": "Reduces the power of supereffective attacks that hit the Pokémon.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 201,
+    "name": "Soul-Heart",
+    "effect": "Boosts its Special Attack stat every time a Pokémon faints.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 43,
+    "name": "Soundproof",
+    "effect": "Grants immunity to all sound-based moves. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Soundproofing gives the Pokémon full immunity to all sound-based moves. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 3,
+    "name": "Speed Boost",
+    "effect": "The Pokémon's Speed stat is boosted every turn.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's Speed stat is boosted every turn.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 204,
+    "name": "Stakeout",
+    "effect": "Deals double damage to a target that switched in this turn.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 100,
+    "name": "Stall",
+    "effect": "A Pokémon with Stall always moves last in its priority bracket, regardless of Speed, terrain hazards. \nIf multiple Pokémon in battle have this Ability, or are holding a Lagging Tail or Full Incense, and all use moves with the same priority, the Pokémon move relatively according to their Speed stats (or in reversed order during Trick Room). \nIf a Pokémon with this Ability is holding a Quick Claw, it can still activate and force the Pokémon to move first.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is always the last to use its moves. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 206,
+    "name": "Stalwart",
+    "effect": "Ignores the effects of opposing Pokémon's Abilities and moves that draw in moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 207,
+    "name": "Stamina",
+    "effect": "Raises Defense when hit.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 208,
+    "name": "Stance Change",
+    "effect": "The Pokémon changes its form depending on how it battles.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 9,
+    "name": "Static",
+    "effect": "When a Pokémon with Static is hit by a move that makes contact, there is a 30% chance that the attacker will become paralyzed, even if the attacker is a Ground-type Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is charged with static electricity and may paralyze attackers that make direct contact with it.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 80,
+    "name": "Steadfast",
+    "effect": "Raises Speed by one stage when flinching.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's determination boosts its Speed stat every time it flinches.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 211,
+    "name": "Steam Engine",
+    "effect": "Boosts the Pokémon's Speed stat drastically if hit by a Fire- or Water-type move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 212,
+    "name": "Steelworker",
+    "effect": "Powers up Steel-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 213,
+    "name": "Steely Spirit",
+    "effect": "Powers up ally Pokémon's Steel-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 1,
+    "name": "Stench",
+    "effect": "10% chance of making the target flinch when using by a damaging move.",
+    "out_of_battle_effect": "",
+    "description": "By releasing a stench when attacking, the Pokémon may cause the target to flinch.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 60,
+    "name": "Sticky Hold",
+    "effect": "A held item cannot be stolen, swapped or destroyed by other Pokémon's moves. \nIt does not prevent the Sticky Barb item from being transferred by its own effect. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's held items cling to its sticky body and cannot be removed by other Pokémon. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 114,
+    "name": "Storm Drain",
+    "effect": "Increases Special Attack by one stage when hit by a Water-type move instead of taking damage, and forces all adjacent single-target Water-type moves to target the Pokémon with this ability. \nWater-type moves will never miss a Pokémon with this Ability, unless it's in a semi-invulnerable turn (except when Surf is used during Dive). \nIf another Pokémon becomes the center of attention, that Pokémon will be targeted instead. \nWater-type multistrike moves will only trigger this Ability once. \nIf a Pokémon with Storm Drain is holding an Absorb Bulb or Luminous Moss, the item will not be used. \nThe Abilities Propeller Tail and Stalwart, as well as the move Snipe Shot, bypass the targeting effect of this Ability, but not the Water-type immunity. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon draws in all Water-type moves. Instead of taking damage from them, its Sp. Atk stat is boosted.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 217,
+    "name": "Strong Jaw",
+    "effect": "The Pokémon's strong jaw boosts the power of its biting moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 5,
+    "name": "Sturdy",
+    "effect": "Prevents the Pokémon from being knocked out in a single hit, including from One-hit KO moves which will simply fail. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon cannot be knocked out by a single hit as long as its HP is full. One-hit KO moves will also fail to knock it out.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 21,
+    "name": "Suction Cups",
+    "effect": "Prevents being forced out of battle. \nIf a Pokémon with this Ability is hits a Pokémon holding a Red Card, the Red Card will be consumed but fail to cause that Pokémon to leave. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon uses suction cups to stay in one spot. This protects it from moves and items that would force it to switch out.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 105,
+    "name": "Super Luck",
+    "effect": "Increases the critical hit ratio by 1 stage.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is so lucky that the critical-hit ratios of its moves are boosted. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 221,
+    "name": "Surge Surfer",
+    "effect": "Doubles the Pokémon's Speed stat on Electric Terrain.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 68,
+    "name": "Swarm",
+    "effect": "Boosts the Attack and Special Attack stats when using Bug-type moves by 50% during damage calculation when the user has less than or equal to 1/3 of its maximum HP remaining.",
+    "out_of_battle_effect": "",
+    "description": "Powers up Bug-type moves when the Pokémon's HP is low.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 223,
+    "name": "Sweet Veil",
+    "effect": "Prevents the Pokémon and its allies from falling asleep.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 33,
+    "name": "Swift Swim",
+    "effect": "Doubles the Speed stat in rain.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's Speed stat in rain.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 225,
+    "name": "Symbiosis",
+    "effect": "The Pokémon passes its item to an ally that has used up an item.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 28,
+    "name": "Synchronize",
+    "effect": "When burned, paralyzed or poisoned by the opponent, that Pokémon will also be inflicted with the same condition. \nThis Ability will not be blocked by a substitute, but cannot be activated by Toxic Spikes, or by the Toxic Orb and Flame Orb items. \nIf a Pokémon with this Ability gets badly poisoned, the opponent will be inflicted with regular poisoning.",
+    "out_of_battle_effect": "",
+    "description": "If the Pokémon is burned, paralyzed, or poisoned by another Pokémon, that Pokémon will be inflicted with the same status condition.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 77,
+    "name": "Tangled Feet",
+    "effect": "When confused, moves targeting the confused Pokémon have their accuracy halved.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Pokémon's evasiveness if it is confused. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 228,
+    "name": "Tangling Hair",
+    "effect": "Contact with the Pokémon lowers the attacker's Speed stat.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 101,
+    "name": "Technician",
+    "effect": "All damaging moves (including Struggle) with a base power of 60 or less are boosted by 50%. \nFor moves with variable power, the boost only applies if that power is 60 or less.",
+    "out_of_battle_effect": "",
+    "description": "Powers up weak moves so the Pokémon can deal more damage with them. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 230,
+    "name": "Telepathy",
+    "effect": "Anticipates an ally's attack and dodges it.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 231,
+    "name": "Teravolt",
+    "effect": "Moves can be used on the target regardless of its Abilities.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 47,
+    "name": "Thick Fat",
+    "effect": "If attacked by an Ice- or Fire-type move, the opponent's Attack or Special Attack is reduced by 50% during damage calculation. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is protected by a layer of thick fat, which halves the damage taken from Fire- and Ice-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 110,
+    "name": "Tinted Lens",
+    "effect": "Doubles the damage dealt by using damaging moves resisted by the opponent.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon can use \"not very effective\" moves to deal regular damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 67,
+    "name": "Torrent",
+    "effect": "Boosts the Attack and Special Attack stats when using Water-type moves by 50% during damage calculation when the user has less than or equal to 1/3 of its maximum HP remaining.",
+    "out_of_battle_effect": "",
+    "description": "Powers up Water-type moves when the Pokémon's HP is low.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 235,
+    "name": "Tough Claws",
+    "effect": "Powers up moves that make direct contact.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 236,
+    "name": "Toxic Boost",
+    "effect": "Powers up physical attacks when the Pokémon is poisoned.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 36,
+    "name": "Trace",
+    "effect": "Copies the ability of a random adjacent target at the first opportunity, replacing Trace itself. \nTrace cannot be copied by moves and Abilities. \nThe following Abilities cannot be copied by Trace: As One, Battle Bond, Comatose, Commander, Disguise, Embody Aspect, Flower Gift, Forecast, Hunger Switch, Ice Face, Illusion, Imposter, Multitype, Neutralizing Gas, Poison Puppeteer, Power Construct, Power of Alchemy, Protosynthesis, Quark Drive, Receiver, RKS System, Schooling, Shields Down, Stance Change, Teraform Zero, Tera Shell, Tera Shift, Zen Mode, and Zero to Hero.",
+    "out_of_battle_effect": "",
+    "description": "When it enters a battle, the Pokémon copies an opposing Pokémon's Ability.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 238,
+    "name": "Transistor",
+    "effect": "Powers up Electric-type moves.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 239,
+    "name": "Triage",
+    "effect": "Gives priority to a healing move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 54,
+    "name": "Truant",
+    "effect": "Prevents using a move every other turn. \nThe count for this is reset after switching out or gaining the Ability in battle. \nMoves that last more than one turn will not work, without a condition that allows this move to be fully executed in one turn. \nMoves that require the user to recharge the next turn will have the user recharging and loafing around in the same turn, with the rules of a recharge applying. \nThis Ability cannot be overwritten by the moves Simple Beam, Worry Seed or Entrainment specifically, and cannot be avoided by using the move Instruct. \nThe move Encore will force a Pokémon with Truant to be locked into its last used move. \nIf a Pokémon with Truant is sent out following an ally Pokémon fainting to end-of-turn damage, Truant will activate on its first turn.",
+    "out_of_battle_effect": "",
+    "description": "Each time the Pokémon uses a move, it spends the next turn loafing around. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 241,
+    "name": "Turboblaze",
+    "effect": "Moves can be used on the target regardless of its Abilities.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 109,
+    "name": "Unaware",
+    "effect": "Ignores any relevant stat stage changes in opponents when using or being hit by a damaging move during damage calculation. \nIt will not prevent the moves Gyro Ball, Electro Ball, Punishment and Power Trip from factoring in the stat changes that determine their damage. \nIt also has no effect on confusion damage, or the damage decrease caused by being burned.",
+    "out_of_battle_effect": "",
+    "description": "When attacking, the Pokémon ignores the target's stat changes.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 84,
+    "name": "Unburden",
+    "effect": "Raises Speed if a held item is used or lost. \nThis Ability does not work for traded held items, or if no item was held to begin with. \nThe boost is lost upon switching out, losing the Ability, or gaining a new held item. Regaining the Ability in battle does not restore a previous boost. If the Ability is suppressed with Neutralizing Gas, a new boost cannot be gained but a previous boost will return once Neutralizing Gas leaves the field.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the Speed stat if the Pokémon's held item is used or lost. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 244,
+    "name": "Unnerve",
+    "effect": "Makes the foe nervous and unable to eat Berries.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 245,
+    "name": "Unseen Fist",
+    "effect": "Moves can hit Ghost-type Pokémon.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 246,
+    "name": "Victory Star",
+    "effect": "Boosts the accuracy of its allies and itself.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 72,
+    "name": "Vital Spirit",
+    "effect": "Prevents the Pokémon from falling asleep in battle. \nRest will fail when used by the Pokémon. \nA Pokémon with this Ability will wake up if it is asleep while in battle. \nIf a sleeping Pokémon with this Ability is holding a Chesto or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is full of vitality, and that prevents it from falling asleep. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 10,
+    "name": "Volt Absorb",
+    "effect": "Restores HP by 25% of the Pokémon's max HP when an opposing Pokémon uses an Electric-type move. \nMultistrike moves turned Electric-type, such as ones affected by Electrify or Galvanize, will only activate this ability once. \nIf a Pokémon with Volt Absorb is holding a Cell Battery, the Cell Battery will remain unused. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "If hit by an Electric-type move, the Pokémon has its HP restored instead of taking damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 249,
+    "name": "Wandering Spirit",
+    "effect": "The Pokémon exchanges Abilities with a Pokémon that hits it with a move that makes direct contact.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 11,
+    "name": "Water Absorb",
+    "effect": "Restores HP by 25% of the Pokémon's max HP when an opposing Pokémon uses an Water-type move. \nMultistrike Water-type moves will only activate this ability once. \nWater Absorb will not activate if the Pokémon is protected. \nIf a Pokémon with Volt Absorb is holding an Absorb Bulb or Luminous Moss, the item will remain unused. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "If hit by a Water-type move, the Pokémon has its HP restored instead of taking damage.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 251,
+    "name": "Water Bubble",
+    "effect": "Lowers the power of Fire-type moves done to the Pokémon and prevents the Pokémon from getting a burn.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 252,
+    "name": "Water Compaction",
+    "effect": "Boosts the Pokémon's Defense stat sharply when hit by a Water-type move.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 41,
+    "name": "Water Veil",
+    "effect": "Prevents getting burned. \nA Pokémon with this Ability will be cured of burn if it is burned while in battle. \nIf a Pokémon with this ability is holding a Rawst or Lum Berry, the Berry will be used first. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "If a burned Pokémon gains Water Veil by Evolution or the Ability Capsule, it will not be cured of burn until sent into battle.",
+    "description": "The Pokémon's water veil prevents it from being burned. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 254,
+    "name": "Weak Armor",
+    "effect": "Physical attacks lower Defense and raise Speed.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 73,
+    "name": "White Smoke",
+    "effect": "Prevents stat stage reductions caused by other Pokémon's moves and Abilites. \nIt does not prevent reductions caused by status conditions, held items, or self-inflicted reductions. \nDirect modifications by the moves Heart Swap, Guard Swap, Power Swap, Baton Pass, Topsy-Turvy and Spectral Thief are also not prevented. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is protected by its white smoke, which prevents other Pokémon from lowering its stats. ",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 256,
+    "name": "Wimp Out",
+    "effect": "The Pokémon cowardly switches out when its HP becomes half or less.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 25,
+    "name": "Wonder Guard",
+    "effect": "Grants immunity to all damaging moves that are not super effective. \nThis ability cannot be copied swapped to another Pokémon by other moves or Abilities. \nThis Ability is ignored by moves and Abilites that ignore Abilities.",
+    "out_of_battle_effect": "",
+    "description": "Its mysterious power only lets supereffective moves hit the Pokémon.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 258,
+    "name": "Wonder Skin",
+    "effect": "Makes status moves more likely to miss.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 259,
+    "name": "Zen Mode",
+    "effect": "Changes the Pokémon's shape when HP is halved.",
+    "out_of_battle_effect": "",
+    "description": "",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 268,
+    "name": "Lingering Aroma",
+    "effect": "When another Pokémon makes contact with the holder, its Ability is changed to Lingering Aroma.",
+    "out_of_battle_effect": "",
+    "description": "Contact with the Pokémon change the attacker's Ability to Lingering Aroma.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 269,
+    "name": "Anger Shell",
+    "effect": "When the user's HP falls to half or less, its Attack, Sp. Atk and Speed go up one stage each, while its Defense and Sp. Def each drop one stage.",
+    "out_of_battle_effect": "",
+    "description": "When the Pokémon's HP drops below 50% or less, its Defense and Sp. Def are lowered, but its Attack, Sp. Atk and Speed are raised.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 270,
+    "name": "Armor Tail",
+    "effect": "The user is protected from opposing Pokémon' priority moves (those with negative priority).",
+    "out_of_battle_effect": "",
+    "description": "It makes opposing Pokémon unable to use priority moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 271,
+    "name": "Beads of Ruin",
+    "effect": "On entry, lowers Special Defense of all other Pokémon (both sides) by 25%. This effect does not stack with another Beads of Ruin and the user is immune to it.",
+    "out_of_battle_effect": "",
+    "description": "Lowers the Special Defense stat of all Pokémon except itself.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 272,
+    "name": "Commander",
+    "effect": "If an ally Dondozo is on the field, the user enters its mouth and cannot be damaged; then Dondozo cannot switch out and gains +2 to all stats.",
+    "out_of_battle_effect": "",
+    "description": "Goes inside the mouth of an ally Dondozo … Afterwards … Dondozo cannot be switched out and all of its stats will be raised by two stages.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 273,
+    "name": "Costar",
+    "effect": "Upon entering the field, copies all of an ally's stat changes to itself.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon copies an ally's stat changes when it enters the field.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 274,
+    "name": "Cud Chew",
+    "effect": "When the user eats a Berry, it will eat it again at the end of the next turn—consuming the same Berry twice.",
+    "out_of_battle_effect": "",
+    "description": "When a Pokémon eats a Berry, it will eat the Berry again at the end of the next turn.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 275,
+    "name": "Earth Eater",
+    "effect": "Immune to Ground-type moves; instead heals ¼ of max HP when hit by a Ground move.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is unaffected by Ground-type moves, and instead heals 1/4 of its max HP when hit.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 276,
+    "name": "Electromorphosis",
+    "effect": "When hit by any move, becomes charged: the next Electric-type move used gains a power boost (once).",
+    "out_of_battle_effect": "",
+    "description": "The user becomes charged when hit by an attack, boosting the power of the next Electric-type move it uses.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 277,
+    "name": "Embody Aspect",
+    "effect": "When Ogerpon Terastallizes, boosts one stat by one stage depending on its mask form: Speed (Teal), Special Defense (Wellspring), Attack (Hearthflame), Defense (Cornerstone).",
+    "out_of_battle_effect": "",
+    "description": "An extra second Ability which activates when Ogerpon Terastallizes. Boosts a stat depending on form.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 278,
+    "name": "Good as Gold",
+    "effect": "Grants immunity to all opposing status-inflicting moves (e.g. burn, paralysis, sleep, poison).",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is immune from all status moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 279,
+    "name": "Guard Dog",
+    "effect": "Raises Attack by one stage if affected by Intimidate; also ignores forced-switch effects (like Roar, Dragon Tail, etc.).",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's Attack stat is raised by one stage if it is affected by Intimidate. It also ignores forced-switch effects.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 280,
+    "name": "Hadron Engine",
+    "effect": "Upon entering, summons Electric Terrain for 5 turns, and while active boosts user's Special Attack by 30%.",
+    "out_of_battle_effect": "",
+    "description": "The user summons Electric Terrain for five turns, and boosts its Special Attack stat by 30% while said terrain is active.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 281,
+    "name": "Hospitality",
+    "effect": "In Double Battles, heals ally Pokémon when the user is sent into battle (specific healing amount not given here).",
+    "out_of_battle_effect": "",
+    "description": "Heals ally Pokémon in Double Battles when it is sent into battle.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 282,
+    "name": "Mind's Eye",
+    "effect": "Ignores opponent accuracy/evasion modifiers; cannot have own accuracy lowered; allows Normal & Fighting moves to hit Ghost-types.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon ignores changes to opponents' evasiveness, its accuracy can't be lowered, and it can hit Ghost types with Normal- and Fighting-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 283,
+    "name": "Mycelium Might",
+    "effect": "All status moves used by the user go last in their priority bracket and ignore the target's Ability.",
+    "out_of_battle_effect": "",
+    "description": "All status moves used by the Pokémon go last within their priority bracket, and will ignore the Ability of the target.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 284,
+    "name": "Opportunist",
+    "effect": "When the opponent has its stats raised, the user copies those boosts immediately.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon copies any stat boosts of its opponent.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 285,
+    "name": "Orichalcum Pulse",
+    "effect": "Summons Harsh Sunlight for 5 turns on entry, and boosts Attack by 30% while sunlight is active.",
+    "out_of_battle_effect": "",
+    "description": "The user changes the weather to Harsh Sunlight for five turns, and boosts its Attack stat by 30% while said weather is active.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 286,
+    "name": "Protosynthesis",
+    "effect": "If in Harsh Sunlight or holding Booster Energy, boosts the user's highest stat by 30% (or Speed by 50%).",
+    "out_of_battle_effect": "",
+    "description": "If Harsh Sunlight is active or holding Booster Energy, the Pokémon's highest stat is boosted by 30% (50% if Speed).",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 287,
+    "name": "Purifying Salt",
+    "effect": "Prevents status conditions; halves damage from Ghost-type moves.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon is protected from being inflicted with status conditions and halves the damage taken from Ghost-type moves.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 288,
+    "name": "Poison Puppeteer",
+    "effect": "When Pecharunt's move poisons a foe, that foe also becomes confused. Does not trigger from Toxic Spikes poison; only works if user is Pecharunt; cannot be passed or swapped.",
+    "out_of_battle_effect": "",
+    "description": "Pokémon poisoned by Pecharunt's moves will also become confused.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 289,
+    "name": "Quark Drive",
+    "effect": "If Electric Terrain is active or holding Booster Energy, boosts the user's highest stat by 30% (or Speed by 50%).",
+    "out_of_battle_effect": "",
+    "description": "If Electric Terrain is active or holding Booster Energy, the Pokémon's highest stat is boosted by 30% (50% if Speed).",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 290,
+    "name": "Rocky Payload",
+    "effect": "Boosts power of Rock-type moves by 50%.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the power of Rock-type moves by 50%.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 291,
+    "name": "Seed Sower",
+    "effect": "When hit by an attack, summons Grassy Terrain for 5 turns.",
+    "out_of_battle_effect": "",
+    "description": "Summons Grassy Terrain … when the Pokémon is hit by an attack.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 292,
+    "name": "Sharpness",
+    "effect": "Boosts slicing moves (e.g. Slash, Air Slash, Leaf Blade) by 50%.",
+    "out_of_battle_effect": "",
+    "description": "Boosts the power of slicing moves by 50%.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 293,
+    "name": "Supersweet Syrup",
+    "effect": "Upon entering, lowers opponents' evasiveness across the field.",
+    "out_of_battle_effect": "",
+    "description": "The scent of this Pokémon's syrup spreads … lowering the evasiveness of opposing Pokémon when it first enters the field.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 294,
+    "name": "Supreme Overlord",
+    "effect": "Boosts Attack and Special Attack by 10% for each fainted Pokémon in your party.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's Attack and Special Attack stats receive a 10% boost for each fainted member in the party.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 295,
+    "name": "Sword of Ruin",
+    "effect": "On entry, lowers Defense of all other Pokémon by 25%; user is immune and effect does not stack.",
+    "out_of_battle_effect": "",
+    "description": "Lowers the Defense stat of all Pokémon in the field by 25% … grants immunity to opposing Sword of Ruin.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 296,
+    "name": "Tablets of Ruin",
+    "effect": "On entry, lowers Attack of all other Pokémon by 25%; user is immune and effect does not stack.",
+    "out_of_battle_effect": "",
+    "description": "Lowers the Attack stat of all Pokémon in the field by 25% … grants immunity to opposing Tablets of Ruin.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 297,
+    "name": "Tera Shell",
+    "effect": "While at full HP, any damaging moves that hit the user become 'not very effective' (deal only normal damage).",
+    "out_of_battle_effect": "",
+    "description": "All damage-dealing moves that hit the Pokémon when its HP is full will not be very effective.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 298,
+    "name": "Tera Shift",
+    "effect": "When Terapagos enters battle, transforms automatically into its Terastal Form.",
+    "out_of_battle_effect": "",
+    "description": "When Terapagos enters a battle, it transforms into its Terastal Form.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 299,
+    "name": "Teraform Zero",
+    "effect": "When Terapagos changes into Stellar Form, removes all weather and terrain effects immediately.",
+    "out_of_battle_effect": "",
+    "description": "When Terapagos changes into its Stellar Form, it eliminates all effects of weather and terrain.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 300,
+    "name": "Thermal Exchange",
+    "effect": "When hit by a Fire-type move, raises Attack one stage and user cannot be burned.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon's Attack stat is raised by one stage if it is hit by a Fire-type move. The Pokémon also cannot be burned.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 301,
+    "name": "Toxic Chain",
+    "effect": "When using a move on a Pokémon, has a chance to inflict badly poisoned (toxic) status—the toxic chain effect (exact stacking chance unknown).",
+    "out_of_battle_effect": "",
+    "description": "When a Pokémon with this ability hits an opponent with a move, the power of the toxic chain ... may cause the opponent to become badly poisoned.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 302,
+    "name": "Toxic Debris",
+    "effect": "When hit by a physical move, scatters Toxic Spikes on opponent's field. Can activate up to twice per battle.",
+    "out_of_battle_effect": "",
+    "description": "When hit by a physical move, the Pokémon scatters Toxic Spikes in the opposing field. The effect can activate a maximum of two times.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 303,
+    "name": "Vessel of Ruin",
+    "effect": "On entry, lowers Special Attack of all other Pokémon by 25%; user is immune and effect does not stack.",
+    "out_of_battle_effect": "",
+    "description": "Lowers the Special Attack stat of all Pokémon in the field by 25% … grants immunity to opposing Vessel of Ruin.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 304,
+    "name": "Well-Baked Body",
+    "effect": "Immune to Fire-type damage; raises Defense two stages when hit by a Fire-type move.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon takes no damage from Fire-type moves, and its Defense stat is raised by two stages if hit by a Fire-type attack.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 305,
+    "name": "Wind Power",
+    "effect": "When hit by a wind-type move, charges up and next Electric-type move (one-use) is boosted in power.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon becomes charged and boosts the damage of the next Electric-type move it uses when it is hit by a wind move.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 306,
+    "name": "Wind Rider",
+    "effect": "Takes no damage from wind moves; if Tailwind is active or when hit by a wind move, Attack rises one stage.",
+    "out_of_battle_effect": "",
+    "description": "The Pokémon takes no damage from wind moves, and its Attack stat is raised by one stage if Tailwind is in effect or if it is hit by a wind move.",
+    "generation": 0,
+    "available_in": [""]
+  },
+  {
+    "id": 308,
+    "name": "Zero to Hero",
+    "effect": "When switched out from battle, the Pokémon transforms into its Hero Form for the rest of the battle.",
+    "out_of_battle_effect": "",
+    "description": "When switched out, the Pokémon transforms into its Hero Form which lasts until the end of the battle.",
+    "generation": 0,
+    "available_in": [""]
+  }
+]

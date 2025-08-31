@@ -1,0 +1,23 @@
+[
+  {
+    "id": 0,
+    "name": "Flower Gift",
+    "effect": "Increases the Attack and Special Defense stats by 50% during harsh sunlight, and will do the same for any allies in battle. Also causes the Pokémon Cherrim to change from it Overcast Form to its Sunshine Form during harsh sunlight. \nIf the Ability is lost or suppresed, Cherrim will change back to its Overcast Form.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 1,
+    "name": "Slow Start",
+    "effect": "Halves Attack and Speed for the first 5 turns in battle. This counter is reset upon switching out. \nThis also halves the effective Attack stat of the moves Foul Play and Body Press.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 2,
+    "name": "Multitype",
+    "effect": "No in battle effect.",
+    "out_of_battle_effect": "Can change types by using the different Plate items on it.",
+    "description": "No description available."
+  }
+]
