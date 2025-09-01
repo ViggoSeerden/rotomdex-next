@@ -111,7 +111,7 @@ export function AbilitiesMobile({
           {filteredAbilities.length} Results
         </p>
         <div
-          style={{ height: filterMenuOpen ? "35vh" : "92vh" }}
+          style={{ height: filterMenuOpen ? "35vh" : "81vh" }}
           className="flex flex-col gap-2 pb-[16px] overflow-x-hidden overflow-y-scroll"
         >
           {filteredAbilities.map((ability) => (

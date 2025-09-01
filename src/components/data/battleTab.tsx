@@ -90,7 +90,7 @@ export function BattleTab({
   }
 
   return (
-    <div className="bg-detail-container-base min-h-[90vh] w-[100vw] px-[8px] py-[32px] flex flex-col items-center gap-2">
+    <div className="bg-detail-container-base min-h-[90vh] w-full px-[8px] pt-[16px] pb-[24px] flex flex-col items-center gap-2">
       <div className="flex flex-col justify-center items-center p-[8px] bg-detail-container-1 rounded-xl text-detail-container-on w-full">
         <p className="mb-[10px] text-[20px]">Base Stats</p>
         {StatGraph(labels, stats)}
@@ -167,13 +167,7 @@ export function BattleTab({
                         className="bg-detail-container-3 w-full h-[80px] p-[8px] rounded-xl flex flex-row items-center gap-3"
                       >
                         <div className="relative">
-                          <div
-                            className={`absolute mt-[-40px] ${
-                              selectedTab === "level_up"
-                                ? "ml-[47vw]"
-                                : "ml-[40vw]"
-                            }`}
-                          >
+                          <div className={`absolute mt-[-40px] ml-[50px]`}>
                             <span
                               className="material-symbols-outlined text-detail-container-detail font-bold"
                               style={{ fontSize: 80 }}

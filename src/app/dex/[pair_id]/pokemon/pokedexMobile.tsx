@@ -141,10 +141,8 @@ export function PokedexMobile({
 
   return (
     <>
-      <div
-        className={`px-[8px] pt-[10px] z-0 overflow-x-hidden overflow-y-hidden`}
-      >
-        <div className="overflow-y-hidden">
+      <div className={`px-[8px] pt-[10px] z-0 overflow-hidden`}>
+        <div className="overflow-hidden">
           <span className="absolute z-0 material-symbols-outlined mt-[16px] ml-[16px] text-dex-search-on">
             search
           </span>
@@ -164,7 +162,7 @@ export function PokedexMobile({
         <p className="text-center text-[20px] my-[10px] text-dex-background-on">
           {filteredPokemon.length} Results
         </p>
-        <div style={{ height: filterMenuOpen ? "35vh" : "100%" }}>
+        <div>
           {layout === "list" ? (
             <List pokemon={filteredPokemon} pairId={pairId} />
           ) : layout === "box" ? (
@@ -221,11 +219,13 @@ export function PokedexMobile({
                   }
                 >
                   <option value={"National"}>National</option>
-                  {dexes.map((d) => (
-                    <option key={d} value={d}>
-                      {d}
-                    </option>
-                  ))}
+                  {dexes
+                    .filter((d) => d !== "National")
+                    .map((d) => (
+                      <option key={d} value={d}>
+                        {d.split(" (")[0]}
+                      </option>
+                    ))}
                 </select>
               </div>
             )}

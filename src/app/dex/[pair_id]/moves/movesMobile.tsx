@@ -117,7 +117,7 @@ export function MovesMobile({
           {filteredMoves.length} Results
         </p>
         <div
-          style={{ height: filterMenuOpen ? "35vh" : "92vh" }}
+          style={{ height: filterMenuOpen ? "35vh" : "81vh" }}
           className="flex flex-col gap-2 mb-[1vh] overflow-x-hidden overflow-y-scroll pb-[16px]"
         >
           {filteredMoves.map((move) => (

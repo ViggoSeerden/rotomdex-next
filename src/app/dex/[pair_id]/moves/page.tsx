@@ -21,7 +21,7 @@ export default async function MovesPage({
       itemId={undefined}
       pairs={undefined}
     >
-      <div className="block md:hidden">
+      <div className="block md:hidden pt-[7vh]">
         <MovesMobile pairId={pairId} moves={filteredMoves} />
       </div>
       <div className="hidden md:block overflow-y-hidden">

@@ -18,23 +18,23 @@ export default async function PokedexPage({
   return (
     <Page
       pageName="Pokédex"
-      pageType="pokedex"
+      pageType="pokemon"
       pairId={pairId}
       itemId={undefined}
       pairs={undefined}
     >
-      <div className="block md:hidden">
+      <div className="block md:hidden pt-[7vh]">
         <PokedexMobile
           pairId={pairId}
           pokemon={filteredPokemon}
-          dexes={dexes.filter((d) => d !== "National")}
+          dexes={dexes}
         />
       </div>
       <div className="hidden md:block overflow-y-hidden">
         <PokedexDesktop
           pairId={pairId}
           pokemon={filteredPokemon}
-          dexes={dexes.filter((d) => d !== "National")}
+          dexes={dexes}
         />
       </div>
     </Page>

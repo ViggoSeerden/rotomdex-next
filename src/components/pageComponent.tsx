@@ -32,7 +32,7 @@ export default function Page({
         ) : (
           <MenuMobile pageName={pageName} pageType={pageType} />
         )}
-        <div className="h-[95vh] overflow-y-scroll">{children}</div>
+        <div>{children}</div>
       </div>
       <div className="hidden md:flex flex-row">
         <MenuDesktop pageName={pageName} pageType={pageType} />

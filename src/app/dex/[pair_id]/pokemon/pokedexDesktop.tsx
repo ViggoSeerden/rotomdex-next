@@ -138,7 +138,7 @@ export function PokedexDesktop({
   }, [pokemon, sort, dex, filters, pairId]);
 
   return (
-    <div className="grid grid-cols-5 xl:grid-cols-4 h-full overflow-hidden">
+    <div className="grid grid-cols-5 xl:grid-cols-4 overflow-hidden">
       <div className="col-span-2 xl:col-span-1 h-full w-full overflow-hidden">
         <div className="bg-dex-filter min-h-[100vh] overflow-y-hidden text-dex-filter-on pt-[16px] p-[8px] flex flex-col z-20">
           <div className="relative overflow-hidden">
@@ -189,11 +189,13 @@ export function PokedexDesktop({
                 }
               >
                 <option value={"National"}>National</option>
-                {dexes.map((d) => (
-                  <option key={d} value={d}>
-                    {d}
-                  </option>
-                ))}
+                {dexes
+                  .filter((d) => d !== "National")
+                  .map((d) => (
+                    <option key={d} value={d}>
+                      {d.split(" (")[0]}
+                    </option>
+                  ))}
               </select>
             </div>
           )}

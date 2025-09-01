@@ -122,7 +122,7 @@ function EvoGridPokemon(
   const p = pokemonList.find((p) => p.id == id)!;
   return (
     <div
-      className="relative flex flex-row justify-center items-center gap-2 w-full"
+      className="relative flex flex-row justify-center items-center gap-1 w-full"
       key={p.id}
     >
       {method.length > 0 && (
@@ -139,7 +139,7 @@ function EvoGridPokemon(
         </div>
       )}
       <Link
-        className="relative h-[125px] w-[20vw] justify-center bg-detail-container-3 p-[8px] rounded-xl text-[14px] cursor-pointer"
+        className="relative h-[125px] min-w-[85px] max-w-[85px] justify-center bg-detail-container-3 p-[8px] rounded-xl text-[14px] cursor-pointer"
         key={p.id}
         href={`/dex/${pairId}/pokemon/${p.id}`}
       >

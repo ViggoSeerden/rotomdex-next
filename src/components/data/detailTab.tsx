@@ -10,73 +10,63 @@ export function DetailTab({
   pairId: string;
 }) {
   return (
-    <div className="bg-detail-container-base min-h-[90vh] py-[32px] w-[100vw] px-[8px] flex flex-col items-center gap-2">
-      <div
-        className="grid gap-2 w-full"
-        style={{
-          gridTemplateColumns:
-            pokemon.immunities.length > 0
-              ? "repeat(3, minmax(0, 1fr))"
-              : "repeat(2, minmax(0, 1fr))",
-        }}
-      >
-        <div className="flex flex-col items-center p-[8px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
-          <p className="text-[20px]">Weaknesses</p>
-          <div className="grid grid-cols-2 gap-3 mt-[10px]">
-            {pokemon.weaknesses.map((t) => (
-              <div
-                className="flex flex-col items-center justify-center"
-                key={t}
-              >
-                <img
-                  src={`/images/icons/types/${t.replace("!", "")}.png`}
-                  width={48}
-                  height={48}
-                />
-                <p>{t.replace("!", " (4x)")}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-        <div className="flex flex-col items-center p-[8px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
-          <p className="text-[20px]">Resistances</p>
-          <div className="grid grid-cols-2 gap-3 mt-[10px]">
-            {pokemon.resistances.map((t) => (
-              <div
-                className="flex flex-col items-center justify-center"
-                key={t}
-              >
-                <img
-                  src={`/images/icons/types/${t.replace("!", "")}.png`}
-                  width={48}
-                  height={48}
-                />
-                <p>{t.replace("!", " (¼x)")}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-        {pokemon.immunities.length > 0 && (
-          <div className="flex flex-col items-center p-[8px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
-            <p className="text-[20px]">Immunities</p>
-            <div className="grid grid-cols-2 gap-3 mt-[10px]">
-              {pokemon.immunities.map((t) => (
-                <div
-                  className="flex flex-col items-center justify-center"
-                  key={t}
-                >
-                  <img
-                    src={`/images/icons/types/${t.replace("!", "")}.png`}
-                    width={48}
-                    height={48}
-                  />
-                  <p>{t.replace("!", "")}</p>
-                </div>
-              ))}
+    <div className="bg-detail-container-base min-h-[90vh] pt-[16px] pb-[24px] w-full px-[8px] flex flex-col items-center gap-2">
+      <div className="flex flex-col items-start w-full py-[8px] px-[16px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
+        <p className="text-[20px]">Weaknesses</p>
+        <div className="grid grid-cols-5 md:grid-cols-8 lg:grid-cols-10 xl:grid-cols-6 2xl:grid-cols-7 gap-5 mt-[10px]">
+          {pokemon.weaknesses.map((t) => (
+            <div
+              className="col-span-1 flex flex-col items-center justify-center"
+              key={t}
+            >
+              <img
+                src={`/images/icons/types/${t.replace("!", "")}.png`}
+                width={44}
+                height={44}
+              />
+              <p className="text-center w-[100px]">{t.replace("!", " (4x)")}</p>
             </div>
-          </div>
-        )}
+          ))}
+        </div>
       </div>
+      <div className="flex flex-col items-start w-full py-[8px] px-[16px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
+        <p className="text-[20px]">Resistances</p>
+        <div className="grid grid-cols-5 md:grid-cols-8 lg:grid-cols-10 xl:grid-cols-6 2xl:grid-cols-7 gap-5 mt-[10px]">
+          {pokemon.resistances.map((t) => (
+            <div
+              className="col-span-1 flex flex-col items-center justify-center"
+              key={t}
+            >
+              <img
+                src={`/images/icons/types/${t.replace("!", "")}.png`}
+                width={44}
+                height={44}
+              />
+              <p className="text-center w-[100px]">{t.replace("!", " (¼x)")}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+      {pokemon.immunities.length > 0 && (
+        <div className="flex flex-col items-start w-full py-[8px] px-[16px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on">
+          <p className="text-[20px]">Immunities</p>
+          <div className="grid grid-cols-5 md:grid-cols-8 lg:grid-cols-10 xl:grid-cols-6 2xl:grid-cols-7 gap-5 mt-[10px]">
+            {pokemon.immunities.map((t) => (
+              <div
+                className="col-span-1 flex flex-col items-center justify-center"
+                key={t}
+              >
+                <img
+                  src={`/images/icons/types/${t.replace("!", "")}.png`}
+                  width={44}
+                  height={44}
+                />
+                <p className="text-center w-[100px]">{t.replace("!", "")}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
       <div className="flex flex-col gap-2 items-center p-[8px] bg-detail-container-1 rounded-xl inset-shadow-black shadow-xl text-detail-container-on w-full">
         <p className="text-[20px]">Locations</p>
         <p>Coming Soon!</p>
@@ -144,7 +134,7 @@ export function DetailTab({
           {pokemon.ev_yield.map((ev, index) => (
             <p key={ev}>
               {ev}
-              {index < ev.length - 1 && ", "}
+              {index < pokemon.ev_yield.length - 1 && ", "}
             </p>
           ))}
         </div>

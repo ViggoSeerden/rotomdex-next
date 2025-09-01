@@ -9,7 +9,7 @@ export function Grid({
   pairId: string;
 }) {
   return (
-    <div className="grid grid-cols-3 lg:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9 justify-center gap-[5px] pb-[16px] overflow-y-scroll overflow-x-hidden max-h-[100vh]">
+    <div className="grid grid-cols-3 lg:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9 justify-center gap-[5px] pb-[16px] overflow-y-scroll overflow-x-hidden h-[93vh] md:h-[100vh]">
       {pokemon.map((p) => (
         <Link
           className="relative h-[165px] col-span-1 bg-dex-card text-dex-card-on p-[8px] rounded-xl shadow-md shadow-gray-500 justify-center cursor-pointer"

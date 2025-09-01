@@ -1,25 +1,52 @@
 {
-  "RB": ["Kanto"],
-  "Ye": ["Kanto"],
-  "GS": ["Johto", "National"],
-  "Cr": ["Johto", "National"],
-  "RS": ["Hoenn", "National"],
-  "Em": ["Hoenn", "National"],
-  "FRLG": ["Kanto", "National"],
+  "RB": ["Kanto ((Fire)Red/(Leaf)Green/Blue/Yellow)"],
+  "Ye": ["Kanto ((Fire)Red/(Leaf)Green/Blue/Yellow)"],
+  "GS": ["Johto (Gold/Silver/Crystal)", "National"],
+  "Cr": ["Johto (Gold/Silver/Crystal)", "National"],
+  "RS": ["Hoenn (Ruby/Sapphire/Emerald)", "National"],
+  "Em": ["Hoenn (Ruby/Sapphire/Emerald)", "National"],
+  "FRLG": ["Kanto ((Fire)Red/(Leaf)Green/Blue/Yellow)", "National"],
   "Co": ["National"],
   "XD": ["National"],
-  "DP": ["Sinnoh", "National"],
-  "Pl": ["Sinnoh", "National"],
-  "HGSS": ["Johto", "National"],
-  "BW": ["Unova", "National"],
-  "B2W2": ["Unova", "National"],
-  "XY": ["Central Kalos", "Coastal Kalos", "Mountain Kalos", "National"],
-  "ORAS": ["Hoenn", "National"],
-  "SM": ["Alola", "Melemele", "Akala", "Ula'ula", "Poni", "National"],
-  "USUM": ["Alola", "Melemele", "Akala", "Ula'ula", "Poni", "National"],
+  "DP": ["Sinnoh ((Brilliant) Diamond/(Shining) Pearl)", "National"],
+  "Pl": ["Sinnoh (Platinum)", "National"],
+  "HGSS": ["Johto (HeartGold/SoulSilver)", "National"],
+  "BW": ["Unova (Black/White)", "National"],
+  "B2W2": ["Unova (Black 2/White 2)", "National"],
+  "XY": [
+    "Central Kalos (X/Y)",
+    "Coastal Kalos (X/Y)",
+    "Mountain Kalos (X/Y)",
+    "National"
+  ],
+  "ORAS": ["Hoenn (Omega Ruby/Alpha Sapphire)", "National"],
+  "SM": [
+    "Alola (Sun/Moon)",
+    "Melemele (Sun/Moon)",
+    "Akala (Sun/Moon)",
+    "Ula'ula (Sun/Moon)",
+    "Poni (Sun/Moon)",
+    "National"
+  ],
+  "USUM": [
+    "Alola (Ultra Sun/Ultra Moon)",
+    "Melemele (Ultra Sun/Ultra Moon)",
+    "Akala (Ultra Sun/Ultra Moon)",
+    "Ula'ula (Ultra Sun/Ultra Moon)",
+    "Poni (Ultra Sun/Ultra Moon)",
+    "National"
+  ],
   "LGPE": ["Kanto"],
-  "SwSh": ["Galar", "Isle of Armor", "Crown Tundra"],
-  "BDSP": ["Sinnoh", "National"],
+  "SwSh": [
+    "Galar (Sword/Shield)",
+    "Isle of Armor (Sword/Shield Expansion Pass Part 1)",
+    "Crown Tundra (Sword/Shield Expansion Pass Part 2)"
+  ],
+  "BDSP": ["Sinnoh ((Brilliant) Diamond/(Shining) Pearl)", "National"],
   "LA": ["Hisui"],
-  "ScVi": ["Paldea", "Kitakami", "Blueberry"]
+  "ScVi": [
+    "Paldea (Scarlet/Violet)",
+    "Kitakami (Scarlet/Violet Expansion Pass Part 1)",
+    "Blueberry (Scarlet/Violet Expansion Pass Part 2)"
+  ]
 }

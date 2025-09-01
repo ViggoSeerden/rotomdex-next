@@ -131,13 +131,12 @@ export function GeneralTab({
                 const p = pokemonList.find((p) => p.id == id)!;
                 return (
                   <Link
-                    className="col-span-1 relative h-[140px] justify-center bg-detail-container-2 p-[8px] rounded-xl text-[14px] cursor-pointer"
+                    className="col-span-1 relative h-[130px] justify-center bg-detail-container-2 p-[8px] rounded-xl text-[14px] cursor-pointer"
                     key={p.id}
                     href={`/dex/${pairId}/pokemon/${p.id}`}
                   >
                     <div className="flex flex-col items-center">
                       <img src={`/images/pokemon/art/${p.id}.png`} width={65} />
-                      <p>{p.name}</p>
                       <p>{p.form_type}</p>
                       <div className="flex flex-row gap-2 mt-[0.5vh]">
                         {p.types.map((t, index) => (

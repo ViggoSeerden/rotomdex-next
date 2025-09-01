@@ -14,10 +14,10 @@ export function Box({
   }
 
   return (
-    <div className="grid grid-cols-1 xl:grid-cols-2 2xl:grid-cols-3 gap-3 mt-[16px] pb-[32px] overflow-y-scroll overflow-x-hidden max-h-[92vh]">
+    <div className="grid grid-cols-1 xl:grid-cols-2 2xl:grid-cols-3 gap-3 mt-[16px] pb-[32px] overflow-y-scroll overflow-x-hidden h-[81vh] md:h-[91vh]">
       {boxes.map((b, index) => (
         <div
-          className="flex flex-col justify-center items-center text-center bg-dex-card-box rounded-xl shadow-md shadow-gray-500 p-[16px]"
+          className="flex flex-col justify-start items-center text-center bg-dex-card-box rounded-xl shadow-md shadow-gray-500 p-[16px] h-min"
           key={`box${index}`}
         >
           <span className="text-white">Box {index + 1}</span>

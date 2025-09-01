@@ -18,10 +18,11 @@
 - Add General Item Data
 - Add Item Data for all game versions
 - Add Pokemon, Move and Item Data for Legends Z-A once that releases
+- Fix Regional Forms in Regional Pokedexes for Sun/Moon onward
 
 # App
 
-- Pokedex selection for Pokemon List
+- Add Cries and Dex Indicies to Pokemon Detail Screen
 - Display Location Data for Pokemon
 - Move Detail Screen
 - Ability Detail Screen

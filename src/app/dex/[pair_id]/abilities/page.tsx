@@ -27,7 +27,7 @@ export default async function AbilitiesPage({
       itemId={undefined}
       pairs={undefined}
     >
-      <div className="block md:hidden">
+      <div className="block md:hidden pt-[7vh]">
         <AbilitiesMobile pairId={pairId} abilities={filteredAbilities} />
       </div>
       <div className="hidden md:block overflow-y-hidden">

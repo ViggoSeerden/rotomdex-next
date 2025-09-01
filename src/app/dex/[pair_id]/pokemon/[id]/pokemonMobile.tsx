@@ -33,7 +33,7 @@ export function PokemonMobile({
   const [tab, setTab] = useState("General");
 
   return (
-    <div>
+    <div className="h-[100vh] overflow-y-scroll">
       <TabBar setTab={setTab} currentTab={tab} />
 
       <div className="pt-[6vh]" />
