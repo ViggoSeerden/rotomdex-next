@@ -168,7 +168,7 @@ export function MovesDesktop({
                 "BDSP",
                 "LA",
                 "ScVi",
-                "LZ-A",
+                "LZA",
                 "GO",
               ].includes(pairId) && <option value="Fairy">Fairy</option>}
             </select>
@@ -258,7 +258,7 @@ export function MovesDesktop({
                   "SwSh",
                   "LA",
                   "ScVi",
-                  "LZ-A",
+                  "LZA",
                 ].includes(pairId) && <option value="5">5</option>}
                 {[
                   "all",
@@ -269,7 +269,7 @@ export function MovesDesktop({
                   "SwSh",
                   "LA",
                   "ScVi",
-                  "LZ-A",
+                  "LZA",
                 ].includes(pairId) && <option value="6">6</option>}
                 {[
                   "all",
@@ -279,9 +279,9 @@ export function MovesDesktop({
                   "SwSh",
                   "LA",
                   "ScVi",
-                  "LZ-A",
+                  "LZA",
                 ].includes(pairId) && <option value="7">7</option>}
-                {["all", "SwSh", "LA", "ScVi", "LZ-A"].includes(pairId) && (
+                {["all", "SwSh", "LA", "ScVi", "LZA"].includes(pairId) && (
                   <option value="8">8</option>
                 )}
                 {["all", "ScVi"].includes(pairId) && (

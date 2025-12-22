@@ -4,25 +4,25 @@
 
 # Data
 
-- Finish adding data for all 1025 Pokemon for all game versions
-- Finish adding data for all remaining alternate Pokemon forms for all game versions
-- Fix Catch Rate Percentages on Pokemon Data
+- Finish adding data for all 1025 Pokemon for all game versions (DP, Pl, HGSS, BW, B2W2, ORAS, SM, USUM, SwSh, BDSP, LA, LZA)
+- Finish adding data for all alternate Pokemon forms for all game versions (RS, Em, DP, Pl, HGSS, BW, B2W2, XY, ORAS, SM, USUM, LGPE, SwSh, BDSP, LA, ScVi, LZA)
+- Fix Catch Rate Percentages on Pokemon Data (or calculate/exclude them?)
 - Fix Experience yields on Pokemon Data pre-Gen 5
 - Add EV Yields where missing on Pokemon Data
 - Add missing dex entries on Pokemon Data
+- Fix "Normal" form type names on Pokemon data
 - Fix weaknesses, resistances and immunities pre-Gen 6 on Pokemon Data
-- Finish adding location data for Pokemon and Items
+- Finish adding location data for Pokemon (and Items?)
 - More detailed effect descriptions on moves and abilities
 - Add Move Data for all game versions
 - Add Ability Data for all game versions
 - Add General Item Data
 - Add Item Data for all game versions
-- Add Pokemon, Move and Item Data for Legends Z-A once that releases
 - Fix Regional Forms in Regional Pokedexes for Sun/Moon onward
 
 # App
 
-- Add Cries and Dex Indicies to Pokemon Detail Screen
+- Add Dex Indicies to Pokemon Detail Screen
 - Display Location Data for Pokemon
 - Move Detail Screen
 - Ability Detail Screen
@@ -41,7 +41,7 @@
   - Finalize Game Switching UI
   - Improve "error handling" UX
 - Bug Fixes
-- Move Pokemon and Item images to remote location
+- Move Pokemon and Item images and cries to remote location
   - Add Image Caching for offline support
   - Add HOME art and HOME icons as Pokemon image options
 
@@ -50,6 +50,7 @@
 - Secure a Domain Name
 - Figure out whether the name "RotomDex" plus its related iconography are copyrighted material or whatever
 - Publish PWA version in Play Store
+- Upgrade Dependencies
 
 ## CONSIDERATIONS
 

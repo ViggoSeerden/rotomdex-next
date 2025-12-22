@@ -6305,7 +6305,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -6368,7 +6368,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -6431,7 +6431,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -6494,7 +6494,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -6557,7 +6557,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -6620,7 +6620,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -6683,7 +6683,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -6746,7 +6746,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -6809,7 +6809,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -6872,7 +6872,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -6940,7 +6940,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -7008,7 +7008,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -7076,7 +7076,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -7144,7 +7144,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Green",
     "abilities": [
@@ -7212,7 +7212,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Red",
     "abilities": [
@@ -7280,7 +7280,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -7348,7 +7348,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -7420,7 +7420,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -7483,7 +7483,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -7551,7 +7551,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -7619,7 +7619,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -7682,7 +7682,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -7745,7 +7745,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -7808,7 +7808,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -7871,7 +7871,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -7939,7 +7939,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -8011,7 +8011,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -8079,7 +8079,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -8147,7 +8147,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -8215,7 +8215,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -8283,7 +8283,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -8351,7 +8351,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -8419,7 +8419,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Yellow",
     "abilities": [
@@ -8487,7 +8487,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -8555,7 +8555,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Red",
     "abilities": [
@@ -8627,7 +8627,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Blue",
     "abilities": [
@@ -8695,7 +8695,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -8763,7 +8763,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Purple",
     "abilities": [
@@ -8826,7 +8826,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -8889,7 +8889,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -8961,7 +8961,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -9029,7 +9029,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Gray",
     "abilities": [
@@ -9091,7 +9091,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -9159,7 +9159,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Gray",
     "abilities": [
@@ -9231,7 +9231,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Purple",
     "abilities": [
@@ -9298,7 +9298,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Yellow",
     "abilities": [
@@ -9366,7 +9366,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -9434,7 +9434,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -9502,7 +9502,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -9583,7 +9583,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Gray",
     "abilities": [
@@ -9664,7 +9664,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Red",
     "abilities": [
@@ -9736,7 +9736,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -9808,7 +9808,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Black",
     "abilities": [
@@ -9876,7 +9876,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -9944,7 +9944,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -10012,7 +10012,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Red",
     "abilities": [
@@ -10088,7 +10088,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Red",
     "abilities": [
@@ -10156,7 +10156,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -10224,7 +10224,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -10292,7 +10292,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -10369,7 +10369,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Gray",
     "abilities": [
@@ -10441,7 +10441,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -10513,7 +10513,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -10581,7 +10581,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Blue",
     "abilities": [
@@ -10649,7 +10649,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -10712,7 +10712,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -10775,7 +10775,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Red",
     "abilities": [
@@ -10847,7 +10847,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -10915,7 +10915,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -10983,7 +10983,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -11051,7 +11051,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -11119,7 +11119,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -11182,7 +11182,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -11249,7 +11249,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -11312,7 +11312,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -11370,7 +11370,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -11428,7 +11428,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -11491,7 +11491,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -11554,7 +11554,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Gray",
     "abilities": [
@@ -11620,7 +11620,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -11678,7 +11678,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -11736,7 +11736,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -11799,7 +11799,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -11862,7 +11862,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -11925,7 +11925,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -11988,7 +11988,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Red",
     "abilities": [
@@ -12051,7 +12051,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -12114,7 +12114,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -12177,7 +12177,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -12240,7 +12240,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -12303,7 +12303,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -12366,7 +12366,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -12434,7 +12434,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -12502,7 +12502,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Green",
     "abilities": [
@@ -12570,7 +12570,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -12638,7 +12638,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -12706,7 +12706,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Brown",
     "abilities": [
@@ -12782,7 +12782,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -12858,7 +12858,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -12926,7 +12926,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -12994,7 +12994,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Yellow",
     "abilities": [
@@ -13066,7 +13066,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -13138,7 +13138,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -13210,7 +13210,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -13282,7 +13282,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Blue",
     "abilities": [
@@ -13349,7 +13349,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Blue",
     "abilities": [
@@ -13412,7 +13412,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Brown",
     "abilities": [
@@ -13480,7 +13480,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -13552,7 +13552,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -13614,7 +13614,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -13676,7 +13676,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -13734,7 +13734,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -13802,7 +13802,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -13870,7 +13870,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Blue",
     "abilities": [
@@ -13938,7 +13938,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -14006,7 +14006,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -14074,7 +14074,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -14137,7 +14137,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -14200,7 +14200,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -14263,7 +14263,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -14326,7 +14326,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -14394,7 +14394,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -14462,7 +14462,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -14530,7 +14530,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Purple",
     "abilities": [
@@ -14602,7 +14602,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -14674,7 +14674,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -14746,7 +14746,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -14818,7 +14818,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -14890,7 +14890,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -14958,7 +14958,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Brown",
     "abilities": [
@@ -15026,7 +15026,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Green",
     "abilities": [
@@ -15084,7 +15084,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Green",
     "abilities": [
@@ -15142,7 +15142,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -15213,7 +15213,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -15280,7 +15280,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -15347,7 +15347,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -15414,7 +15414,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -15481,7 +15481,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Black",
     "abilities": [
@@ -15548,7 +15548,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Gray",
     "abilities": [
@@ -15620,7 +15620,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -15688,7 +15688,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Red",
     "abilities": [
@@ -15756,7 +15756,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Red",
     "abilities": [
@@ -15824,7 +15824,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Brown",
     "abilities": [
@@ -15892,7 +15892,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Pink",
     "abilities": [
@@ -15960,7 +15960,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Black",
     "abilities": [
@@ -16028,7 +16028,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Black",
     "abilities": [
@@ -16096,7 +16096,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -16159,7 +16159,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -16222,7 +16222,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -16290,7 +16290,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Blue",
     "abilities": [
@@ -16352,7 +16352,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -16424,7 +16424,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Gray",
     "abilities": [
@@ -16496,7 +16496,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Pink",
     "abilities": [
@@ -16559,7 +16559,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -16622,7 +16622,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -16685,7 +16685,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -16758,7 +16758,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Blue",
     "abilities": [
@@ -16831,7 +16831,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Blue",
     "abilities": [
@@ -16904,7 +16904,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Blue",
     "abilities": [
@@ -16962,7 +16962,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -17020,7 +17020,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -17089,7 +17089,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -17154,7 +17154,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -17214,7 +17214,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -17267,7 +17267,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -17320,7 +17320,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -17373,7 +17373,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -17436,7 +17436,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -17452,7 +17452,7 @@
     "internal_id": 386,
     "dexes": [],
     "generation": 3,
-    "name": "Deoxys-Normal",
+    "name": "Deoxys",
     "types": ["Psychic"],
     "category": "DNA",
     "entries": [],
@@ -17489,7 +17489,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -17547,7 +17547,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -17610,7 +17610,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -17673,7 +17673,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -17736,7 +17736,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -17799,7 +17799,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -17862,7 +17862,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -17925,7 +17925,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -17988,7 +17988,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -18062,7 +18062,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -18129,7 +18129,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -18196,7 +18196,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -18263,7 +18263,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -18330,7 +18330,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -18397,7 +18397,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Red",
     "abilities": [
@@ -18464,7 +18464,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -18536,7 +18536,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -18608,7 +18608,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -18676,7 +18676,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -18739,7 +18739,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -18811,7 +18811,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -18883,7 +18883,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -18946,7 +18946,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Yellow",
     "abilities": [
@@ -19009,7 +19009,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Yellow",
     "abilities": [
@@ -19076,7 +19076,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -19144,7 +19144,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -19207,7 +19207,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -19270,7 +19270,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Purple",
     "abilities": [
@@ -19338,7 +19338,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Purple",
     "abilities": [
@@ -19406,7 +19406,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -19474,7 +19474,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Purple",
     "abilities": [
@@ -19542,7 +19542,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Purple",
     "abilities": [
@@ -19610,7 +19610,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Purple",
     "abilities": [
@@ -19668,7 +19668,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -19736,7 +19736,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -19794,7 +19794,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Purple",
     "abilities": [
@@ -19862,7 +19862,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Purple",
     "abilities": [
@@ -19944,7 +19944,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -20026,7 +20026,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -20098,7 +20098,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Brown",
     "abilities": [
@@ -20170,7 +20170,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -20238,7 +20238,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Purple",
     "abilities": [
@@ -20305,7 +20305,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -20372,7 +20372,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -20439,7 +20439,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -20502,7 +20502,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -20574,7 +20574,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -20655,7 +20655,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -20723,7 +20723,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -20786,7 +20786,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -20849,7 +20849,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -20917,7 +20917,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -20989,7 +20989,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -21061,7 +21061,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -21141,7 +21141,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -21216,7 +21216,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -21283,7 +21283,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Black",
     "abilities": [
@@ -21362,7 +21362,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Gray",
     "abilities": [
@@ -21430,7 +21430,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -21498,7 +21498,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -21561,7 +21561,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -21624,7 +21624,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Green",
     "abilities": [
@@ -21692,7 +21692,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -21755,7 +21755,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -21818,7 +21818,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -21886,7 +21886,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -21954,7 +21954,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Red",
     "abilities": [
@@ -22026,7 +22026,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -22103,7 +22103,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Gray",
     "abilities": [
@@ -22171,7 +22171,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -22238,7 +22238,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -22305,7 +22305,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Red",
     "abilities": [
@@ -22358,7 +22358,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -22411,7 +22411,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -22464,7 +22464,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -22527,7 +22527,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -22585,7 +22585,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -22653,7 +22653,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -22711,7 +22711,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -22727,7 +22727,7 @@
     "internal_id": 487,
     "dexes": [],
     "generation": 4,
-    "name": "Giratina-Altered",
+    "name": "Giratina",
     "types": ["Ghost", "Dragon"],
     "category": "Renegade",
     "entries": [],
@@ -22763,8 +22763,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Altered",
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Black",
     "abilities": [
@@ -22822,7 +22822,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Yellow",
     "abilities": [
@@ -22875,7 +22875,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Blue",
     "abilities": [
@@ -22928,7 +22928,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -22981,7 +22981,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -22997,7 +22997,7 @@
     "internal_id": 492,
     "dexes": [],
     "generation": 4,
-    "name": "Shaymin-Land",
+    "name": "Shaymin",
     "types": ["Grass"],
     "category": "Gratitude",
     "entries": [],
@@ -23033,8 +23033,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Land",
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -23087,7 +23087,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -23145,7 +23145,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -23208,7 +23208,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -23271,7 +23271,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -23334,7 +23334,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -23397,7 +23397,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -23460,7 +23460,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -23523,7 +23523,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -23586,7 +23586,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -23649,7 +23649,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -23712,7 +23712,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -23780,7 +23780,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -23848,7 +23848,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -23925,7 +23925,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -23993,7 +23993,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -24061,7 +24061,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -24129,7 +24129,7 @@
       "female": 25.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -24197,7 +24197,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Yellow",
     "abilities": [
@@ -24265,7 +24265,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -24333,7 +24333,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -24401,7 +24401,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -24469,7 +24469,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -24541,7 +24541,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Green",
     "abilities": [
@@ -24613,7 +24613,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Green",
     "abilities": [
@@ -24648,7 +24648,7 @@
       }
     ],
     "generation": 5,
-    "name": "Basculin-Red-Striped",
+    "name": "Basculin",
     "types": ["Water"],
     "category": "Hostile",
     "entries": [],
@@ -24684,8 +24684,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Red Striped",
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Green",
     "abilities": [
@@ -24757,7 +24757,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -24829,7 +24829,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -24901,7 +24901,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -24969,7 +24969,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -25037,7 +25037,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -25105,7 +25105,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -25163,7 +25163,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -25221,7 +25221,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -25289,7 +25289,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -25361,7 +25361,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -25433,7 +25433,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -25505,7 +25505,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -25573,7 +25573,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -25641,7 +25641,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -25709,7 +25709,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -25777,7 +25777,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -25845,7 +25845,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -25917,7 +25917,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Pink",
     "abilities": [
@@ -25989,7 +25989,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -26057,7 +26057,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -26120,7 +26120,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -26187,7 +26187,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Pink",
     "abilities": [
@@ -26255,7 +26255,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Yellow",
     "abilities": [
@@ -26323,7 +26323,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Yellow",
     "abilities": [
@@ -26399,7 +26399,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "White",
     "abilities": [
@@ -26465,7 +26465,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -26531,7 +26531,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -26589,7 +26589,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "White",
     "abilities": [
@@ -26657,7 +26657,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -26725,7 +26725,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -26797,7 +26797,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -26869,7 +26869,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -26941,7 +26941,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -27013,7 +27013,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -27085,7 +27085,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -27153,7 +27153,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Blue",
     "abilities": [
@@ -27211,7 +27211,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -27279,7 +27279,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -27347,7 +27347,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -27415,7 +27415,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -27497,7 +27497,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -27579,7 +27579,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -27651,7 +27651,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -27723,7 +27723,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -27795,7 +27795,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -27867,7 +27867,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -27935,7 +27935,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -27993,7 +27993,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -28051,7 +28051,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -28109,7 +28109,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "White",
     "abilities": [
@@ -28172,7 +28172,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "White",
     "abilities": [
@@ -28239,7 +28239,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -28300,7 +28300,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -28353,7 +28353,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -28369,7 +28369,7 @@
     "internal_id": 641,
     "dexes": [],
     "generation": 5,
-    "name": "Tornadus-Incarnate",
+    "name": "Tornadus",
     "types": ["Flying"],
     "category": "Cyclone",
     "entries": [],
@@ -28405,8 +28405,8 @@
       "male": 100.0,
       "female": 0.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Incarnate",
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -28427,7 +28427,7 @@
     "internal_id": 642,
     "dexes": [],
     "generation": 5,
-    "name": "Thundurus-Incarnate",
+    "name": "Thundurus",
     "types": ["Electric", "Flying"],
     "category": "Bolt Strike",
     "entries": [],
@@ -28463,8 +28463,8 @@
       "male": 100.0,
       "female": 0.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Incarnate",
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Blue",
     "abilities": [
@@ -28522,7 +28522,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -28575,7 +28575,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Black",
     "abilities": [
@@ -28591,7 +28591,7 @@
     "internal_id": 645,
     "dexes": [],
     "generation": 5,
-    "name": "Landorus-Incarnate",
+    "name": "Landorus",
     "types": ["Ground", "Flying"],
     "category": "Abundance",
     "entries": [],
@@ -28627,8 +28627,8 @@
       "male": 100.0,
       "female": 0.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Incarnate",
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Brown",
     "abilities": [
@@ -28686,7 +28686,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -28702,7 +28702,7 @@
     "internal_id": 647,
     "dexes": [],
     "generation": 5,
-    "name": "Keldeo-Ordinary",
+    "name": "Keldeo",
     "types": ["Water", "Fighting"],
     "category": "Colt",
     "entries": [],
@@ -28738,8 +28738,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Ordinary",
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -28755,7 +28755,7 @@
     "internal_id": 648,
     "dexes": [],
     "generation": 5,
-    "name": "Meloetta-Aria",
+    "name": "Meloetta",
     "types": ["Normal", "Psychic"],
     "category": "Melody",
     "entries": [],
@@ -28791,8 +28791,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Aria",
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -28850,7 +28850,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -28913,7 +28913,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -28976,7 +28976,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -29039,7 +29039,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -29102,7 +29102,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -29173,7 +29173,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -29236,7 +29236,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -29299,7 +29299,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -29362,7 +29362,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -29429,7 +29429,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -29496,7 +29496,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -29563,7 +29563,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -29626,7 +29626,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Black",
     "abilities": [
@@ -29694,7 +29694,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Black",
     "abilities": [
@@ -29757,7 +29757,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "White",
     "abilities": [
@@ -29829,7 +29829,7 @@
       "female": 87.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -29901,7 +29901,7 @@
       "female": 87.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -29969,7 +29969,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -30032,7 +30032,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -30095,7 +30095,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "White",
     "abilities": [
@@ -30158,7 +30158,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -30221,7 +30221,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -30284,7 +30284,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -30315,7 +30315,7 @@
       }
     ],
     "generation": 6,
-    "name": "Meowstic-Male",
+    "name": "Meowstic",
     "types": ["Psychic"],
     "category": "Constraint",
     "entries": [],
@@ -30351,8 +30351,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Male",
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -30420,7 +30420,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Blue",
     "abilities": [
@@ -30488,7 +30488,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Blue",
     "abilities": [
@@ -30565,7 +30565,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Brown",
     "abilities": [
@@ -30641,7 +30641,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Brown",
     "abilities": [
@@ -30709,7 +30709,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Blue",
     "abilities": [
@@ -30767,7 +30767,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Blue",
     "abilities": [
@@ -30825,7 +30825,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Pink",
     "abilities": [
@@ -30888,7 +30888,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -30956,7 +30956,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -31024,7 +31024,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Gray",
     "abilities": [
@@ -31091,7 +31091,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Purple",
     "abilities": [
@@ -31163,7 +31163,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Purple",
     "abilities": [
@@ -31235,7 +31235,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -31313,7 +31313,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Gray",
     "abilities": [
@@ -31376,7 +31376,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Brown",
     "abilities": [
@@ -31444,7 +31444,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Brown",
     "abilities": [
@@ -31512,7 +31512,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -31580,7 +31580,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -31652,7 +31652,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -31724,7 +31724,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -31787,7 +31787,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Pink",
     "abilities": [
@@ -31840,7 +31840,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Purple",
     "abilities": [
@@ -31893,7 +31893,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -31951,7 +31951,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -32014,7 +32014,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -32077,7 +32077,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Brown",
     "abilities": [
@@ -32140,7 +32140,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -32203,7 +32203,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -32266,7 +32266,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -32329,7 +32329,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -32392,7 +32392,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -32455,7 +32455,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -32518,7 +32518,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -32586,7 +32586,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -32654,7 +32654,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -32722,7 +32722,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -32790,7 +32790,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -32858,7 +32858,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Gray",
     "abilities": [
@@ -32916,7 +32916,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -32974,7 +32974,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Blue",
     "abilities": [
@@ -33036,7 +33036,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Purple",
     "abilities": [
@@ -33108,7 +33108,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "White",
     "abilities": [
@@ -33147,7 +33147,7 @@
       }
     ],
     "generation": 7,
-    "name": "Oricorio-Baile",
+    "name": "Oricorio",
     "types": ["Fire", "Flying"],
     "category": "Dancing",
     "entries": [],
@@ -33183,8 +33183,8 @@
       "male": 25.0,
       "female": 75.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Baile",
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Red",
     "abilities": [
@@ -33242,7 +33242,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Yellow",
     "abilities": [
@@ -33310,7 +33310,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Yellow",
     "abilities": [
@@ -33382,7 +33382,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -33417,7 +33417,7 @@
       }
     ],
     "generation": 7,
-    "name": "Lycanroc-Midday",
+    "name": "Lycanroc",
     "types": ["Rock"],
     "category": "Wolf",
     "entries": [],
@@ -33453,8 +33453,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Midday",
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -33531,7 +33531,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Blue",
     "abilities": [
@@ -33608,7 +33608,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Blue",
     "abilities": [
@@ -33680,7 +33680,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -33752,7 +33752,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -33820,7 +33820,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Green",
     "abilities": [
@@ -33883,7 +33883,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Green",
     "abilities": [
@@ -33950,7 +33950,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -34017,7 +34017,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -34093,7 +34093,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -34169,7 +34169,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -34232,7 +34232,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Purple",
     "abilities": [
@@ -34300,7 +34300,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -34368,7 +34368,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -34436,7 +34436,7 @@
       "female": 75.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -34504,7 +34504,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -34572,7 +34572,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -34635,7 +34635,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Brown",
     "abilities": [
@@ -34698,7 +34698,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Brown",
     "abilities": [
@@ -34724,7 +34724,7 @@
       }
     ],
     "generation": 7,
-    "name": "Minior-Red-Meteor",
+    "name": "Minior",
     "types": ["Rock", "Flying"],
     "category": "Meteor",
     "entries": [],
@@ -34760,8 +34760,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Red Meteor",
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Brown",
     "abilities": [
@@ -34819,7 +34819,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -34844,7 +34844,7 @@
       }
     ],
     "generation": 7,
-    "name": "Mimikyu-Disguised",
+    "name": "Mimikyu",
     "types": ["Ghost", "Fairy"],
     "category": "Disguise",
     "entries": [],
@@ -34880,8 +34880,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Disguised",
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Yellow",
     "abilities": [
@@ -34943,7 +34943,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Pink",
     "abilities": [
@@ -35011,7 +35011,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -35087,7 +35087,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -35163,7 +35163,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -35226,7 +35226,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Blue",
     "abilities": [
@@ -35279,7 +35279,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Blue",
     "abilities": [
@@ -35342,7 +35342,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -35395,7 +35395,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -35448,7 +35448,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Black",
     "abilities": [
@@ -35511,7 +35511,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -35569,7 +35569,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -35632,7 +35632,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -35695,7 +35695,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -35758,7 +35758,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -35821,7 +35821,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -35884,7 +35884,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -35947,7 +35947,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -36010,7 +36010,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -36073,7 +36073,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -36140,7 +36140,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -36207,7 +36207,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -36270,7 +36270,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -36338,7 +36338,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -36415,7 +36415,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -36487,7 +36487,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -36559,7 +36559,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -36627,7 +36627,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Black",
     "abilities": [
@@ -36703,7 +36703,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Black",
     "abilities": [
@@ -36779,7 +36779,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -36851,7 +36851,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -36923,7 +36923,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Green",
     "abilities": [
@@ -36995,7 +36995,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -37063,7 +37063,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -37131,7 +37131,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -37199,7 +37199,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Blue",
     "abilities": [
@@ -37261,7 +37261,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Brown",
     "abilities": [
@@ -37328,7 +37328,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Brown",
     "abilities": [
@@ -37400,7 +37400,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -37431,7 +37431,7 @@
       }
     ],
     "generation": 8,
-    "name": "Toxtricity-Amped",
+    "name": "Toxtricity",
     "types": ["Electric", "Poison"],
     "category": "Punk",
     "entries": [],
@@ -37476,8 +37476,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Amped",
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -37549,7 +37549,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Purple",
     "abilities": [
@@ -37616,7 +37616,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Purple",
     "abilities": [
@@ -37683,7 +37683,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Pink",
     "abilities": [
@@ -37755,7 +37755,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -37827,7 +37827,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Pink",
     "abilities": [
@@ -37899,7 +37899,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -37971,7 +37971,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -38043,7 +38043,7 @@
       "female": 0.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Purple",
     "abilities": [
@@ -38117,7 +38117,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Brown",
     "abilities": [
@@ -38185,7 +38185,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "White",
     "abilities": [
@@ -38248,7 +38248,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "White",
     "abilities": [
@@ -38311,7 +38311,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Yellow",
     "abilities": [
@@ -38374,7 +38374,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Purple",
     "abilities": [
@@ -38437,7 +38437,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "White",
     "abilities": [
@@ -38500,7 +38500,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "White",
     "abilities": [
@@ -38563,7 +38563,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Gray",
     "abilities": [
@@ -38584,7 +38584,7 @@
       }
     ],
     "generation": 8,
-    "name": "Eiscue-Ice",
+    "name": "Eiscue",
     "types": ["Ice"],
     "category": "Penguin",
     "entries": [],
@@ -38620,8 +38620,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Ice",
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -38646,7 +38646,7 @@
       }
     ],
     "generation": 8,
-    "name": "Indeedee-Male",
+    "name": "Indeedee",
     "types": ["Psychic", "Normal"],
     "category": "Emotion",
     "entries": [],
@@ -38682,8 +38682,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Male",
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Purple",
     "abilities": [
@@ -38714,7 +38714,7 @@
       }
     ],
     "generation": 8,
-    "name": "Morpeko-Full-Belly",
+    "name": "Morpeko",
     "types": ["Electric", "Dark"],
     "category": "Two-Sided",
     "entries": [],
@@ -38750,8 +38750,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Full Belly",
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -38820,7 +38820,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -38894,7 +38894,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -38967,7 +38967,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -39035,7 +39035,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Green",
     "abilities": [
@@ -39103,7 +39103,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Green",
     "abilities": [
@@ -39171,7 +39171,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -39234,7 +39234,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -39287,7 +39287,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -39348,7 +39348,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Purple",
     "abilities": [
@@ -39401,7 +39401,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -39417,7 +39417,7 @@
     "internal_id": 892,
     "dexes": [],
     "generation": 8,
-    "name": "Urshifu-Single-Strike",
+    "name": "Urshifu",
     "types": ["Fighting", "Dark"],
     "category": "Wushu",
     "entries": [],
@@ -39453,8 +39453,8 @@
       "male": 87.5,
       "female": 12.5
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Single Strike",
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -39515,7 +39515,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -39568,7 +39568,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -39621,7 +39621,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -39674,7 +39674,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -39727,7 +39727,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Black",
     "abilities": [
@@ -39787,7 +39787,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -39840,7 +39840,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -39908,7 +39908,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Brown",
     "abilities": [
@@ -39976,7 +39976,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -40007,7 +40007,7 @@
       }
     ],
     "generation": 8,
-    "name": "Basculegion-Male",
+    "name": "Basculegion",
     "types": ["Water", "Ghost"],
     "category": "Big Fish",
     "entries": [],
@@ -40043,8 +40043,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Male",
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Green",
     "abilities": [
@@ -40107,7 +40107,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -40175,7 +40175,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Black",
     "abilities": [
@@ -40201,7 +40201,7 @@
     "internal_id": 905,
     "dexes": [],
     "generation": 8,
-    "name": "Enamorus-Incarnate",
+    "name": "Enamorus",
     "types": ["Fairy", "Flying"],
     "category": "Love-Hate",
     "entries": [],
@@ -40237,8 +40237,8 @@
       "male": 0.0,
       "female": 100.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Incarnate",
+    "ev_yield": [],
     "shape": "Arms",
     "color": "Pink",
     "abilities": [
@@ -40310,7 +40310,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -40382,7 +40382,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -40462,7 +40462,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -40534,7 +40534,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -40606,7 +40606,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -40678,7 +40678,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -40750,7 +40750,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -40822,7 +40822,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -40894,7 +40894,7 @@
       "female": 12.5
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -40966,7 +40966,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -40997,7 +40997,7 @@
       }
     ],
     "generation": 9,
-    "name": "Oinkologne-Male",
+    "name": "Oinkologne",
     "types": ["Normal"],
     "category": "Hog",
     "entries": [
@@ -41042,8 +41042,8 @@
       "male": 100.0,
       "female": 0.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Male",
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -41120,7 +41120,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "White",
     "abilities": [
@@ -41192,7 +41192,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Green",
     "abilities": [
@@ -41264,7 +41264,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Gray",
     "abilities": [
@@ -41336,7 +41336,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -41408,7 +41408,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -41485,7 +41485,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -41562,7 +41562,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -41643,7 +41643,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "White",
     "abilities": [
@@ -41678,7 +41678,7 @@
       }
     ],
     "generation": 9,
-    "name": "Maushold-Family-Of-Four",
+    "name": "Maushold",
     "types": ["Normal"],
     "category": "Family",
     "entries": [
@@ -41723,8 +41723,8 @@
       "male": 0,
       "female": 0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Family of Four",
+    "ev_yield": [],
     "shape": "Heads",
     "color": "White",
     "abilities": [
@@ -41801,7 +41801,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -41873,7 +41873,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -41945,7 +41945,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Green",
     "abilities": [
@@ -42017,7 +42017,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -42089,7 +42089,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -42115,7 +42115,7 @@
       }
     ],
     "generation": 9,
-    "name": "Squawkabilly-Green-Plumage",
+    "name": "Squawkabilly",
     "types": ["Normal", "Flying"],
     "category": "Parrot",
     "entries": [
@@ -42160,8 +42160,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Green Plumage",
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Green",
     "abilities": [
@@ -42238,7 +42238,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Brown",
     "abilities": [
@@ -42315,7 +42315,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -42392,7 +42392,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Brown",
     "abilities": [
@@ -42469,7 +42469,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -42549,7 +42549,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Red",
     "abilities": [
@@ -42621,7 +42621,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Blue",
     "abilities": [
@@ -42693,7 +42693,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Yellow",
     "abilities": [
@@ -42770,7 +42770,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -42847,7 +42847,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -42924,7 +42924,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Yellow",
     "abilities": [
@@ -43001,7 +43001,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -43078,7 +43078,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -43155,7 +43155,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -43232,7 +43232,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -43309,7 +43309,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Brown",
     "abilities": [
@@ -43381,7 +43381,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Brown",
     "abilities": [
@@ -43457,7 +43457,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Yellow",
     "abilities": [
@@ -43533,7 +43533,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Tentacles",
     "color": "Black",
     "abilities": [
@@ -43605,7 +43605,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Red",
     "abilities": [
@@ -43682,7 +43682,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -43759,7 +43759,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -43840,7 +43840,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Brown",
     "abilities": [
@@ -43916,7 +43916,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Armor",
     "color": "Green",
     "abilities": [
@@ -43988,7 +43988,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Yellow",
     "abilities": [
@@ -44065,7 +44065,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Yellow",
     "abilities": [
@@ -44152,7 +44152,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -44239,7 +44239,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -44326,7 +44326,7 @@
       "female": 100.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Pink",
     "abilities": [
@@ -44403,7 +44403,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "White",
     "abilities": [
@@ -44480,7 +44480,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Red",
     "abilities": [
@@ -44561,7 +44561,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "White",
     "abilities": [
@@ -44638,7 +44638,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -44664,7 +44664,7 @@
       }
     ],
     "generation": 9,
-    "name": "Palafin-Zero",
+    "name": "Palafin",
     "types": ["Water"],
     "category": "Dolphin",
     "entries": [
@@ -44709,8 +44709,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Zero",
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -44792,7 +44792,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Gray",
     "abilities": [
@@ -44874,7 +44874,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Legs",
     "color": "Gray",
     "abilities": [
@@ -44946,7 +44946,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -45033,7 +45033,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Pink",
     "abilities": [
@@ -45109,7 +45109,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Blue",
     "abilities": [
@@ -45185,7 +45185,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Blue",
     "abilities": [
@@ -45257,7 +45257,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -45329,7 +45329,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -45401,7 +45401,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Pink",
     "abilities": [
@@ -45478,7 +45478,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -45555,7 +45555,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -45632,7 +45632,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Gray",
     "abilities": [
@@ -45704,7 +45704,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Blue",
     "abilities": [
@@ -45735,7 +45735,7 @@
       }
     ],
     "generation": 9,
-    "name": "Tatsugiri-Curly",
+    "name": "Tatsugiri",
     "types": ["Dragon", "Water"],
     "category": "Mimicry",
     "entries": [
@@ -45780,8 +45780,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Curly",
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Pink",
     "abilities": [
@@ -45857,7 +45857,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -45934,7 +45934,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -46015,7 +46015,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -46050,7 +46050,7 @@
       }
     ],
     "generation": 9,
-    "name": "Dudunsparce-Two-Segment",
+    "name": "Dudunsparce",
     "types": ["Normal"],
     "category": "Land Snake",
     "entries": [
@@ -46095,8 +46095,8 @@
       "male": 50.0,
       "female": 50.0
     },
-    "form_type": "Normal",
-    "ev_yield": [[]],
+    "form_type": "Two Segment",
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Yellow",
     "abilities": [
@@ -46187,7 +46187,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -46264,7 +46264,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Purple",
     "abilities": [
@@ -46331,7 +46331,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Pink",
     "abilities": [
@@ -46406,7 +46406,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -46473,7 +46473,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Gray",
     "abilities": [
@@ -46540,7 +46540,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Red",
     "abilities": [
@@ -46607,7 +46607,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -46683,7 +46683,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -46750,7 +46750,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -46817,7 +46817,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Gray",
     "abilities": [
@@ -46884,7 +46884,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -46960,7 +46960,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Bug-Wings",
     "color": "Yellow",
     "abilities": [
@@ -47027,7 +47027,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Green",
     "abilities": [
@@ -47094,7 +47094,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -47166,7 +47166,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -47238,7 +47238,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Gray",
     "abilities": [
@@ -47310,7 +47310,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Blob",
     "color": "Brown",
     "abilities": [
@@ -47387,7 +47387,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Yellow",
     "abilities": [
@@ -47462,7 +47462,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Squiggle",
     "color": "Brown",
     "abilities": [
@@ -47529,7 +47529,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "White",
     "abilities": [
@@ -47596,7 +47596,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -47663,7 +47663,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Fish",
     "color": "Red",
     "abilities": [
@@ -47730,7 +47730,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -47797,7 +47797,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "White",
     "abilities": [
@@ -47872,7 +47872,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Red",
     "abilities": [
@@ -47939,7 +47939,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -48006,7 +48006,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Blue",
     "abilities": [
@@ -48080,7 +48080,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Green",
     "abilities": [
@@ -48147,7 +48147,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Green",
     "abilities": [
@@ -48224,7 +48224,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -48296,7 +48296,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Green",
     "abilities": [
@@ -48368,7 +48368,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "Black",
     "abilities": [
@@ -48440,7 +48440,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Black",
     "abilities": [
@@ -48512,7 +48512,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Wings",
     "color": "Black",
     "abilities": [
@@ -48584,7 +48584,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Humanoid",
     "color": "Green",
     "abilities": [
@@ -48661,7 +48661,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Upright",
     "color": "White",
     "abilities": [
@@ -48738,7 +48738,7 @@
       "female": 50.0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Heads",
     "color": "Green",
     "abilities": [
@@ -48815,7 +48815,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Brown",
     "abilities": [
@@ -48882,7 +48882,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Yellow",
     "abilities": [
@@ -48949,7 +48949,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Gray",
     "abilities": [
@@ -49026,7 +49026,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -49093,7 +49093,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Quadruped",
     "color": "Blue",
     "abilities": [
@@ -49160,7 +49160,7 @@
       "female": 0
     },
     "form_type": "Normal",
-    "ev_yield": [[]],
+    "ev_yield": [],
     "shape": "Ball",
     "color": "Purple",
     "abilities": [

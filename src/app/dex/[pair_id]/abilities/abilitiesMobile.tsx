@@ -206,7 +206,7 @@ export function AbilitiesMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="5">5</option>}
                   {[
                     "all",
@@ -217,7 +217,7 @@ export function AbilitiesMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="6">6</option>}
                   {[
                     "all",
@@ -227,9 +227,9 @@ export function AbilitiesMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="7">7</option>}
-                  {["all", "SwSh", "LA", "ScVi", "LZ-A"].includes(pairId) && (
+                  {["all", "SwSh", "LA", "ScVi", "LZA"].includes(pairId) && (
                     <option value="8">8</option>
                   )}
                   {["all", "ScVi"].includes(pairId) && (

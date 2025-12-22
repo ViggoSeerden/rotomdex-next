@@ -114,6 +114,9 @@ export function PokedexMobile({
                     "Mega",
                     "Mega X",
                     "Mega Y",
+                    "Mega Z",
+                    "Mega Eternal Flower",
+                    "Mega Complete Forme",
                     "Gigantamax",
                   ].includes(p.form_type)
               );
@@ -164,11 +167,11 @@ export function PokedexMobile({
         </p>
         <div>
           {layout === "list" ? (
-            <List pokemon={filteredPokemon} pairId={pairId} />
+            <List pokemon={filteredPokemon} pairId={pairId} dex={dex} />
           ) : layout === "box" ? (
-            <Box pokemon={filteredPokemon} pairId={pairId} />
+            <Box pokemon={filteredPokemon} pairId={pairId} dex={dex} />
           ) : (
-            <Grid pokemon={filteredPokemon} pairId={pairId} />
+            <Grid pokemon={filteredPokemon} pairId={pairId} dex={dex} />
           )}
           {ScrollToTopBtn()}
         </div>
@@ -306,7 +309,7 @@ export function PokedexMobile({
                   "BDSP",
                   "LA",
                   "ScVi",
-                  "LZ-A",
+                  "LZA",
                   "GO",
                 ].includes(pairId) && <option value="Fairy">Fairy</option>}
               </select>
@@ -401,7 +404,7 @@ export function PokedexMobile({
                     "SM",
                     "USUM",
                     "LGPE",
-                    "LZ-A",
+                    "LZA",
                     "GO",
                   ].includes(pairId) && <option value="Mega">Mega</option>}
                   {["all", "SwSh", "GO"].includes(pairId) && (
@@ -457,7 +460,7 @@ export function PokedexMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="5">5</option>}
                   {[
                     "all",
@@ -468,7 +471,7 @@ export function PokedexMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="6">6</option>}
                   {[
                     "all",
@@ -478,9 +481,9 @@ export function PokedexMobile({
                     "SwSh",
                     "LA",
                     "ScVi",
-                    "LZ-A",
+                    "LZA",
                   ].includes(pairId) && <option value="7">7</option>}
-                  {["all", "SwSh", "LA", "ScVi", "LZ-A"].includes(pairId) && (
+                  {["all", "SwSh", "LA", "ScVi", "LZA"].includes(pairId) && (
                     <option value="8">8</option>
                   )}
                   {["all", "ScVi"].includes(pairId) && (

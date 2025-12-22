@@ -20,7 +20,7 @@ export default function MenuMobile({
     delete allPairs["RB"];
     delete allPairs["Ye"];
     delete allPairs["LGPE"];
-    delete allPairs["LZ-A"];
+    delete allPairs["LZA"];
   }
   const [pairs] = useState(allPairs);
   const [gameSwitcherOpen, setGameSwitcherOpen] = useState(false);

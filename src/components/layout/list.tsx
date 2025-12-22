@@ -4,9 +4,11 @@ import Link from "next/link";
 export function List({
   pokemon,
   pairId,
+  dex,
 }: {
   pokemon: ListPokemon[];
   pairId: string;
+  dex: string;
 }) {
   return (
     <div className="grid grid-cols-1 justify-center gap-2 py-[16px] overflow-y-scroll overflow-x-hidden h-[81vh] md:h-[91vh]">
@@ -44,7 +46,9 @@ export function List({
             </div>
           </div>
           <div className="absolute z-0 right-0 text-[50px] text-right text-dex-card-detail font-bold mt-[-10px] mr-[24px]">
-            {p.national_id}
+            {dex === "National"
+              ? p.national_id
+              : p.dexes.find((d) => d.name === dex)?.id}
             {p.form_type !== "Normal" && "*"}
           </div>
         </Link>

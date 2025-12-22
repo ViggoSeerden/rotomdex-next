@@ -4,9 +4,9 @@ import Link from "next/link";
 
 export const GetGameText = (pair_id: string) => {
   switch (pair_id) {
-    case "LZ-A":
+    case "LZA":
       return (
-        <div className="py-[4px] px-[8px] rounded-lg bg-[#31ca56]">LZ-A</div>
+        <div className="py-[4px] px-[8px] rounded-lg bg-[#31ca56]">LZA</div>
       );
     case "ScVi":
       return (

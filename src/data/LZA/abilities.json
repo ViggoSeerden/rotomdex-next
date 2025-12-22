@@ -1,0 +1,65 @@
+[
+  {
+    "id": 0,
+    "name": "Stance Change",
+    "effect": "Allows Aegislash to switch between its Blade Forme and Shield Forme.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 1,
+    "name": "Power Construct",
+    "effect": "When Zygarde's HP reaches below 50%, it will transform into its Complete Forme.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 2,
+    "name": "Mega Sol Cannon",
+    "effect": "When using Solar Beam, it will fire off instantly.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 3,
+    "name": "Giant Water Shuriken",
+    "effect": "When using Water Shuriken, the move will strike once with drastically increased damage, as opposed to the multi-hit move it normally is.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 4,
+    "name": "Disguise",
+    "effect": "Will negate most of the damage taken when at full HP.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 5,
+    "name": "Hunger Switch",
+    "effect": "Allows Morpeko to switch between its Full Belly Mode and Hangry Mode, changing the type of the move Aura Wheel.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 6,
+    "name": "Commander",
+    "effect": "When sending out Dondozo with Tatsugiri in the party, Tatsugiri will become Dondozo's commander.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 7,
+    "name": "Volt Tackle Boost",
+    "effect": "When using Volt Tackle, the Attack stat raises by 1 stage.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  },
+  {
+    "id": 8,
+    "name": "Sacred Sword Boost",
+    "effect": "When using Sacred Sword, the Attack stat raises by 1 stage.",
+    "out_of_battle_effect": "",
+    "description": "No description available."
+  }
+]

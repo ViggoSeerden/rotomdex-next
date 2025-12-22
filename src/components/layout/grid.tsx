@@ -4,9 +4,11 @@ import Link from "next/link";
 export function Grid({
   pokemon,
   pairId,
+  dex,
 }: {
   pokemon: ListPokemon[];
   pairId: string;
+  dex: string;
 }) {
   return (
     <div className="grid grid-cols-3 lg:grid-cols-5 xl:grid-cols-7 2xl:grid-cols-9 justify-center gap-[5px] pb-[16px] overflow-y-scroll overflow-x-hidden h-[93vh] md:h-[100vh]">
@@ -22,7 +24,9 @@ export function Grid({
         >
           <div className="absolute z-0 inset-0 mb-[-20px] mr-[-10px] text-right flex items-end justify-end">
             <p className="text-dex-card-detail text-[40px] font-bold text-right bg-opacity-50 p-4">
-              {p.national_id}
+              {dex === "National"
+                ? p.national_id
+                : p.dexes.find((d) => d.name === dex)?.id}
               {p.form_type !== "Normal" && "*"}
             </p>
           </div>

@@ -8661,5 +8661,141 @@
     "form_type": "Normal",
     "shape": "Upright",
     "color": "Pink"
+  },
+  {
+    "national_id": 808,
+    "internal_id": 808,
+    "dexes": [
+      {
+        "id": 152,
+        "name": "Kanto"
+      }
+    ],
+    "generation": 7,
+    "name": "Meltan",
+    "types": ["Steel"],
+    "category": "Hex Nut",
+    "entries": [
+      {
+        "game": 31,
+        "text": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel."
+      },
+      {
+        "game": 32,
+        "text": "It melts particles of iron and other metals found in the subsoil, so it can absorb them into its body of molten steel."
+      }
+    ],
+    "height": {
+      "metric": "0.2",
+      "imperial": "0'07"
+    },
+    "weight": {
+      "metric": "8.0",
+      "imperial": "17.6"
+    },
+    "stats": {
+      "hp": 46,
+      "attack": 65,
+      "defense": 65,
+      "speed": 34,
+      "sp_attack": 55,
+      "sp_defense": 35
+    },
+    "catch_rate": 3,
+    "catch_rate_percentage": 1.3,
+    "exp_group": "Slow",
+    "exp_yield": 135,
+    "held_items": [],
+    "weaknesses": ["Fighting", "Fire", "Ground"],
+    "resistances": [
+      "Bug",
+      "Dragon",
+      "Fairy",
+      "Flying",
+      "Grass",
+      "Ice",
+      "Normal",
+      "Psychic",
+      "Rock",
+      "Steel"
+    ],
+    "immunities": ["Poison"],
+    "base_friendship": 0,
+    "gender_ratio": {
+      "male": 0,
+      "female": 0
+    },
+    "form_type": "Normal",
+    "ev_yield": [],
+    "shape": "Ball",
+    "color": "Gray"
+  },
+  {
+    "national_id": 809,
+    "internal_id": 809,
+    "dexes": [
+      {
+        "id": 153,
+        "name": "Kanto"
+      }
+    ],
+    "generation": 7,
+    "name": "Melmetal",
+    "types": ["Steel"],
+    "category": "Hex Nut",
+    "entries": [
+      {
+        "game": 31,
+        "text": "Revered long ago for its capacity to create iron from nothing, for some reason it has come back to life after 3,000 years."
+      },
+      {
+        "game": 32,
+        "text": "Revered long ago for its capacity to create iron from nothing, for some reason it has come back to life after 3,000 years."
+      }
+    ],
+    "height": {
+      "metric": "2.5",
+      "imperial": "8'02"
+    },
+    "weight": {
+      "metric": "800.0",
+      "imperial": "1763.7"
+    },
+    "stats": {
+      "hp": 135,
+      "attack": 143,
+      "defense": 143,
+      "speed": 34,
+      "sp_attack": 80,
+      "sp_defense": 65
+    },
+    "catch_rate": 3,
+    "catch_rate_percentage": 1.3,
+    "exp_group": "Slow",
+    "exp_yield": 270,
+    "held_items": [],
+    "weaknesses": ["Fighting", "Fire", "Ground"],
+    "resistances": [
+      "Bug",
+      "Dragon",
+      "Fairy",
+      "Flying",
+      "Grass",
+      "Ice",
+      "Normal",
+      "Psychic",
+      "Rock",
+      "Steel"
+    ],
+    "immunities": ["Poison"],
+    "base_friendship": 0,
+    "gender_ratio": {
+      "male": 0,
+      "female": 0
+    },
+    "form_type": "Normal",
+    "ev_yield": [],
+    "shape": "Humanoid",
+    "color": "Gray"
   }
 ]

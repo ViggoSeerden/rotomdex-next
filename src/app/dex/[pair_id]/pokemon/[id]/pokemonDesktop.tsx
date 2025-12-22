@@ -31,6 +31,28 @@ export function PokemonDesktop({
   forms: number[] | undefined;
 }) {
   const [shiny, setShiny] = useState(false);
+  const audio = new Audio(
+    `/sounds/${
+      [
+        "RB",
+        "Ye",
+        "GS",
+        "Cr",
+        "RS",
+        "Em",
+        "FRLG",
+        "Co",
+        "XD",
+        "DP",
+        "Pl",
+        "HGSS",
+        "BW",
+        "B2W2",
+      ].includes(pairId)
+        ? "legacy/"
+        : ""
+    }${pokemon.national_id}.ogg`
+  );
 
   const hasBaby = family?.family.some((m) => m.stage === -1);
   const hasSecondStage = family?.family.some((m) => m.stage === 2);
@@ -44,31 +66,57 @@ export function PokemonDesktop({
     <div className="flex flex-col overflow-y-scroll bg-detail-container-base h-[96vh]">
       <div className="grid grid-cols-1 xl:grid-cols-3 gap-0 bg-detail-container-base">
         <div className="col-span-1">
-          <div className="bg-detail-background rounded-br-2xl flex flex-row justify-between items-center p-[8px] text-detail-background-on">
-            {pokemon.national_id > 1 ? (
-              <Link
-                href={`/dex/${pairId}/pokemon/${pokemon.national_id - 1}`}
-                className="material-symbols-outlined"
-              >
-                chevron_left
-              </Link>
-            ) : (
-              <div className="w-[24px]" />
-            )}
+          <div className="bg-detail-background rounded-br-2xl flex flex-row justify-between p-[8px] text-detail-background-on">
+            <div className="flex flex-col justify-center">
+              {pokemon.national_id > 1 ? (
+                <Link
+                  href={`/dex/${pairId}/pokemon/${pokemon.national_id - 1}`}
+                  className="material-symbols-outlined"
+                >
+                  chevron_left
+                </Link>
+              ) : (
+                <div className="w-[24px]" />
+              )}
+            </div>
             <img
               src={`/images/pokemon/art/${shiny ? "shiny/" : ""}${
                 pokemon.internal_id
               }.png`}
-              onClick={() => setShiny(!shiny)}
               width={445}
               height={445}
             />
-            <Link
-              href={`/dex/${pairId}/pokemon/${pokemon.national_id + 1}`}
-              className="material-symbols-outlined"
-            >
-              chevron_right
-            </Link>
+            <div className="flex flex-col justify-between items-end">
+              <div className="flex flex-row gap-2">
+                <button
+                  className={`w-[36px] h-[36px] rounded-[100px] ${
+                    shiny
+                      ? "bg-detail-container-2 text-white"
+                      : "bg-white text-black"
+                  }`}
+                  onClick={() => setShiny(!shiny)}
+                >
+                  s
+                </button>
+                <button
+                  className={`w-[36px] h-[36px] rounded-[100px] text-black bg-white active:text-white active:bg-detail-container-2`}
+                  onClick={() => audio.play()}
+                >
+                  c
+                </button>
+              </div>
+              {pokemon.national_id < 1025 ? (
+                <Link
+                  href={`/dex/${pairId}/pokemon/${pokemon.national_id + 1}`}
+                  className="material-symbols-outlined"
+                >
+                  chevron_right
+                </Link>
+              ) : (
+                <div className="w-[24px]" />
+              )}
+              <div />
+            </div>
           </div>
           <div className=" min-h-[60vh] py-[32px] px-[8px] flex flex-col items-center gap-2 w-full">
             <p className="text-detail-container-on text-2xl mb-[16px]">

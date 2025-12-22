@@ -13,7 +13,7 @@ export default async function PokedexPage({
   const pairId = urlParams.pair_id;
   const filteredPokemon = Pokemon.filter((p) =>
     pairId === "all" ? p : p.available_in.includes(pairId)
-  );
+  ).filter((p) => p.id > 0);
   const dexes: string[] = pairId === "all" ? [] : Dexes[pairId as keyof object];
   return (
     <Page

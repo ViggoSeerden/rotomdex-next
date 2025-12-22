@@ -4,9 +4,11 @@ import Link from "next/link";
 export function Box({
   pokemon,
   pairId,
+  dex,
 }: {
   pokemon: ListPokemon[];
   pairId: string;
+  dex: string;
 }) {
   const boxes = [];
   for (let i = 0; i < pokemon.length; i += 30) {
@@ -39,7 +41,10 @@ export function Box({
                     />
                   </div>
                 </Link>
-                #{p.national_id}
+                #
+                {dex === "National"
+                  ? p.national_id
+                  : p.dexes.find((d) => d.name === dex)?.id}
               </div>
             ))}
           </div>

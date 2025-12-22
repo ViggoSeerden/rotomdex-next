@@ -40248,9 +40248,9 @@
     "name": "Victreebel",
     "types": ["Grass", "Poison"],
     "obtainable_in": [40],
-    "available_in": ["LZ-A"],
+    "available_in": ["LZA"],
     "grouping": "None",
-    "latest_info_pair_id": "LZ-A"
+    "latest_info_pair_id": "LZA"
   },
   {
     "id": 1000074,
@@ -40703,7 +40703,7 @@
     "name": "Dragonite",
     "types": ["Dragon", "Flying"],
     "obtainable_in": [40],
-    "available_in": ["LZ-A"],
+    "available_in": ["LZA"],
     "grouping": "None"
   },
   {
